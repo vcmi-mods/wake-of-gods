@@ -26,10 +26,7 @@
 					3,
 					1
 				],
-				"propagator" : "BATTLE_WIDE",
-				"propagationUpdater" : "BONUS_OWNER_UPDATER",
 				"limiters" : [
-					"OPPOSITE_SIDE",
 					{
 						"type" : "CREATURE_TYPE_LIMITER",
 						"creature" : "arrowTower",
