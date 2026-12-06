@@ -1,0 +1,34 @@
+{
+    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2": {
+        "abilities": {
+            "blocksRangedRetaliation": {
+                "type": "BLOCKS_RANGED_RETALIATION",
+                "hidden": true
+            }
+        }
+    },
+    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3": {
+        "abilities": {
+            "blocksRangedRetaliation": {
+                "type": "BLOCKS_RANGED_RETALIATION",
+                "hidden": true
+            }
+        }
+    },
+    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4": {
+        "abilities": {
+            "blocksRangedRetaliation": {
+                "type": "BLOCKS_RANGED_RETALIATION",
+                "hidden": true
+            }
+        }
+    },
+    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5": {
+        "abilities": {
+            "blocksRangedRetaliation": {
+                "type": "BLOCKS_RANGED_RETALIATION",
+                "hidden": true
+            }
+        }
+    }
+}

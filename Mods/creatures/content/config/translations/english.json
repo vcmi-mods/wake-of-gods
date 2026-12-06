@@ -1,0 +1,6 @@
+{
+  "wake-of-gods.creatures.battleLog.lycanthropy.transformation": "Lycanthropy transforms %d %s into %d %s.",
+  "wake-of-gods.creatures.battleLog.sorceress.spellCast": "Spell %s is cast on %s.",
+  "wake-of-gods.creatures.battleLog.hellSteed.fireWall.singular": "%s casts Fire Wall!",
+  "wake-of-gods.creatures.battleLog.hellSteed.fireWall.plural": "%s cast Fire Wall!"
+}

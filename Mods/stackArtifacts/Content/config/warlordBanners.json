@@ -8,8 +8,9 @@
 			},
 			"health2" : {
 				"type" : "STACK_HEALTH",
-				"val" : 10,
-				"valueType" : "PERCENT_TO_ALL"
+				"val" : 100,
+				"valueType" : "PERCENT_TO_TARGET_TYPE",
+				"targetSourceType" : "STACK_EXPERIENCE"
 			}
 		},
 		"type" : [
@@ -24,7 +25,7 @@
 			"map" : "artifacts/zart156.def"
 		},
 		"text" : {
-			"description" : "{Warlord's Banner}\r\n\r\nWhen equipped, this Warlord's Banner increases stack's Health by 2 plus doubles stack's current Health bonus in combat.",
+			"description" : "{Warlord's Banner}\r\n\r\nWhen equipped, this Warlord's Banner increases stack's Health by 2 plus doubles the stack's Health bonus from Stack Experience.",
 			"event" : "You pick up the Warlord's Banner.",
 			"name" : "Warlord's Banner"
 		}
@@ -41,8 +42,9 @@
 			"attack2" : {
 				"subtype" : "attack",
 				"type" : "PRIMARY_SKILL",
-				"val" : 10,
-				"valueType" : "PERCENT_TO_ALL"
+				"val" : 100,
+				"valueType" : "PERCENT_TO_TARGET_TYPE",
+				"targetSourceType" : "STACK_EXPERIENCE"
 			}
 		},
 		"type" : [
@@ -57,7 +59,7 @@
 			"map" : "artifacts/zart156.def"
 		},
 		"text" : {
-			"description" : "{Warlord's Banner}\r\n\r\nWhen equipped, this Warlord's Banner increases stack's Attack by 2 plus doubles stack's current Attack bonus in combat.",
+			"description" : "{Warlord's Banner}\r\n\r\nWhen equipped, this Warlord's Banner increases stack's Attack by 2 plus doubles the stack's Attack bonus from Stack Experience.",
 			"event" : "You pick up the Warlord's Banner.",
 			"name" : "Warlord's Banner"
 		}
@@ -74,8 +76,9 @@
 			"defense2" : {
 				"subtype" : "defence",
 				"type" : "PRIMARY_SKILL",
-				"val" : 10,
-				"valueType" : "PERCENT_TO_ALL"
+				"val" : 100,
+				"valueType" : "PERCENT_TO_TARGET_TYPE",
+				"targetSourceType" : "STACK_EXPERIENCE"
 			}
 		},
 		"type" : [
@@ -90,7 +93,7 @@
 			"map" : "artifacts/zart156.def"
 		},
 		"text" : {
-			"description" : "{Warlord's Banner}\r\n\r\nWhen equipped, this Warlord's Banner increases stack's Defense by 2 plus doubles stack's current Defense bonus in combat.",
+			"description" : "{Warlord's Banner}\r\n\r\nWhen equipped, this Warlord's Banner increases stack's Defense by 2 plus doubles the stack's Defense bonus from Stack Experience.",
 			"event" : "You pick up the Warlord's Banner.",
 			"name" : "Warlord's Banner"
 		}
@@ -107,8 +110,9 @@
 			"damage2" : {
 				"type" : "CREATURE_DAMAGE",
 				"subtype" : "creatureDamageBoth",
-				"val" : 10,
-				"valueType" : "PERCENT_TO_ALL"
+				"val" : 100,
+				"valueType" : "PERCENT_TO_TARGET_TYPE",
+				"targetSourceType" : "STACK_EXPERIENCE"
 			}
 		},
 		"type" : [
@@ -123,7 +127,7 @@
 			"map" : "artifacts/zart156.def"
 		},
 		"text" : {
-			"description" : "{Warlord's Banner}\r\n\r\nWhen equipped, this Warlord's Banner increases stack's Damage by 1 plus doubles stack's current Damage bonus in combat.",
+			"description" : "{Warlord's Banner}\r\n\r\nWhen equipped, this Warlord's Banner increases stack's Damage by 1 plus doubles the stack's Damage bonus from Stack Experience.",
 			"event" : "You pick up the Warlord's Banner.",
 			"name" : "Warlord's Banner"
 		}
@@ -138,8 +142,9 @@
 			},
 			"speed2" : {
 				"type" : "STACKS_SPEED",
-				"val" : 10,
-				"valueType" : "PERCENT_TO_ALL"
+				"val" : 100,
+				"valueType" : "PERCENT_TO_TARGET_TYPE",
+				"targetSourceType" : "STACK_EXPERIENCE"
 			}
 		},
 		"type" : [
@@ -154,7 +159,7 @@
 			"map" : "artifacts/zart156.def"
 		},
 		"text" : {
-			"description" : "{Warlord's Banner}\r\n\r\nWhen equipped, this Warlord's Banner increases stack's Speed by 1 plus doubles stack's current Speed bonus in combat.",
+			"description" : "{Warlord's Banner}\r\n\r\nWhen equipped, this Warlord's Banner increases stack's Speed by 1 plus doubles the stack's Speed bonus from Stack Experience.",
 			"event" : "You pick up the Warlord's Banner.",
 			"name" : "Warlord's Banner"
 		}

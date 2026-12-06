@@ -117,29 +117,6 @@
 			}
 		}
 	},
-	"zobj009" : {
-		"name" : "Death Chamber (doesn't work yet)",
-		"handler" : "generic",
-		"types" : {
-			"zobj009" : {
-				"templates" : {
-					"zobj009" : {
-						"animation" : "objects/zobj009.def",
-						"mask" : [
-							"VVV",
-							"VVV",
-							"VAV"
-						],
-						"visitableFrom" : [
-							"---",
-							"+++",
-							"+++"
-						]
-					}
-				}
-			}
-		}
-	},
 	"zobj010" : {
 		"name" : "Object (doesn't work yet)",
 		"handler" : "generic",
@@ -211,29 +188,6 @@
 			}
 		}
 	},
-	"zobj014" : {
-		"name" : "Altar of Transformation (doesn't work yet)",
-		"handler" : "generic",
-		"types" : {
-			"zobj014" : {
-				"templates" : {
-					"zobj014" : {
-						"animation" : "objects/zobj014.def",
-						"mask" : [
-							"VVV",
-							"VVV",
-							"VAB"
-						],
-						"visitableFrom" : [
-							"---",
-							"---",
-							"+++"
-						]
-					}
-				}
-			}
-		}
-	},
 	"zobj015" : {
 		"name" : "Summoning Stones (doesn't work yet)",
 		"handler" : "generic",
@@ -251,28 +205,6 @@
 						"visitableFrom" : [
 							"---",
 							"---",
-							"+++"
-						]
-					}
-				}
-			}
-		}
-	},
-	"zobj016" : {
-		"name" : "Forgotten Shrine (doesn't work yet)",
-		"handler" : "generic",
-		"types" : {
-			"zobj016" : {
-				"templates" : {
-					"zobj016" : {
-						"animation" : "objects/zobj016.def",
-						"mask" : [
-							"VV",
-							"VA"
-						],
-						"visitableFrom" : [
-							"+++",
-							"+++",
 							"+++"
 						]
 					}
@@ -446,31 +378,6 @@
 							"VVBVV",
 							"VBBBV",
 							"VVBAV"
-						],
-						"visitableFrom" : [
-							"---",
-							"---",
-							"-++"
-						]
-					}
-				}
-			}
-		}
-	},
-	"zobj026" : {
-		"name" : "Battle Academy (doesn't work yet)",
-		"handler" : "generic",
-		"types" : {
-			"zobj026" : {
-				"templates" : {
-					"zobj026" : {
-						"animation" : "objects/zobj026.def",
-						"mask" : [
-							"VVVVVV",
-							"VVVVVV",
-							"VVVBVV",
-							"VBBBBV",
-							"VVVBAV"
 						],
 						"visitableFrom" : [
 							"---",
@@ -940,28 +847,6 @@
 			}
 		}
 	},
-	"zartif1" : {
-		"name" : "Artificer (doesn't work yet)",
-		"handler" : "generic",
-		"types" : {
-			"zartif1" : {
-				"templates" : {
-					"zartif1" : {
-						"animation" : "objects/zartif1.def",
-						"mask" : [
-							"VVVV",
-							"BABV"
-						],
-						"visitableFrom" : [
-							"---",
-							"---",
-							"+++"
-						]
-					}
-				}
-			}
-		}
-	},
 	"zh4obj01" : {
 		"name" : "Object (doesn't work yet)",
 		"handler" : "generic",
@@ -1022,32 +907,6 @@
 							"VVV",
 							"VVV",
 							"BAB"
-						],
-						"visitableFrom" : [
-							"---",
-							"---",
-							"+++"
-						]
-					}
-				}
-			}
-		}
-	},
-	"ztower1" : {
-		"name" : "Object (doesn't work yet)",
-		"handler" : "generic",
-		"types" : {
-			"ztower1" : {
-				"templates" : {
-					"ztower1" : {
-						"animation" : "objects/ztower1.def",
-						"mask" : [
-							"VVV",
-							"VVV",
-							"VVV",
-							"VVV",
-							"VVV",
-							"VBA"
 						],
 						"visitableFrom" : [
 							"---",

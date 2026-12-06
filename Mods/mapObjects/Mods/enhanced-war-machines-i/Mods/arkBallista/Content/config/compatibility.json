@@ -1,0 +1,42 @@
+{
+    "ark-town:ark": {
+        "town": {
+            "buildings": {
+                "grail": {
+                    "bonuses": {
+                        "appendItems": [
+                            {
+                                "type": "MANUAL_CONTROL",
+                                "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2",
+                                "val": 100,
+                                "valueType": "ADDITIVE_VALUE",
+                                "propagator": "PLAYER"
+                            },
+                            {
+                                "type": "MANUAL_CONTROL",
+                                "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3",
+                                "val": 100,
+                                "valueType": "ADDITIVE_VALUE",
+                                "propagator": "PLAYER"
+                            },
+                            {
+                                "type": "MANUAL_CONTROL",
+                                "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4",
+                                "val": 100,
+                                "valueType": "ADDITIVE_VALUE",
+                                "propagator": "PLAYER"
+                            },
+                            {
+                                "type": "MANUAL_CONTROL",
+                                "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5",
+                                "val": 100,
+                                "valueType": "ADDITIVE_VALUE",
+                                "propagator": "PLAYER"
+                            }
+                        ]
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "name": "Artificer — Mithril Recipes",
+    "description": "Adds the 39 Mithril-priced Artificer recipes.",
+    "version": "1.0.3",
+    "author": "WoG Team",
+    "modType": "Compatibility",
+    "depends": [
+        "wake-of-gods.mithril"
+    ],
+    "objects": [
+        "config/mapObjects/artificerMithril.json"
+    ],
+    "compatibility": {
+        "min": "1.8.0"
+    }
+}

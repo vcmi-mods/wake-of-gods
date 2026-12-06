@@ -1,0 +1,156 @@
+{
+    "an-expansion.skills.warfare:warfare": {
+        "base": {
+            "effects": {
+                "ewmWarfareTentMastery1": {
+                    "type": "BATTLE_EVENT_TRIGGER",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentMastery",
+                    "hidden": true,
+                    "val": 0,
+                    "valueType": "AT_LEAST",
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "core:firstAidTent"
+                        }
+                    ]
+                },
+                "ewmWarfareTentMastery2": {
+                    "type": "BATTLE_EVENT_TRIGGER",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentMastery",
+                    "hidden": true,
+                    "val": 0,
+                    "valueType": "AT_LEAST",
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+                        }
+                    ]
+                },
+                "ewmWarfareTentMastery3": {
+                    "type": "BATTLE_EVENT_TRIGGER",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentMastery",
+                    "hidden": true,
+                    "val": 0,
+                    "valueType": "AT_LEAST",
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+                        }
+                    ]
+                },
+                "ewmWarfareTentMastery4": {
+                    "type": "BATTLE_EVENT_TRIGGER",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentMastery",
+                    "hidden": true,
+                    "val": 0,
+                    "valueType": "AT_LEAST",
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+                        }
+                    ]
+                },
+                "ewmWarfareTentMastery5": {
+                    "type": "BATTLE_EVENT_TRIGGER",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentMastery",
+                    "hidden": true,
+                    "val": 0,
+                    "valueType": "AT_LEAST",
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel5"
+                        }
+                    ]
+                },
+                "val2": {
+                    "valueType": "AT_MOST",
+                    "limiters": [
+                        "anyOf",
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "core:firstAidTent"
+                        },
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+                        },
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+                        },
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+                        },
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel5"
+                        }
+                    ]
+                }
+            }
+        },
+        "basic": {
+            "effects": {
+                "ewmWarfareTentMastery1": {
+                    "val": 1
+                },
+                "ewmWarfareTentMastery2": {
+                    "val": 1
+                },
+                "ewmWarfareTentMastery3": {
+                    "val": 1
+                },
+                "ewmWarfareTentMastery4": {
+                    "val": 1
+                },
+                "ewmWarfareTentMastery5": {
+                    "val": 1
+                }
+            }
+        },
+        "advanced": {
+            "effects": {
+                "ewmWarfareTentMastery1": {
+                    "val": 2
+                },
+                "ewmWarfareTentMastery2": {
+                    "val": 2
+                },
+                "ewmWarfareTentMastery3": {
+                    "val": 2
+                },
+                "ewmWarfareTentMastery4": {
+                    "val": 2
+                },
+                "ewmWarfareTentMastery5": {
+                    "val": 2
+                }
+            }
+        },
+        "expert": {
+            "effects": {
+                "ewmWarfareTentMastery1": {
+                    "val": 3
+                },
+                "ewmWarfareTentMastery2": {
+                    "val": 3
+                },
+                "ewmWarfareTentMastery3": {
+                    "val": 3
+                },
+                "ewmWarfareTentMastery4": {
+                    "val": 3
+                },
+                "ewmWarfareTentMastery5": {
+                    "val": 3
+                }
+            }
+        }
+    }
+}

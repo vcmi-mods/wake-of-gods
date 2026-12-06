@@ -1,0 +1,15 @@
+{
+    "combine-grail:cgMagnusCoffer": {
+        "bonuses": {
+            "stackHealth1": {
+                "limiters": [
+                    {
+                        "type": "CREATURE_TYPE_LIMITER",
+                        "creature": "ballista",
+                        "includeUpgrades": true
+                    }
+                ]
+            }
+        }
+    }
+}

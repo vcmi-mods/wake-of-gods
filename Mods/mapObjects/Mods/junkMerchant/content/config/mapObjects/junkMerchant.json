@@ -1,0 +1,1501 @@
+{
+    "junkMerchant": {
+        "name": "Junk Merchant",
+        "handler": "configurable",
+        "types": {
+            "junkMerchant": {
+                "name": "Junk Merchant",
+                "description": "(Trade artifacts and spell scrolls)",
+                "rmg": {
+                    "value": 7000,
+                    "rarity": 75,
+                    "zoneLimit": 1
+                },
+                "compatibilityIdentifiers": [
+                    "zobj006"
+                ],
+                "sounds": {
+                    "ambient": [
+                        "LOOPMAGI"
+                    ],
+                    "visit": [
+                        "MYSTERY"
+                    ]
+                },
+                "rewards": [
+                    {
+                        "takenArtifacts": [
+                            "centaurAxe"
+                        ],
+                        "creatures": [
+                            {
+                                "type": "centaurCaptain",
+                                "amount": 50
+                            }
+                        ],
+                        "limiter": {
+                            "artifacts": [
+                                "centaurAxe"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Centaur Axe! You know what's better than that? ... I'll tell you! Centaurs! What's an Axe with no Centaurs! Am I right? I'll give you... oh, I can be generous... 50 Centaur Captains for the Axe. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenArtifacts": [
+                            "shieldOfTheDwarvenLords"
+                        ],
+                        "creatures": [
+                            {
+                                "type": "battleDwarf",
+                                "amount": 15
+                            }
+                        ],
+                        "limiter": {
+                            "artifacts": [
+                                "shieldOfTheDwarvenLords"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Shield Of The Dwarven Lords! You know what's better than that? ... I'll tell you! Dwarves! They're better! I'm such a great guy, I'll give you... say... 15 Battle Dwarves for the Shield. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenArtifacts": [
+                            "bucklerOfTheGnollKing"
+                        ],
+                        "artifacts": [
+                            "targOfTheRampagingOgre"
+                        ],
+                        "limiter": {
+                            "artifacts": [
+                                "bucklerOfTheGnollKing"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Buckler Of The Gnoll King! You know what's better than that? ... I'll tell you! A Targ Of The Rampaging Ogre! +5 instead of +4! It's just better! I must be crazy but I'll do it! I'll give you the Targ for the Buckler! Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenArtifacts": [
+                            "helmOfTheAlabasterUnicorn"
+                        ],
+                        "resources": {
+                            "gems": 5
+                        },
+                        "limiter": {
+                            "artifacts": [
+                                "helmOfTheAlabasterUnicorn"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Helm Of The Alabaster Unicorn! What junk! You know what's better than that? ... I'll tell you! Unicorns! And to build their glade you need gems! Which is what I'll give you! 5 gems! Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenArtifacts": [
+                            "breastplateOfPetrifiedWood"
+                        ],
+                        "primary": [
+                            {
+                                "type": "spellpower",
+                                "amount": 1
+                            }
+                        ],
+                        "limiter": {
+                            "artifacts": [
+                                "breastplateOfPetrifiedWood"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Breastplate Of Petrified Wood! You're actually wearing that? Tell you what, give me the Breastplate, and I'll teach you +1 spell power! Like a Breastplate without having to wear it! Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenArtifacts": [
+                            "cloverOfFortune"
+                        ],
+                        "resources": {
+                            "gold": 1500
+                        },
+                        "limiter": {
+                            "artifacts": [
+                                "cloverOfFortune"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Clover Of Fortune! Blimey! You're still using garbage like that? I suppose I could take it off your hands for... I dunno... 1500 gold. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenArtifacts": [
+                            "cardsOfProphecy"
+                        ],
+                        "resources": {
+                            "gold": 1500
+                        },
+                        "limiter": {
+                            "artifacts": [
+                                "cardsOfProphecy"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nCards Of Prophecy! What junk! You wanna know the future, just wet your finger and hold it in the wind, pal! Tell you what, I'll take the Cards from you for... say... 1500 gold. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenArtifacts": [
+                            "ladybirdOfLuck"
+                        ],
+                        "resources": {
+                            "gold": 1500
+                        },
+                        "limiter": {
+                            "artifacts": [
+                                "ladybirdOfLuck"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Ladybird Of Luck! Are you superstitious or what, pal? Aw, I'm kidding you! That's a fine... thingie. I'll give you 1500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenArtifacts": [
+                            "badgeOfCourage"
+                        ],
+                        "resources": {
+                            "gold": 1500
+                        },
+                        "limiter": {
+                            "artifacts": [
+                                "badgeOfCourage"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Badge Of Courage! What'd you do, save a dog from a burning building? I suppose I could melt it down... I'll give you 1500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenArtifacts": [
+                            "crestOfValor"
+                        ],
+                        "resources": {
+                            "gold": 1500
+                        },
+                        "limiter": {
+                            "artifacts": [
+                                "crestOfValor"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Crest Of Valor! Runs in the family, huh? Well, it's kind of pretty. I could part with... say... 1500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenArtifacts": [
+                            "glyphOfGallantry"
+                        ],
+                        "resources": {
+                            "gold": 1500
+                        },
+                        "limiter": {
+                            "artifacts": [
+                                "glyphOfGallantry"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Glyph Of Gallantry! Man, I thought they stopped making these! Don't they have +2 morale artifacts now? Well, for the nostalgia of it, I could give you... maybe... 1500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenArtifacts": [
+                            "speculum"
+                        ],
+                        "limiter": {
+                            "artifacts": [
+                                "speculum"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Speculabob! I mean Speculum! What utter crud! You know what's better than that? ... I'll tell you! A map! Just a map of the neighborhood! I'll give you a map of these parts for the Specuthingie. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken.",
+                        "revealTiles": {
+                            "radius": 30,
+                            "surface": 1,
+                            "subterra": 1,
+                            "water": 1,
+                            "rock": 1
+                        }
+                    },
+                    {
+                        "takenArtifacts": [
+                            "spyglass"
+                        ],
+                        "resources": {
+                            "gold": 1830
+                        },
+                        "limiter": {
+                            "artifacts": [
+                                "spyglass"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Spyglass! Man, isn't that like the worst artifact ever? Just totally useless! But I'm such a pal, I'll give you, I'll give you, thirt... no... fift... Uh... I'll give you 1830 gold for it! Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenArtifacts": [
+                            "amuletOfTheUndertaker"
+                        ],
+                        "resources": {
+                            "gold": 600
+                        },
+                        "limiter": {
+                            "artifacts": [
+                                "amuletOfTheUndertaker"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nAn Amulet Of The Undertaker! Spooky! Those are bad luck, you know. I'll take it off of you for... I dunno... 600 gold. That's all it's worth, if you want to know the truth. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenArtifacts": [
+                            "vampiresCowl"
+                        ],
+                        "resources": {
+                            "gold": 2500
+                        },
+                        "limiter": {
+                            "artifacts": [
+                                "vampiresCowl"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Vampire's Cowl! I thought you guys couldn't go out in daylight? Just kidding! Well it's a nice conversation piece. I'll give you... what... 2500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenArtifacts": [
+                            "deadMansBoots"
+                        ],
+                        "resources": {
+                            "gold": 2000
+                        },
+                        "limiter": {
+                            "artifacts": [
+                                "deadMansBoots"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nDead Man's Boots! Where did you get those? They're awfully scarce in these parts! In fact I'll give you... 2000 gold for them! Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenArtifacts": [
+                            "surcoatOfCounterpoise"
+                        ],
+                        "resources": {
+                            "gold": 4000
+                        },
+                        "limiter": {
+                            "artifacts": [
+                                "surcoatOfCounterpoise"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Surcoat Of Counterpoise! That would go great with my Surpants Of Counterpoise! I've gotta have it! I'll give you... 4000 gold for it! Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenArtifacts": [
+                            "birdOfPerception"
+                        ],
+                        "creatures": [
+                            {
+                                "type": "royalGriffin",
+                                "amount": 15
+                            }
+                        ],
+                        "limiter": {
+                            "artifacts": [
+                                "birdOfPerception"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Bird Of Perception! You know what's better than that? ... I'll tell you! Birds! Griffins even! Much better than a little statue! I'm such a guy, I'll give you... 15 Royal Griffins for it! Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenArtifacts": [
+                            "statesmansMedal"
+                        ],
+                        "resources": {
+                            "crystal": 10
+                        },
+                        "limiter": {
+                            "artifacts": [
+                                "statesmansMedal"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Statesman's Medal! I guess I should call you \"sir\" or something, huh pal? Just kidding! Well it's a little tarnished... I'll give you... 10 crystals for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenArtifacts": [
+                            "diplomatsRing"
+                        ],
+                        "resources": {
+                            "gems": 10
+                        },
+                        "limiter": {
+                            "artifacts": [
+                                "diplomatsRing"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Diplomat's Ring! What did you do, take it off a corpse? Just kidding! Sheesh you're sensitive! Tell you what, to make it up to you, I'll give you... 10 gems for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenArtifacts": [
+                            "ambassadorsSash"
+                        ],
+                        "resources": {
+                            "mercury": 10
+                        },
+                        "limiter": {
+                            "artifacts": [
+                                "ambassadorsSash"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nAn Ambassador's Sash! Where are you from, Enroth? Well what does an Ambaddador need but castles? And how do you build castles? Sometimes, with mercury! Lotsa mercury! I'll give you 10 mercury for the Sash. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenArtifacts": [
+                            "necklaceOfOceanGuidance"
+                        ],
+                        "resources": {
+                            "wood": 15
+                        },
+                        "limiter": {
+                            "artifacts": [
+                                "necklaceOfOceanGuidance"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Necklace Of Ocean Guidance! Man, somebody got to you before me, I can tell! What a gyp! You know what sailing around gets you? Nothing but wood! Mounds and mounds of sea debris! To save you time, I'll give you 15 wood for the Necklace. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenArtifacts": [
+                            "angelWings"
+                        ],
+                        "creatures": [
+                            {
+                                "type": "archangel",
+                                "amount": 5
+                            }
+                        ],
+                        "limiter": {
+                            "artifacts": [
+                                "angelWings"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nAngel Wings! Overrated, pal! You know what's better than that? ... I'll tell you! Angels! Archangels, even! That's right! I'll give you... er... 5 Archangels for the wings. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenArtifacts": [
+                            "charmOfMana"
+                        ],
+                        "manaPoints": 60,
+                        "limiter": {
+                            "artifacts": [
+                                "charmOfMana"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Charm Of Mana! What a useless toy! One spell point a day! Tell you what, pal, I'll give you 60 spell points for it! That's like two months from the Charm! Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken.",
+                        "manaOverflowFactor": 100
+                    },
+                    {
+                        "takenArtifacts": [
+                            "collarOfConjuring"
+                        ],
+                        "limiter": {
+                            "artifacts": [
+                                "collarOfConjuring"
+                            ],
+                            "canLearnSpells": [
+                                "slow"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Collar Of Conjuring! Man, does that chafe your neck or what? Tell you what, to show you what a great guy I am, give me the Collar and I'll teach you the best spell ever! That's right, Slow! Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken.",
+                        "spells": [
+                            "slow"
+                        ]
+                    },
+                    {
+                        "takenArtifacts": [
+                            "recantersCloak"
+                        ],
+                        "resources": {
+                            "gold": 2500
+                        },
+                        "limiter": {
+                            "artifacts": [
+                                "recantersCloak"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Recanter's Cloak! Well, at least it keeps the rain off your back! You know what else keeps the rain off your back? Money! If you buy a house with it! I'll give you 2500 gold for the Cloak. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenArtifacts": [
+                            "spiritOfOppression"
+                        ],
+                        "resources": {
+                            "gold": 2000
+                        },
+                        "limiter": {
+                            "artifacts": [
+                                "spiritOfOppression"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Spirit Of Oppression! You've gotta be kidding! No-one would ever want that except maybe a necrom... hmmm. Hey, maybe if I shine it up, it might look good on my mantle. I'll give you 2000 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenArtifacts": [
+                            "hourglassOfTheEvilHour"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "artifacts": [
+                                "hourglassOfTheEvilHour"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nAn Hourglass Of The Evil something! What trash! I think I just threw one of those away - were you rooting around in my garbage? Just kidding! Aw, I'm a sucker for a sad face. I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenArtifacts": [
+                            "sphereOfPermanence"
+                        ],
+                        "heroExperience": 2000,
+                        "limiter": {
+                            "artifacts": [
+                                "sphereOfPermanence"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Sphere Of Permanence! Wow, completely immune to Dispel! Hold me back! You know what you need, pal? Some experience! So you don't use junk like that! Give me the Sphere, I'll teach you a lesson worth 2000 experience. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenArtifacts": [
+                            "orbOfVulnerability"
+                        ],
+                        "artifacts": [
+                            "orbOfTheFirmament"
+                        ],
+                        "limiter": {
+                            "artifacts": [
+                                "orbOfVulnerability"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nAn Orb Of Vulnerability! Makes a nice paperweight, doesn't it! Aw, I pity you, pal, I really do. Out of the goodness of my heart, I'll give you an Orb Of The Firmament for your Orb. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenArtifacts": [
+                            "pendantOfNegativity"
+                        ],
+                        "limiter": {
+                            "artifacts": [
+                                "pendantOfNegativity"
+                            ],
+                            "canLearnSpells": [
+                                "lightningBolt"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Pendant Of Negativity! What are you, a scaredy cat? You know what's better than that? ... I'll tell you! A Lightning Bolt of your own! Just frying everything in sight! I'll teach you Lightning Bolt in exchange for the Pendant. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken.",
+                        "spells": [
+                            "lightningBolt"
+                        ]
+                    },
+                    {
+                        "takenArtifacts": [
+                            "legsOfLegion"
+                        ],
+                        "resources": {
+                            "ore": 15
+                        },
+                        "limiter": {
+                            "artifacts": [
+                                "legsOfLegion"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nLegs Of Legion! Those belong in a museum! Just kidding! They aren't worth the rock they're carved out of! Which is what I'm offering you! 15 Ore for the Legs. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "summonBoat"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "summonBoat"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Summon Boat? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "scuttleBoat"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "scuttleBoat"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Scuttle Boat? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "visions"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "visions"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Visions? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "viewEarth"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "viewEarth"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? View Earth? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "disguise"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "disguise"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Disguise? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "viewAir"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "viewAir"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? View Air? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "fly"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "fly"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Fly? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "waterWalk"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "waterWalk"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Water Walk? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "dimensionDoor"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "dimensionDoor"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Dimension Door? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "townPortal"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "townPortal"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Town Portal? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "quicksand"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "quicksand"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Quicksand? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "landMine"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "landMine"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Land Mine? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "forceField"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "forceField"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Force Field? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "fireWall"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "fireWall"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Fire Wall? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "earthquake"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "earthquake"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Earthquake? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "magicArrow"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "magicArrow"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Magic Arrow? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "iceBolt"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "iceBolt"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Ice Bolt? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "lightningBolt"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "lightningBolt"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Lightning Bolt? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "implosion"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "implosion"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Implosion? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "chainLightning"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "chainLightning"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Chain Lightning? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "titanBolt"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "titanBolt"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Titan's Lightning Bolt? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "frostRing"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "frostRing"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Frost Ring? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "fireball"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "fireball"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Fireball? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "inferno"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "inferno"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Inferno? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "meteorShower"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "meteorShower"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Meteor Shower? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "deathRipple"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "deathRipple"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Death Ripple? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "destroyUndead"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "destroyUndead"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Destroy Undead? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "armageddon"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "armageddon"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Armageddon? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "shield"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "shield"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Shield? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "airShield"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "airShield"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Air Shield? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "fireShield"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "fireShield"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Fire Shield? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "protectAir"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "protectAir"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Protection from Air? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "protectFire"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "protectFire"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Protection from Fire? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "protectWater"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "protectWater"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Protection from Water? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "protectEarth"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "protectEarth"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Protection from Earth? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "antiMagic"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "antiMagic"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Anti-Magic? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "dispel"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "dispel"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Dispel? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "magicMirror"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "magicMirror"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Magic Mirror? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "cure"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "cure"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Cure? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "resurrection"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "resurrection"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Resurrection? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "animateDead"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "animateDead"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Animate Dead? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "sacrifice"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "sacrifice"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Sacrifice? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "bless"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "bless"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Bless? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "curse"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "curse"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Curse? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "bloodlust"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "bloodlust"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Bloodlust? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "precision"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "precision"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Precision? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "weakness"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "weakness"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Weakness? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "stoneSkin"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "stoneSkin"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Stone Skin? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "disruptingRay"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "disruptingRay"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Disrupting Ray? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "prayer"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "prayer"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Prayer? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "mirth"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "mirth"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Mirth? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "sorrow"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "sorrow"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Sorrow? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "fortune"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "fortune"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Fortune? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "misfortune"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "misfortune"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Misfortune? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "haste"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "haste"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Haste? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "slow"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "slow"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Slow? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "slayer"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "slayer"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Slayer? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "frenzy"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "frenzy"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Frenzy? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "counterstrike"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "counterstrike"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Counterstrike? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "berserk"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "berserk"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Berserk? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "hypnotize"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "hypnotize"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Hypnotize? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "forgetfulness"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "forgetfulness"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Forgetfulness? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "blind"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "blind"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Blind? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "teleport"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "teleport"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Teleport? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "removeObstacle"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "removeObstacle"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Remove Obstacle? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "clone"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "clone"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Clone? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "fireElemental"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "fireElemental"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Summon Fire Elemental? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "earthElemental"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "earthElemental"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Summon Earth Elemental? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "waterElemental"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "waterElemental"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Summon Water Elemental? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    },
+                    {
+                        "takenScrolls": [
+                            "airElemental"
+                        ],
+                        "resources": {
+                            "gold": 500
+                        },
+                        "limiter": {
+                            "scrolls": [
+                                "airElemental"
+                            ]
+                        },
+                        "message": "{Junk Merchant}\n\nA Scroll of something! Man, I've been seeing a lot of these! Well, I suppose I can give you something for it. What is it again? Summon Air Elemental? Whatever! I'll give you 500 gold for it. Deal?\n\nOnly sell items you intend to part with. Equipped artifacts and components of combined artifacts may also be taken."
+                    }
+                ],
+                "onEmptyMessage": "{Junk Merchant}\n\nWell, unless there's something else you want to take off and show me, I guess we won't be doing business today. No hard feelings though - come back anytime!",
+                "selectMode": "selectRandom",
+                "visitMode": "unlimited",
+                "canRefuse": true,
+                "templates": {
+                    "zobj006": {
+                        "animation": "mapObjects/zobj006",
+                        "mask": [
+                            "VVVVV",
+                            "VVVVV",
+                            "VBBBV",
+                            "VBABV",
+                            "00000"
+                        ],
+                        "visitableFrom": [
+                            "---",
+                            "+++",
+                            "+++"
+                        ]
+                    }
+                }
+            }
+        }
+    }
+}

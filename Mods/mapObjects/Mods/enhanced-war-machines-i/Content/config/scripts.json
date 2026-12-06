@@ -1,0 +1,24 @@
+{
+    "enhancedBallista": {
+        "implements": "battleEvent",
+        "script": "combat/enhancedBallista",
+        "patches": [],
+        "priority": 25,
+        "schema": {
+            "properties": {},
+            "additionalProperties": false
+        },
+        "description": "{Ballista}\nUse this war machine to target your enemy's troops in combat.\nDeals additional damage and reduces the target’s speed with Artillery."
+    },
+    "artilleryMastery": {
+        "implements": "battleEvent",
+        "script": "combat/artilleryMastery",
+        "patches": [],
+        "priority": 0,
+        "schema": {
+            "properties": {},
+            "additionalProperties": false
+        },
+        "description": ""
+    }
+}

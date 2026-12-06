@@ -2,7 +2,7 @@
 	"wake-of-gods.commanders:ogreLeader1" : {
 		"abilities" : {
 			"canCast" : {
-				"icon" : "bonuses/cure0.png"
+				"icon" : "bonuses/stoneskin0.png"
 			}
 		}
 	}

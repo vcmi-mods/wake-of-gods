@@ -1,0 +1,21 @@
+{
+    "name": "HPP First Aid Tent",
+    "description": "First Aid Tent compatibility patch.",
+    "version": "1.0.0",
+    "author": "WoG port project",
+    "modType": "Compatibility",
+    "depends": [
+        "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent",
+        "hirki-plus-patch.skills.first aid"
+    ],
+    "skills": [
+        "config/skills.json"
+    ],
+    "softDepends": [
+        "wake-of-gods.mapobjects.enhanced-war-machines-i.hotatent"
+    ],
+    "polish": {
+        "name": "Namiot – HPP",
+        "description": "Moduł zgodności namiotu medyka."
+    }
+}

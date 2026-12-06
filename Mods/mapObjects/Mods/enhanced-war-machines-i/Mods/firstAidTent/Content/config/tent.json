@@ -1,0 +1,236 @@
+{
+    "core:firstAidTent": {
+        "hitPoints": 150,
+        "abilities": {
+            "heals": {
+                "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:ewmFirstAid"
+            },
+            "ewmAuto": {
+                "type": "BATTLE_EVENT_TRIGGER",
+                "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentAuto",
+                "val": 1,
+                "hidden": true
+            }
+        }
+    },
+    "tentLevel2": {
+        "name": {
+            "singular": "Level 2 First Aid Tent",
+            "plural": "Level 2 First Aid Tents"
+        },
+        "special": true,
+        "excludeFromRandomization": true,
+        "level": 0,
+        "faction": "core:neutral",
+        "hitPoints": 175,
+        "speed": 0,
+        "attack": 0,
+        "defense": 5,
+        "damage": {
+            "min": 0,
+            "max": 0
+        },
+        "cost": {
+            "gold": 750
+        },
+        "aiValue": 400,
+        "fightValue": 5,
+        "growth": 0,
+        "abilities": {
+            "siegeWeapon": {
+                "type": "SIEGE_WEAPON"
+            },
+            "heals": {
+                "type": "HEALER",
+                "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:ewmFirstAid"
+            },
+            "ewmAuto": {
+                "type": "BATTLE_EVENT_TRIGGER",
+                "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentAuto",
+                "val": 2,
+                "hidden": true
+            }
+        },
+        "graphics": {
+            "animation": "SMTENT.DEF",
+            "iconSmall": "ewm/tentLevel2Small.png",
+            "iconLarge": "ewm/tentLevel2.png",
+            "animationTime": {
+                "attack": 1,
+                "idle": 10,
+                "walk": 1
+            },
+            "timeBetweenFidgets": 1
+        },
+        "sound": {
+            "killed": "FAIDKILL.wav",
+            "wince": "FAIDWNCE.wav"
+        },
+        "doubleWide": true
+    },
+    "tentLevel3": {
+        "name": {
+            "singular": "Level 3 First Aid Tent",
+            "plural": "Level 3 First Aid Tents"
+        },
+        "special": true,
+        "excludeFromRandomization": true,
+        "level": 0,
+        "faction": "core:neutral",
+        "hitPoints": 200,
+        "speed": 0,
+        "attack": 0,
+        "defense": 5,
+        "damage": {
+            "min": 0,
+            "max": 0
+        },
+        "cost": {
+            "gold": 750
+        },
+        "aiValue": 400,
+        "fightValue": 5,
+        "growth": 0,
+        "abilities": {
+            "siegeWeapon": {
+                "type": "SIEGE_WEAPON"
+            },
+            "heals": {
+                "type": "HEALER",
+                "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:ewmFirstAid"
+            },
+            "ewmAuto": {
+                "type": "BATTLE_EVENT_TRIGGER",
+                "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentAuto",
+                "val": 3,
+                "hidden": true
+            }
+        },
+        "graphics": {
+            "animation": "SMTENT.DEF",
+            "iconSmall": "ewm/tentLevel3Small.png",
+            "iconLarge": "ewm/tentLevel3.png",
+            "animationTime": {
+                "attack": 1,
+                "idle": 10,
+                "walk": 1
+            },
+            "timeBetweenFidgets": 1
+        },
+        "sound": {
+            "killed": "FAIDKILL.wav",
+            "wince": "FAIDWNCE.wav"
+        },
+        "doubleWide": true
+    },
+    "tentLevel4": {
+        "name": {
+            "singular": "Level 4 First Aid Tent",
+            "plural": "Level 4 First Aid Tents"
+        },
+        "special": true,
+        "excludeFromRandomization": true,
+        "level": 0,
+        "faction": "core:neutral",
+        "hitPoints": 225,
+        "speed": 0,
+        "attack": 0,
+        "defense": 5,
+        "damage": {
+            "min": 0,
+            "max": 0
+        },
+        "cost": {
+            "gold": 750
+        },
+        "aiValue": 400,
+        "fightValue": 5,
+        "growth": 0,
+        "abilities": {
+            "siegeWeapon": {
+                "type": "SIEGE_WEAPON"
+            },
+            "heals": {
+                "type": "HEALER",
+                "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:ewmFirstAid"
+            },
+            "ewmAuto": {
+                "type": "BATTLE_EVENT_TRIGGER",
+                "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentAuto",
+                "val": 4,
+                "hidden": true
+            }
+        },
+        "graphics": {
+            "animation": "SMTENT.DEF",
+            "iconSmall": "ewm/tentLevel4Small.png",
+            "iconLarge": "ewm/tentLevel4.png",
+            "animationTime": {
+                "attack": 1,
+                "idle": 10,
+                "walk": 1
+            },
+            "timeBetweenFidgets": 1
+        },
+        "sound": {
+            "killed": "FAIDKILL.wav",
+            "wince": "FAIDWNCE.wav"
+        },
+        "doubleWide": true
+    },
+    "tentLevel5": {
+        "name": {
+            "singular": "Level 5 First Aid Tent",
+            "plural": "Level 5 First Aid Tents"
+        },
+        "special": true,
+        "excludeFromRandomization": true,
+        "level": 0,
+        "faction": "core:neutral",
+        "hitPoints": 250,
+        "speed": 0,
+        "attack": 0,
+        "defense": 5,
+        "damage": {
+            "min": 0,
+            "max": 0
+        },
+        "cost": {
+            "gold": 750
+        },
+        "aiValue": 400,
+        "fightValue": 5,
+        "growth": 0,
+        "abilities": {
+            "siegeWeapon": {
+                "type": "SIEGE_WEAPON"
+            },
+            "heals": {
+                "type": "HEALER",
+                "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:ewmFirstAid"
+            },
+            "ewmAuto": {
+                "type": "BATTLE_EVENT_TRIGGER",
+                "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentAuto",
+                "val": 5,
+                "hidden": true
+            }
+        },
+        "graphics": {
+            "animation": "SMTENT.DEF",
+            "iconSmall": "ewm/tentLevel5Small.png",
+            "iconLarge": "ewm/tentLevel5.png",
+            "animationTime": {
+                "attack": 1,
+                "idle": 10,
+                "walk": 1
+            },
+            "timeBetweenFidgets": 1
+        },
+        "sound": {
+            "killed": "FAIDKILL.wav",
+            "wince": "FAIDWNCE.wav"
+        },
+        "doubleWide": true
+    }
+}

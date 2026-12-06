@@ -1,0 +1,51 @@
+{
+  "name": "Potion Fountains (Script 17)",
+  "description": "This module enables Potion Fountain object.",
+  "modType": "Objects",
+  "author": "WoG Team",
+  "contact": "http://forum.vcmi.eu/index.php",
+  "version": "1.0.3",
+  "objects": [
+    "config/mapObjects/fountains.json"
+  ],
+  "artifacts": [
+    "config/artifacts/berserkerPotion.json",
+    "config/artifacts/hydromelPotion.json",
+    "config/artifacts/venusBlessing.json"
+  ],
+  "chinese": {
+    "name": "地图物体",
+    "description": "这个模组启用新地图物体。"
+  },
+  "czech": {
+    "name": "Objekty na mapě",
+    "description": "Tento modul aktivuje nové objekty na mapě."
+  },
+  "polish": {
+    "name": "Fontanny mikstur",
+    "description": "Dodaje fontanny napełniające flakony magicznymi miksturami.",
+    "translations": [
+      "translations/polish.json"
+    ]
+  },
+  "portuguese": {
+    "name": "Objetos do Mapa",
+    "description": "Este módulo ativa novos objetos de mapa."
+  },
+  "russian": {
+    "name": "Объекты на карте",
+    "description": "Этот модуль позволяет создавать новые объекты на карте."
+  },
+  "ukrainian": {
+    "name": "Об’єкти мапи",
+    "description": "Цей модуль додає нові об’єкти мапи."
+  },
+  "vietnamese": {
+    "name": "Đối tượng bản đồ",
+    "description": "Mô-đun này bật các đối tượng mới trên bản đồ."
+  },
+  "translations": [
+    "translations/english.json",
+    "config/translations/wikiEnglish.json"
+  ]
+}

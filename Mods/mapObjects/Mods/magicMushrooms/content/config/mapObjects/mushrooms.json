@@ -1,0 +1,268 @@
+{
+  "waterMagicMushroom": {
+    "name": "Magic Water Mushroom",
+    "handler": "configurable",
+    "types": {
+      "waterMagicMushroom": {
+        "name": "Magic Water Mushroom",
+        "description": "(Expert Water Magic until end of week)",
+        "onVisitedMessage": "{Magic Water Mushroom}\n\nYou have already visited a Magic Water Mushroom this week.\nTry again next week.",
+        "visitMode": "bonus",
+        "rmg": {
+          "value": 2000,
+          "rarity": 20,
+          "zoneLimit": 1
+        },
+        "sounds": {
+          "ambient": [
+            "LOOPFAER"
+          ],
+          "visit": [
+            "LUCK"
+          ]
+        },
+        "rewards": [
+          {
+            "bonuses": [
+              {
+                "type": "MAGIC_SCHOOL_SKILL",
+                "subtype": "water",
+                "val": 3,
+                "duration": "ONE_WEEK",
+                "valueType": "AT_LEAST"
+              }
+            ],
+            "message": "{Magic Water Mushroom}\n\nThe Magic Water Mushroom gives Expert Water Magic until the end of the week...\n\nYou inhale the spores of the magic mushroom...\n\nYou can cast Water Magic spells at Expert level!",
+            "limiter": {
+              "noneOf": [
+                {
+                  "secondary": {
+                    "waterMagic": 3
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "templates": {
+          "zobj008": {
+            "animation": "mapObjects/zobj008.def",
+            "mask": [
+              "VVVV",
+              "VVVV",
+              "VVBV",
+              "VVAV"
+            ],
+            "visitableFrom": [
+              "---",
+              "+++",
+              "+++"
+            ]
+          }
+        },
+        "onEmptyMessage": "{Magic Water Mushroom}\n\nThe Magic Water Mushroom gives Expert Water Magic until the end of the week...\n\nSince you already have Expert Water Magic, the mushroom can't help you.",
+        "notVisitedTooltip": "Not Visited",
+        "visitedTooltip": "Visited"
+      }
+    }
+  },
+  "airMagicMushroom": {
+    "name": "Magic Air Mushroom",
+    "handler": "configurable",
+    "types": {
+      "airMagicMushroom": {
+        "name": "Magic Air Mushroom",
+        "description": "(Expert Air Magic until end of week)",
+        "onVisitedMessage": "{Magic Air Mushroom}\n\nYou have already visited a Magic Air Mushroom this week.\nTry again next week.",
+        "visitMode": "bonus",
+        "rmg": {
+          "value": 2000,
+          "rarity": 20,
+          "zoneLimit": 1
+        },
+        "sounds": {
+          "ambient": [
+            "LOOPFAER"
+          ],
+          "visit": [
+            "LUCK"
+          ]
+        },
+        "rewards": [
+          {
+            "bonuses": [
+              {
+                "type": "MAGIC_SCHOOL_SKILL",
+                "subtype": "air",
+                "val": 3,
+                "duration": "ONE_WEEK",
+                "valueType": "AT_LEAST"
+              }
+            ],
+            "message": "{Magic Air Mushroom}\n\nThe Magic Air Mushroom gives Expert Air Magic until the end of the week...\n\nYou inhale the spores of the magic mushroom...\n\nYou can cast Air Magic spells at Expert level!",
+            "limiter": {
+              "noneOf": [
+                {
+                  "secondary": {
+                    "airMagic": 3
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "templates": {
+          "zobj012": {
+            "animation": "mapObjects/zobj012.def",
+            "mask": [
+              "VVV",
+              "VVV",
+              "VAV"
+            ],
+            "visitableFrom": [
+              "---",
+              "+++",
+              "+++"
+            ]
+          }
+        },
+        "onEmptyMessage": "{Magic Air Mushroom}\n\nThe Magic Air Mushroom gives Expert Air Magic until the end of the week...\n\nSince you already have Expert Air Magic, the mushroom can't help you.",
+        "notVisitedTooltip": "Not Visited",
+        "visitedTooltip": "Visited"
+      }
+    }
+  },
+  "earthMagicMushroom": {
+    "name": "Magic Earth Mushroom",
+    "handler": "configurable",
+    "types": {
+      "earthMagicMushroom": {
+        "name": "Magic Earth Mushroom",
+        "description": "(Expert Earth Magic until end of week)",
+        "onVisitedMessage": "{Magic Earth Mushroom}\n\nYou have already visited a Magic Earth Mushroom this week.\nTry again next week.",
+        "visitMode": "bonus",
+        "rmg": {
+          "value": 2000,
+          "rarity": 20,
+          "zoneLimit": 1
+        },
+        "sounds": {
+          "ambient": [
+            "LOOPFAER"
+          ],
+          "visit": [
+            "LUCK"
+          ]
+        },
+        "rewards": [
+          {
+            "bonuses": [
+              {
+                "type": "MAGIC_SCHOOL_SKILL",
+                "subtype": "earth",
+                "val": 3,
+                "duration": "ONE_WEEK",
+                "valueType": "AT_LEAST"
+              }
+            ],
+            "message": "{Magic Earth Mushroom}\n\nThe Magic Earth Mushroom gives Expert Earth Magic until the end of the week...\n\nYou inhale the spores of the magic mushroom...\n\nYou can cast Earth Magic spells at Expert level!",
+            "limiter": {
+              "noneOf": [
+                {
+                  "secondary": {
+                    "earthMagic": 3
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "templates": {
+          "zobj017": {
+            "animation": "mapObjects/zobj017.def",
+            "mask": [
+              "VVVV",
+              "VVBV",
+              "VVAV"
+            ],
+            "visitableFrom": [
+              "---",
+              "+++",
+              "+++"
+            ]
+          }
+        },
+        "onEmptyMessage": "{Magic Earth Mushroom}\n\nThe Magic Earth Mushroom gives Expert Earth Magic until the end of the week...\n\nSince you already have Expert Earth Magic, the mushroom can't help you.",
+        "notVisitedTooltip": "Not Visited",
+        "visitedTooltip": "Visited"
+      }
+    }
+  },
+  "fireMagicMushroom": {
+    "name": "Magic Fire Mushroom",
+    "handler": "configurable",
+    "types": {
+      "fireMagicMushroom": {
+        "name": "Magic Fire Mushroom",
+        "description": "(Expert Fire Magic until end of week)",
+        "onVisitedMessage": "{Magic Fire Mushroom}\n\nYou have already visited a Magic Fire Mushroom this week.\nTry again next week.",
+        "visitMode": "bonus",
+        "rmg": {
+          "value": 2000,
+          "rarity": 20,
+          "zoneLimit": 1
+        },
+        "sounds": {
+          "ambient": [
+            "LOOPFAER"
+          ],
+          "visit": [
+            "LUCK"
+          ]
+        },
+        "rewards": [
+          {
+            "bonuses": [
+              {
+                "type": "MAGIC_SCHOOL_SKILL",
+                "subtype": "fire",
+                "val": 3,
+                "duration": "ONE_WEEK",
+                "valueType": "AT_LEAST"
+              }
+            ],
+            "message": "{Magic Fire Mushroom}\n\nThe Magic Fire Mushroom gives Expert Fire Magic until the end of the week...\n\nYou inhale the spores of the magic mushroom...\n\nYou can cast Fire Magic spells at Expert level!",
+            "limiter": {
+              "noneOf": [
+                {
+                  "secondary": {
+                    "fireMagic": 3
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "templates": {
+          "zobj023": {
+            "animation": "mapObjects/zobj023.def",
+            "mask": [
+              "VVV",
+              "VVV",
+              "VVV",
+              "VAV"
+            ],
+            "visitableFrom": [
+              "---",
+              "+++",
+              "+++"
+            ]
+          }
+        },
+        "onEmptyMessage": "{Magic Fire Mushroom}\n\nThe Magic Fire Mushroom gives Expert Fire Magic until the end of the week...\n\nSince you already have Expert Fire Magic, the mushroom can't help you.",
+        "notVisitedTooltip": "Not Visited",
+        "visitedTooltip": "Visited"
+      }
+    }
+  }
+}

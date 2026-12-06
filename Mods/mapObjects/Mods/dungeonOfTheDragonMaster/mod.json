@@ -1,0 +1,28 @@
+{
+  "name": "Dungeon of the Dragon Master (Script 53)",
+  "description": "An optional replacement for Dragon Utopia. Defeat Nicodemus’s Darkness Dragons and choose gold or experience in addition to the treasure.",
+  "modType": "Objects",
+  "author": "WoG script by Hermann the Weird, based on an idea by Janus",
+  "version": "0.1.1",
+  "keepDisabled": true,
+  "depends": [
+    "wake-of-gods.level8units"
+  ],
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "objects": [
+    "config/dungeonOfTheDragonMaster.json"
+  ],
+  "translations": [
+    "translations/english.json",
+    "config/translations/wikiEnglish.json"
+  ],
+  "polish": {
+    "name": "Loch Smoczego Mistrza (skrypt 53)",
+    "description": "Opcjonalnie zastępuje Smoczą Utopię. Pokonaj Smoki Ciemności Nikodemusa i wybierz złoto lub doświadczenie jako dodatek do skarbu.",
+    "translations": [
+      "translations/polish.json"
+    ]
+  }
+}

@@ -1,0 +1,180 @@
+{
+    "an-expansion.skills.warfare:warfare": {
+        "base": {
+            "effects": {
+                "ewmMastery": {
+                    "type": "BATTLE_EVENT_TRIGGER",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:artilleryMastery",
+                    "hidden": true,
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "core:ballista",
+                            "includeUpgrades": true
+                        }
+                    ],
+                    "val": 0,
+                    "valueType": "AT_LEAST"
+                },
+                "val4": {
+                    "valueType": "AT_MOST",
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "core:ballista",
+                            "includeUpgrades": true
+                        }
+                    ]
+                },
+                "xtra": {
+                    "type": "ADDITIONAL_ATTACK",
+                    "subtype": null,
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "core:ballista",
+                            "includeUpgrades": true
+                        }
+                    ]
+                },
+                "ewmWarfareChance2": {
+                    "type": "BONUS_DAMAGE_CHANCE",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2",
+                    "valueType": "BASE_NUMBER",
+                    "hidden": true
+                },
+                "ewmWarfarePower2": {
+                    "type": "BONUS_DAMAGE_PERCENTAGE",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2",
+                    "val": 100,
+                    "valueType": "BASE_NUMBER",
+                    "hidden": true
+                },
+                "ewmWarfareControl2": {
+                    "type": "MANUAL_CONTROL",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2",
+                    "val": 100,
+                    "valueType": "BASE_NUMBER",
+                    "hidden": true
+                },
+                "ewmWarfareChance3": {
+                    "type": "BONUS_DAMAGE_CHANCE",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3",
+                    "valueType": "BASE_NUMBER",
+                    "hidden": true
+                },
+                "ewmWarfarePower3": {
+                    "type": "BONUS_DAMAGE_PERCENTAGE",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3",
+                    "val": 100,
+                    "valueType": "BASE_NUMBER",
+                    "hidden": true
+                },
+                "ewmWarfareControl3": {
+                    "type": "MANUAL_CONTROL",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3",
+                    "val": 100,
+                    "valueType": "BASE_NUMBER",
+                    "hidden": true
+                },
+                "ewmWarfareChance4": {
+                    "type": "BONUS_DAMAGE_CHANCE",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4",
+                    "valueType": "BASE_NUMBER",
+                    "hidden": true
+                },
+                "ewmWarfarePower4": {
+                    "type": "BONUS_DAMAGE_PERCENTAGE",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4",
+                    "val": 100,
+                    "valueType": "BASE_NUMBER",
+                    "hidden": true
+                },
+                "ewmWarfareControl4": {
+                    "type": "MANUAL_CONTROL",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4",
+                    "val": 100,
+                    "valueType": "BASE_NUMBER",
+                    "hidden": true
+                },
+                "ewmWarfareChance5": {
+                    "type": "BONUS_DAMAGE_CHANCE",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5",
+                    "valueType": "BASE_NUMBER",
+                    "hidden": true
+                },
+                "ewmWarfarePower5": {
+                    "type": "BONUS_DAMAGE_PERCENTAGE",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5",
+                    "val": 100,
+                    "valueType": "BASE_NUMBER",
+                    "hidden": true
+                },
+                "ewmWarfareControl5": {
+                    "type": "MANUAL_CONTROL",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5",
+                    "val": 100,
+                    "valueType": "BASE_NUMBER",
+                    "hidden": true
+                }
+            }
+        },
+        "basic": {
+            "effects": {
+                "ewmMastery": {
+                    "val": 1
+                },
+                "ewmWarfareChance2": {
+                    "val": 50
+                },
+                "ewmWarfareChance3": {
+                    "val": 50
+                },
+                "ewmWarfareChance4": {
+                    "val": 50
+                },
+                "ewmWarfareChance5": {
+                    "val": 50
+                }
+            }
+        },
+        "advanced": {
+            "effects": {
+                "ewmMastery": {
+                    "val": 2
+                },
+                "ewmWarfareChance2": {
+                    "val": 75
+                },
+                "ewmWarfareChance3": {
+                    "val": 75
+                },
+                "ewmWarfareChance4": {
+                    "val": 75
+                },
+                "ewmWarfareChance5": {
+                    "val": 75
+                }
+            }
+        },
+        "expert": {
+            "effects": {
+                "ewmMastery": {
+                    "val": 3
+                },
+                "ewmWarfareChance2": {
+                    "val": 100
+                },
+                "ewmWarfareChance3": {
+                    "val": 100
+                },
+                "ewmWarfareChance4": {
+                    "val": 100
+                },
+                "ewmWarfareChance5": {
+                    "val": 100
+                }
+            }
+        }
+    }
+}

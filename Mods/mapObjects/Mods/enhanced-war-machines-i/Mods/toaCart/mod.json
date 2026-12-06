@@ -1,0 +1,17 @@
+{
+    "name": "Tears of Ashan Ammo Cart",
+    "description": "Optional Ammo Cart compatibility patch.",
+    "version": "1.0.0",
+    "author": "WoG port project",
+    "modType": "Compatibility",
+    "depends": [
+        "tears-of-ashan"
+    ],
+    "skills": [
+        "config/skills.json"
+    ],
+    "polish": {
+        "name": "Wóz – Tears of Ashan",
+        "description": "Opcjonalny moduł zgodności wozu z amunicją."
+    }
+}

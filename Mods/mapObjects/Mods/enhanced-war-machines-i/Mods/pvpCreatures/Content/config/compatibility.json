@@ -1,0 +1,38 @@
+{
+    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2": {
+        "damage": {
+            "min": 3,
+            "max": 4
+        },
+        "cost": {
+            "gold": 1500
+        }
+    },
+    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3": {
+        "damage": {
+            "min": 3,
+            "max": 4
+        },
+        "cost": {
+            "gold": 1500
+        }
+    },
+    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4": {
+        "damage": {
+            "min": 3,
+            "max": 4
+        },
+        "cost": {
+            "gold": 1500
+        }
+    },
+    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5": {
+        "damage": {
+            "min": 3,
+            "max": 4
+        },
+        "cost": {
+            "gold": 1500
+        }
+    }
+}

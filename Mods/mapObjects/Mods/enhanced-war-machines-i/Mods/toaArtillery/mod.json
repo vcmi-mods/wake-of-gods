@@ -1,0 +1,17 @@
+{
+    "name": "Tears of Ashan – Artillery Compatibility",
+    "description": "Tears of Ashan – Artillery Compatibility for Ballista levels 1–5.",
+    "version": "1.0.0",
+    "author": "WoG port project",
+    "modType": "Compatibility",
+    "depends": [
+        "tears-of-ashan"
+    ],
+    "skills": [
+        "config/compatibility.json"
+    ],
+    "polish": {
+        "name": "Zgodność z Tears of Ashan – Artyleria",
+        "description": "Zgodność z Tears of Ashan – Artyleria – balisty poziomów 1–5."
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "name": "Tears of Ashan – Rune of Thunder Compatibility",
+    "description": "Tears of Ashan – Rune of Thunder Compatibility for Ballista levels 1–5.",
+    "version": "1.0.0",
+    "author": "WoG port project",
+    "modType": "Compatibility",
+    "depends": [
+        "tears-of-ashan"
+    ],
+    "spells": [
+        "config/compatibility.json"
+    ],
+    "polish": {
+        "name": "Zgodność z Tears of Ashan – Runa Gromu",
+        "description": "Zgodność z Tears of Ashan – Runa Gromu – balisty poziomów 1–5."
+    }
+}

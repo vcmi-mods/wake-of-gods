@@ -1,0 +1,17 @@
+{
+    "name": "Moon Artifacts – Ballista Compatibility",
+    "description": "Moon Artifacts – Ballista Compatibility (levels 1–5).",
+    "version": "1.0.0",
+    "author": "WoG port project",
+    "modType": "Compatibility",
+    "depends": [
+        "moon-artifacts"
+    ],
+    "polish": {
+        "name": "Zgodność z Moon Artifacts – balista",
+        "description": "Zgodność z Moon Artifacts – balista (poziomy 1–5)."
+    },
+    "artifacts": [
+        "config/compatibility.json"
+    ]
+}

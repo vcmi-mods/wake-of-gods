@@ -1,0 +1,133 @@
+{
+  "retreat-town:08wangQuan": {
+    "specialty": {
+      "bonuses": {
+        "ewmballistaAttacksL2": {
+          "type": "ADDITIONAL_ATTACK",
+          "val": 5,
+          "valueType": "PERCENT_TO_TARGET_TYPE",
+          "targetSourceType": "SECONDARY_SKILL",
+          "updater": "TIMES_HERO_LEVEL",
+          "limiters": [
+            {
+              "type": "CREATURE_TYPE_LIMITER",
+              "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
+            }
+          ]
+        },
+        "ewmballistaAttacksL3": {
+          "type": "ADDITIONAL_ATTACK",
+          "val": 5,
+          "valueType": "PERCENT_TO_TARGET_TYPE",
+          "targetSourceType": "SECONDARY_SKILL",
+          "updater": "TIMES_HERO_LEVEL",
+          "limiters": [
+            {
+              "type": "CREATURE_TYPE_LIMITER",
+              "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
+            }
+          ]
+        },
+        "ewmballistaAttacksL4": {
+          "type": "ADDITIONAL_ATTACK",
+          "val": 5,
+          "valueType": "PERCENT_TO_TARGET_TYPE",
+          "targetSourceType": "SECONDARY_SKILL",
+          "updater": "TIMES_HERO_LEVEL",
+          "limiters": [
+            {
+              "type": "CREATURE_TYPE_LIMITER",
+              "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
+            }
+          ]
+        },
+        "ewmballistaAttacksL5": {
+          "type": "ADDITIONAL_ATTACK",
+          "val": 5,
+          "valueType": "PERCENT_TO_TARGET_TYPE",
+          "targetSourceType": "SECONDARY_SKILL",
+          "updater": "TIMES_HERO_LEVEL",
+          "limiters": [
+            {
+              "type": "CREATURE_TYPE_LIMITER",
+              "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5"
+            }
+          ]
+        },
+        "ewmballistaDamageChanceL2": {
+          "type": "BONUS_DAMAGE_CHANCE",
+          "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2",
+          "val": 5,
+          "valueType": "PERCENT_TO_TARGET_TYPE",
+          "targetSourceType": "SECONDARY_SKILL",
+          "updater": "TIMES_HERO_LEVEL"
+        },
+        "ewmballistaDamageChanceL3": {
+          "type": "BONUS_DAMAGE_CHANCE",
+          "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3",
+          "val": 5,
+          "valueType": "PERCENT_TO_TARGET_TYPE",
+          "targetSourceType": "SECONDARY_SKILL",
+          "updater": "TIMES_HERO_LEVEL"
+        },
+        "ewmballistaDamageChanceL4": {
+          "type": "BONUS_DAMAGE_CHANCE",
+          "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4",
+          "val": 5,
+          "valueType": "PERCENT_TO_TARGET_TYPE",
+          "targetSourceType": "SECONDARY_SKILL",
+          "updater": "TIMES_HERO_LEVEL"
+        },
+        "ewmballistaDamageChanceL5": {
+          "type": "BONUS_DAMAGE_CHANCE",
+          "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5",
+          "val": 5,
+          "valueType": "PERCENT_TO_TARGET_TYPE",
+          "targetSourceType": "SECONDARY_SKILL",
+          "updater": "TIMES_HERO_LEVEL"
+        },
+        "ewmballistaDamagePercentageL2": {
+          "type": "BONUS_DAMAGE_PERCENTAGE",
+          "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2",
+          "val": 5,
+          "valueType": "PERCENT_TO_TARGET_TYPE",
+          "targetSourceType": "SECONDARY_SKILL",
+          "updater": "TIMES_HERO_LEVEL"
+        },
+        "ewmballistaDamagePercentageL3": {
+          "type": "BONUS_DAMAGE_PERCENTAGE",
+          "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3",
+          "val": 5,
+          "valueType": "PERCENT_TO_TARGET_TYPE",
+          "targetSourceType": "SECONDARY_SKILL",
+          "updater": "TIMES_HERO_LEVEL"
+        },
+        "ewmballistaDamagePercentageL4": {
+          "type": "BONUS_DAMAGE_PERCENTAGE",
+          "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4",
+          "val": 5,
+          "valueType": "PERCENT_TO_TARGET_TYPE",
+          "targetSourceType": "SECONDARY_SKILL",
+          "updater": "TIMES_HERO_LEVEL"
+        },
+        "ewmballistaDamagePercentageL5": {
+          "type": "BONUS_DAMAGE_PERCENTAGE",
+          "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5",
+          "val": 5,
+          "valueType": "PERCENT_TO_TARGET_TYPE",
+          "targetSourceType": "SECONDARY_SKILL",
+          "updater": "TIMES_HERO_LEVEL"
+        },
+        "ballistaDefenceReduction": {
+          "limiters": [
+            {
+              "type": "CREATURE_TYPE_LIMITER",
+              "creature": "ballista",
+              "includeUpgrades": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,389 @@
+{
+  "forgottenShrine": {
+    "name": "Forgotten Shrine",
+    "handler": "configurable",
+    "types": {
+      "forgottenShrine": {
+        "name": "Forgotten Shrine",
+        "description": "(Random Expert spell for the next battle)",
+        "compatibilityIdentifiers": [
+          "zobj016"
+        ],
+        "rmg": {
+          "value": 8500,
+          "rarity": 25,
+          "zoneLimit": 1
+        },
+        "templates": {
+          "forgottenShrine": {
+            "animation": "mapObjects/zobj016.def",
+            "mask": [
+              "VV",
+              "VA"
+            ],
+            "visitableFrom": [
+              "+++",
+              "+++",
+              "+++"
+            ]
+          }
+        },
+        "sounds": {
+          "visit": [
+            "MYSTERY"
+          ]
+        },
+        "visitMode": "bonus",
+        "selectMode": "selectRandom",
+        "blockedVisitable": true,
+        "canRefuse": true,
+        "rewards": [
+          {
+            "limiter": {
+              "movePoints": 201
+            },
+            "movePercentage": 0,
+            "bonuses": [
+              {
+                "type": "OPENING_BATTLE_SPELL",
+                "subtype": "shield",
+                "val": 50,
+                "addInfo": 3,
+                "duration": "ONE_BATTLE",
+                "description": "An ancient spirit has granted you a blessing for your next battle."
+              }
+            ],
+            "message": "{Forgotten Shrine}\n\nYou have reached a shrine, abandoned by its servants long ago.\n\nThe spirits inhabiting this place are still strong. Will you enter the shrine and pray?\n\nIf you pray, the spirits will grant your troops a random blessing for the next battle. The prayer will exhaust all your remaining movement points."
+          },
+          {
+            "limiter": {
+              "movePoints": 201
+            },
+            "movePercentage": 0,
+            "bonuses": [
+              {
+                "type": "OPENING_BATTLE_SPELL",
+                "subtype": "airShield",
+                "val": 50,
+                "addInfo": 3,
+                "duration": "ONE_BATTLE",
+                "description": "An ancient spirit has granted you a blessing for your next battle."
+              }
+            ],
+            "message": "{Forgotten Shrine}\n\nYou have reached a shrine, abandoned by its servants long ago.\n\nThe spirits inhabiting this place are still strong. Will you enter the shrine and pray?\n\nIf you pray, the spirits will grant your troops a random blessing for the next battle. The prayer will exhaust all your remaining movement points."
+          },
+          {
+            "limiter": {
+              "movePoints": 201
+            },
+            "movePercentage": 0,
+            "bonuses": [
+              {
+                "type": "OPENING_BATTLE_SPELL",
+                "subtype": "fireShield",
+                "val": 50,
+                "addInfo": 3,
+                "duration": "ONE_BATTLE",
+                "description": "An ancient spirit has granted you a blessing for your next battle."
+              }
+            ],
+            "message": "{Forgotten Shrine}\n\nYou have reached a shrine, abandoned by its servants long ago.\n\nThe spirits inhabiting this place are still strong. Will you enter the shrine and pray?\n\nIf you pray, the spirits will grant your troops a random blessing for the next battle. The prayer will exhaust all your remaining movement points."
+          },
+          {
+            "limiter": {
+              "movePoints": 201
+            },
+            "movePercentage": 0,
+            "bonuses": [
+              {
+                "type": "OPENING_BATTLE_SPELL",
+                "subtype": "protectAir",
+                "val": 50,
+                "addInfo": 3,
+                "duration": "ONE_BATTLE",
+                "description": "An ancient spirit has granted you a blessing for your next battle."
+              }
+            ],
+            "message": "{Forgotten Shrine}\n\nYou have reached a shrine, abandoned by its servants long ago.\n\nThe spirits inhabiting this place are still strong. Will you enter the shrine and pray?\n\nIf you pray, the spirits will grant your troops a random blessing for the next battle. The prayer will exhaust all your remaining movement points."
+          },
+          {
+            "limiter": {
+              "movePoints": 201
+            },
+            "movePercentage": 0,
+            "bonuses": [
+              {
+                "type": "OPENING_BATTLE_SPELL",
+                "subtype": "protectFire",
+                "val": 50,
+                "addInfo": 3,
+                "duration": "ONE_BATTLE",
+                "description": "An ancient spirit has granted you a blessing for your next battle."
+              }
+            ],
+            "message": "{Forgotten Shrine}\n\nYou have reached a shrine, abandoned by its servants long ago.\n\nThe spirits inhabiting this place are still strong. Will you enter the shrine and pray?\n\nIf you pray, the spirits will grant your troops a random blessing for the next battle. The prayer will exhaust all your remaining movement points."
+          },
+          {
+            "limiter": {
+              "movePoints": 201
+            },
+            "movePercentage": 0,
+            "bonuses": [
+              {
+                "type": "OPENING_BATTLE_SPELL",
+                "subtype": "protectWater",
+                "val": 50,
+                "addInfo": 3,
+                "duration": "ONE_BATTLE",
+                "description": "An ancient spirit has granted you a blessing for your next battle."
+              }
+            ],
+            "message": "{Forgotten Shrine}\n\nYou have reached a shrine, abandoned by its servants long ago.\n\nThe spirits inhabiting this place are still strong. Will you enter the shrine and pray?\n\nIf you pray, the spirits will grant your troops a random blessing for the next battle. The prayer will exhaust all your remaining movement points."
+          },
+          {
+            "limiter": {
+              "movePoints": 201
+            },
+            "movePercentage": 0,
+            "bonuses": [
+              {
+                "type": "OPENING_BATTLE_SPELL",
+                "subtype": "protectEarth",
+                "val": 50,
+                "addInfo": 3,
+                "duration": "ONE_BATTLE",
+                "description": "An ancient spirit has granted you a blessing for your next battle."
+              }
+            ],
+            "message": "{Forgotten Shrine}\n\nYou have reached a shrine, abandoned by its servants long ago.\n\nThe spirits inhabiting this place are still strong. Will you enter the shrine and pray?\n\nIf you pray, the spirits will grant your troops a random blessing for the next battle. The prayer will exhaust all your remaining movement points."
+          },
+          {
+            "limiter": {
+              "movePoints": 201
+            },
+            "movePercentage": 0,
+            "bonuses": [
+              {
+                "type": "OPENING_BATTLE_SPELL",
+                "subtype": "antiMagic",
+                "val": 50,
+                "addInfo": 3,
+                "duration": "ONE_BATTLE",
+                "description": "An ancient spirit has granted you a blessing for your next battle."
+              }
+            ],
+            "message": "{Forgotten Shrine}\n\nYou have reached a shrine, abandoned by its servants long ago.\n\nThe spirits inhabiting this place are still strong. Will you enter the shrine and pray?\n\nIf you pray, the spirits will grant your troops a random blessing for the next battle. The prayer will exhaust all your remaining movement points."
+          },
+          {
+            "limiter": {
+              "movePoints": 201
+            },
+            "movePercentage": 0,
+            "bonuses": [
+              {
+                "type": "OPENING_BATTLE_SPELL",
+                "subtype": "bless",
+                "val": 50,
+                "addInfo": 3,
+                "duration": "ONE_BATTLE",
+                "description": "An ancient spirit has granted you a blessing for your next battle."
+              }
+            ],
+            "message": "{Forgotten Shrine}\n\nYou have reached a shrine, abandoned by its servants long ago.\n\nThe spirits inhabiting this place are still strong. Will you enter the shrine and pray?\n\nIf you pray, the spirits will grant your troops a random blessing for the next battle. The prayer will exhaust all your remaining movement points."
+          },
+          {
+            "limiter": {
+              "movePoints": 201
+            },
+            "movePercentage": 0,
+            "bonuses": [
+              {
+                "type": "OPENING_BATTLE_SPELL",
+                "subtype": "bloodlust",
+                "val": 50,
+                "addInfo": 3,
+                "duration": "ONE_BATTLE",
+                "description": "An ancient spirit has granted you a blessing for your next battle."
+              }
+            ],
+            "message": "{Forgotten Shrine}\n\nYou have reached a shrine, abandoned by its servants long ago.\n\nThe spirits inhabiting this place are still strong. Will you enter the shrine and pray?\n\nIf you pray, the spirits will grant your troops a random blessing for the next battle. The prayer will exhaust all your remaining movement points."
+          },
+          {
+            "limiter": {
+              "movePoints": 201
+            },
+            "movePercentage": 0,
+            "bonuses": [
+              {
+                "type": "OPENING_BATTLE_SPELL",
+                "subtype": "precision",
+                "val": 50,
+                "addInfo": 3,
+                "duration": "ONE_BATTLE",
+                "description": "An ancient spirit has granted you a blessing for your next battle."
+              }
+            ],
+            "message": "{Forgotten Shrine}\n\nYou have reached a shrine, abandoned by its servants long ago.\n\nThe spirits inhabiting this place are still strong. Will you enter the shrine and pray?\n\nIf you pray, the spirits will grant your troops a random blessing for the next battle. The prayer will exhaust all your remaining movement points."
+          },
+          {
+            "limiter": {
+              "movePoints": 201
+            },
+            "movePercentage": 0,
+            "bonuses": [
+              {
+                "type": "OPENING_BATTLE_SPELL",
+                "subtype": "stoneSkin",
+                "val": 50,
+                "addInfo": 3,
+                "duration": "ONE_BATTLE",
+                "description": "An ancient spirit has granted you a blessing for your next battle."
+              }
+            ],
+            "message": "{Forgotten Shrine}\n\nYou have reached a shrine, abandoned by its servants long ago.\n\nThe spirits inhabiting this place are still strong. Will you enter the shrine and pray?\n\nIf you pray, the spirits will grant your troops a random blessing for the next battle. The prayer will exhaust all your remaining movement points."
+          },
+          {
+            "limiter": {
+              "movePoints": 201
+            },
+            "movePercentage": 0,
+            "bonuses": [
+              {
+                "type": "OPENING_BATTLE_SPELL",
+                "subtype": "prayer",
+                "val": 50,
+                "addInfo": 3,
+                "duration": "ONE_BATTLE",
+                "description": "An ancient spirit has granted you a blessing for your next battle."
+              }
+            ],
+            "message": "{Forgotten Shrine}\n\nYou have reached a shrine, abandoned by its servants long ago.\n\nThe spirits inhabiting this place are still strong. Will you enter the shrine and pray?\n\nIf you pray, the spirits will grant your troops a random blessing for the next battle. The prayer will exhaust all your remaining movement points."
+          },
+          {
+            "limiter": {
+              "movePoints": 201
+            },
+            "movePercentage": 0,
+            "bonuses": [
+              {
+                "type": "OPENING_BATTLE_SPELL",
+                "subtype": "mirth",
+                "val": 50,
+                "addInfo": 3,
+                "duration": "ONE_BATTLE",
+                "description": "An ancient spirit has granted you a blessing for your next battle."
+              }
+            ],
+            "message": "{Forgotten Shrine}\n\nYou have reached a shrine, abandoned by its servants long ago.\n\nThe spirits inhabiting this place are still strong. Will you enter the shrine and pray?\n\nIf you pray, the spirits will grant your troops a random blessing for the next battle. The prayer will exhaust all your remaining movement points."
+          },
+          {
+            "limiter": {
+              "movePoints": 201
+            },
+            "movePercentage": 0,
+            "bonuses": [
+              {
+                "type": "OPENING_BATTLE_SPELL",
+                "subtype": "fortune",
+                "val": 50,
+                "addInfo": 3,
+                "duration": "ONE_BATTLE",
+                "description": "An ancient spirit has granted you a blessing for your next battle."
+              }
+            ],
+            "message": "{Forgotten Shrine}\n\nYou have reached a shrine, abandoned by its servants long ago.\n\nThe spirits inhabiting this place are still strong. Will you enter the shrine and pray?\n\nIf you pray, the spirits will grant your troops a random blessing for the next battle. The prayer will exhaust all your remaining movement points."
+          },
+          {
+            "limiter": {
+              "movePoints": 201
+            },
+            "movePercentage": 0,
+            "bonuses": [
+              {
+                "type": "OPENING_BATTLE_SPELL",
+                "subtype": "haste",
+                "val": 50,
+                "addInfo": 3,
+                "duration": "ONE_BATTLE",
+                "description": "An ancient spirit has granted you a blessing for your next battle."
+              }
+            ],
+            "message": "{Forgotten Shrine}\n\nYou have reached a shrine, abandoned by its servants long ago.\n\nThe spirits inhabiting this place are still strong. Will you enter the shrine and pray?\n\nIf you pray, the spirits will grant your troops a random blessing for the next battle. The prayer will exhaust all your remaining movement points."
+          },
+          {
+            "limiter": {
+              "movePoints": 201
+            },
+            "movePercentage": 0,
+            "bonuses": [
+              {
+                "type": "OPENING_BATTLE_SPELL",
+                "subtype": "slayer",
+                "val": 50,
+                "addInfo": 3,
+                "duration": "ONE_BATTLE",
+                "description": "An ancient spirit has granted you a blessing for your next battle."
+              }
+            ],
+            "message": "{Forgotten Shrine}\n\nYou have reached a shrine, abandoned by its servants long ago.\n\nThe spirits inhabiting this place are still strong. Will you enter the shrine and pray?\n\nIf you pray, the spirits will grant your troops a random blessing for the next battle. The prayer will exhaust all your remaining movement points."
+          },
+          {
+            "limiter": {
+              "movePoints": 201
+            },
+            "movePercentage": 0,
+            "bonuses": [
+              {
+                "type": "OPENING_BATTLE_SPELL",
+                "subtype": "frenzy",
+                "val": 50,
+                "addInfo": 3,
+                "duration": "ONE_BATTLE",
+                "description": "An ancient spirit has granted you a blessing for your next battle."
+              }
+            ],
+            "message": "{Forgotten Shrine}\n\nYou have reached a shrine, abandoned by its servants long ago.\n\nThe spirits inhabiting this place are still strong. Will you enter the shrine and pray?\n\nIf you pray, the spirits will grant your troops a random blessing for the next battle. The prayer will exhaust all your remaining movement points."
+          },
+          {
+            "limiter": {
+              "movePoints": 201
+            },
+            "movePercentage": 0,
+            "bonuses": [
+              {
+                "type": "OPENING_BATTLE_SPELL",
+                "subtype": "counterstrike",
+                "val": 50,
+                "addInfo": 3,
+                "duration": "ONE_BATTLE",
+                "description": "An ancient spirit has granted you a blessing for your next battle."
+              }
+            ],
+            "message": "{Forgotten Shrine}\n\nYou have reached a shrine, abandoned by its servants long ago.\n\nThe spirits inhabiting this place are still strong. Will you enter the shrine and pray?\n\nIf you pray, the spirits will grant your troops a random blessing for the next battle. The prayer will exhaust all your remaining movement points."
+          },
+          {
+            "limiter": {
+              "movePoints": 201
+            },
+            "movePercentage": 0,
+            "bonuses": [
+              {
+                "type": "OPENING_BATTLE_SPELL",
+                "subtype": "magicMirror",
+                "val": 50,
+                "addInfo": 3,
+                "duration": "ONE_BATTLE",
+                "description": "An ancient spirit has granted you a blessing for your next battle."
+              }
+            ],
+            "message": "{Forgotten Shrine}\n\nYou have reached a shrine, abandoned by its servants long ago.\n\nThe spirits inhabiting this place are still strong. Will you enter the shrine and pray?\n\nIf you pray, the spirits will grant your troops a random blessing for the next battle. The prayer will exhaust all your remaining movement points."
+          }
+        ],
+        "onVisitedMessage": "{Forgotten Shrine}\n\nYou already have the blessing of an ancient spirit upon your army. A prayer at the altar right now will not result in anything... beneficial.",
+        "onEmptyMessage": "{Forgotten Shrine}\n\nThe prayer requires a good amount of spiritual and physical power. You will need rest before praying.\n\nYou must have more than 200 movement points left.",
+        "notVisitedTooltip": "(Not visited)",
+        "visitedTooltip": "(Visited)"
+      }
+    }
+  }
+}

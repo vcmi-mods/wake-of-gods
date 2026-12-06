@@ -1,0 +1,29 @@
+{
+  "astralSpirit1": {
+    "description": "Astral Spirit is a commander who can cast Counterstrike and reduces incoming spell damage. Commanders develop through their own experience system rather than Stack Experience."
+  },
+  "brute1": {
+    "description": "Brute is a commander who can cast Bloodlust and reduces incoming spell damage. Commanders develop through their own experience system rather than Stack Experience."
+  },
+  "hierophant1": {
+    "description": "Hierophant is a commander who can cast Shield and reduces incoming spell damage. Commanders develop through their own experience system rather than Stack Experience."
+  },
+  "ogreLeader1": {
+    "description": "Ogre Leader is a commander who can cast Stone Skin and reduces incoming spell damage. Commanders develop through their own experience system rather than Stack Experience."
+  },
+  "paladin1": {
+    "description": "Paladin is a commander who can cast Cure and reduces incoming spell damage. Commanders develop through their own experience system rather than Stack Experience."
+  },
+  "shaman1": {
+    "description": "Shaman is a commander who can cast Haste and reduces incoming spell damage. Commanders develop through their own experience system rather than Stack Experience."
+  },
+  "soulEater1": {
+    "description": "Soul Eater is a commander who can cast Animate Dead and reduces incoming spell damage. Its effective spell power is one quarter of its normal value (rounded down, minimum 1). Commanders develop through their own experience system rather than Stack Experience."
+  },
+  "succubus1": {
+    "description": "Succubus is a commander who can cast Fire Shield and reduces incoming spell damage. Commanders develop through their own experience system rather than Stack Experience."
+  },
+  "templeGuardian1": {
+    "description": "Temple Guardian is a commander who can cast Precision and reduces incoming spell damage. Commanders develop through their own experience system rather than Stack Experience."
+  }
+}

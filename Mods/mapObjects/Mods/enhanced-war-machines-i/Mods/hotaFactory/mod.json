@@ -1,0 +1,17 @@
+{
+    "name": "HotA Factory Compatibility",
+    "description": "Preserves the ranged-retaliation immunity of all upgraded Ballistas.",
+    "version": "1.0.0",
+    "modType": "Compatibility",
+    "depends": [
+        "hota.factory"
+    ],
+    "creatures": [
+        "config/compatibility.json"
+    ],
+    "polish": {
+        "name": "Zgodność z HotA – Fabryka",
+        "description": "Zachowuje blokowanie kontrataku dystansowego dla wszystkich poziomów balisty."
+    },
+    "author": "WoG port project"
+}

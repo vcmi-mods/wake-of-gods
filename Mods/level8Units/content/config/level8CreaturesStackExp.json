@@ -1,1634 +1,802 @@
 {
-	"bloodDragon" : {
-		"stackExperience" : [
-			{
-				"bonus" : {
-					"type" : "PRIMARY_SKILL",
-					"subtype" : "attack"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "PRIMARY_SKILL",
-					"subtype" : "defence"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageBoth"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACK_HEALTH",
-					"valueType" : "PERCENT_TO_BASE"
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACKS_SPEED"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					1,
-					1,
-					2,
-					2,
-					2,
-					2,
-					3
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "SPELL_AFTER_ATTACK",
-					"subtype" : "age" //diffirent than WoG, here - % chance to cast, in WoG - % of aging
-				},
-				"values" : [
-					25,
-					30,
-					35,
-					40,
-					45,
-					50,
-					55,
-					60,
-					65,
-					70
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "NEGATIVE_EFFECTS_IMMUNITY",
-					"subtype" : "fire"
-				},
-				"values" : [
-					false,
-					false,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "NEGATIVE_EFFECTS_IMMUNITY",
-					"subtype" : "earth"
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "NEGATIVE_EFFECTS_IMMUNITY",
-					"subtype" : "water"
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "NEGATIVE_EFFECTS_IMMUNITY",
-					"subtype" : "air"
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "FEARFUL", //old fear
-					"propagator" : "BATTLE_WIDE",
-					"propagationUpdater" : "BONUS_OWNER_UPDATER",
-					"val" : 10,
-					"limiters" : [
-						"OPPOSITE_SIDE",
-						{
-							"type" : "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType" : "LIVING"
-						}
-					]
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true
-				]
-			}
-		]
-	},
-
-	"darknessDragon" : {
-		"stackExperience" : [
-			{
-				"bonus" : {
-					"type" : "PRIMARY_SKILL",
-					"subtype" : "attack"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "PRIMARY_SKILL",
-					"subtype" : "defence"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageBoth"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACK_HEALTH",
-					"valueType" : "PERCENT_TO_BASE"
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACKS_SPEED"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					1,
-					1,
-					2,
-					2,
-					2,
-					2,
-					3
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "HATE",
-					"subtype" : "lordOfThunder"
-				},
-				"values" : [
-					10,
-					20,
-					30,
-					40,
-					50,
-					60,
-					70,
-					80,
-					90,
-					100
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "BLOCKS_RETALIATION"
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "SPELL_AFTER_ATTACK",
-					"subtype" : "berserk",
-					"addInfo" : [
-						2,
-						2
-					]
-				},
-				"values" : [
-					3,
-					6,
-					9,
-					12,
-					15,
-					18,
-					21,
-					24,
-					27,
-					30
-				]
-			}
-		]
-	},
-
-	"diamondDragon" : {
-		"stackExperience" : [
-			{
-				"bonus" : {
-					"type" : "PRIMARY_SKILL",
-					"subtype" : "attack"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "PRIMARY_SKILL",
-					"subtype" : "defence"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageBoth"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACK_HEALTH",
-					"valueType" : "PERCENT_TO_BASE"
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACKS_SPEED"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					1,
-					1,
-					2,
-					2,
-					2,
-					2,
-					3
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "SPELL_RESISTANCE_AURA"
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "HATE",
-					"subtype" : "bloodDragon"
-				},
-				"values" : [
-					10,
-					20,
-					30,
-					40,
-					50,
-					60,
-					70,
-					80,
-					90,
-					100
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "RECEPTIVE"
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true
-				]
-			}
-			//			{
-			//				"bonus" : //				{
-			//					"type" : "DEFLECTOR", //nie ma takiego WoG bonus
-			//				},
-			//				"values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
-			//			}
-		]
-	},
-
-	"ghostBehemoth" : {
-		"stackExperience" : [
-			{
-				"bonus" : {
-					"type" : "PRIMARY_SKILL",
-					"subtype" : "attack"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "PRIMARY_SKILL",
-					"subtype" : "defence"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageBoth"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACK_HEALTH",
-					"valueType" : "PERCENT_TO_BASE"
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACKS_SPEED"
-				},
-				"values" : [
-					0,
-					0,
-					2,
-					3,
-					3,
-					4,
-					4,
-					4,
-					4,
-					5
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "FEARFUL", //old fear
-					"propagator" : "BATTLE_WIDE",
-					"propagationUpdater" : "BONUS_OWNER_UPDATER",
-					"val" : 10,
-					"limiters" : [
-						"OPPOSITE_SIDE",
-						{
-							"type" : "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType" : "LIVING"
-						}
-					]
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "ADDITIONAL_ATTACK"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					0,
-					0,
-					1,
-					1,
-					1,
-					1
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "SPELL_DAMAGE_REDUCTION",
-					"subtype" : "any"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					0,
-					0,
-					100,
-					100,
-					100,
-					100
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "SPELL_IMMUNITY",
-					"subtype" : "blind",
-					"addInfo" : 0
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true
-				]
-			}
-		]
-	},
-
-	"hellBaron" : {
-		"stackExperience" : [
-			{
-				"bonus" : {
-					"type" : "PRIMARY_SKILL",
-					"subtype" : "attack"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "PRIMARY_SKILL",
-					"subtype" : "defence"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageBoth"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACK_HEALTH",
-					"valueType" : "PERCENT_TO_BASE"
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACKS_SPEED"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					1,
-					2,
-					2,
-					3,
-					4,
-					5
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "NEGATIVE_EFFECTS_IMMUNITY",
-					"subtype" : "fire"
-				},
-				"values" : [
-					false,
-					false,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "NEGATIVE_EFFECTS_IMMUNITY",
-					"subtype" : "earth"
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "MIND_IMMUNITY" // Not Immune Beneficial Mind Spells
-					// "subtype" : 1 //all except positive - TODO - implement
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "MAGIC_RESISTANCE"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					0,
-					10,
-					20,
-					30,
-					40,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "SPELL_BEFORE_ATTACK",
-					"subtype" : "sorrow",
-					"addInfo" : [
-						3,
-						2
-					]
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			}
-		]
-	},
-
-	"hellHydra" : {
-		"stackExperience" : [
-			{
-				"bonus" : {
-					"type" : "PRIMARY_SKILL",
-					"subtype" : "attack"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "PRIMARY_SKILL",
-					"subtype" : "defence"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageBoth"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACK_HEALTH",
-					"valueType" : "PERCENT_TO_BASE"
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACKS_SPEED"
-				},
-				"values" : [
-					0,
-					1,
-					1,
-					2,
-					2,
-					4,
-					4,
-					5,
-					5,
-					6
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "DEFENSIVE_STANCE",
-					"valueType" : "PERCENT_TO_BASE"
-				},
-				"values" : [
-					4,
-					8,
-					12,
-					16,
-					20,
-					24,
-					28,
-					32,
-					36,
-					40
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "PRIMARY_SKILL",
-					"subtype" : "defence"
-				},
-				"values" : [
-					1,
-					1,
-					2,
-					2,
-					3,
-					3,
-					4,
-					4,
-					4,
-					4
-				]
-			},
-			//			{
-			//				"bonus" : //				{
-			//					"type" : "DEFLECTOR",
-			//					"subtype" : 50,
-			//				},
-			//				"values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
-			//			},
-			{
-				"bonus" : {
-					"type" : "NEGATIVE_EFFECTS_IMMUNITY",
-					"subtype" : "fire"
-				},
-				"values" : [
-					false,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "LEVEL_SPELL_IMMUNITY"
-					//"subtype" : 1, // except beneficial - TODO - Implement
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					1,
-					1,
-					1,
-					1,
-					1,
-					1,
-					1
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "ADDITIONAL_RETALIATION"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					1,
-					1,
-					2,
-					2,
-					3,
-					4
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
-					"subtype" : "enchanted",
-					"addInfo" : {
-						"spell" : "fireShield"
-					}
-				},
-				"values" : [
-					0,
-					0,
-					1,
-					1,
-					2,
-					2,
-					3,
-					3,
-					3,
-					3
-				]
-			}
-		]
-	},
-
-	"lordOfThunder" : {
-		"stackExperience" : [
-			{
-				"bonus" : {
-					"type" : "PRIMARY_SKILL",
-					"subtype" : "attack"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "PRIMARY_SKILL",
-					"subtype" : "defence"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageBoth"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACK_HEALTH",
-					"valueType" : "PERCENT_TO_BASE"
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACKS_SPEED"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					1,
-					1,
-					2,
-					2,
-					2,
-					2,
-					3
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "MAGIC_RESISTANCE"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					0,
-					10,
-					20,
-					30,
-					40,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "HATE",
-					"subtype" : "darknessDragon"
-				},
-				"values" : [
-					10,
-					20,
-					30,
-					40,
-					50,
-					60,
-					70,
-					80,
-					90,
-					100
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "MIND_IMMUNITY" // Not Immune Beneficial Mind Spells
-					// "subtype" : 1 //all except positive - TODO - implement
-				},
-				"values" : [
-					false,
-					false,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "NEGATIVE_EFFECTS_IMMUNITY",
-					"subtype" : "air"
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "NO_WALL_PENALTY"
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "NO_DISTANCE_PENALTY"
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true
-				]
-			}
-		]
-	},
-
-	"sacredPhoenix" : {
-		"stackExperience" : [
-			{
-				"bonus" : {
-					"type" : "PRIMARY_SKILL",
-					"subtype" : "attack"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "PRIMARY_SKILL",
-					"subtype" : "defence"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageBoth"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACK_HEALTH",
-					"valueType" : "PERCENT_TO_BASE"
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACKS_SPEED"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					1,
-					1,
-					2,
-					2,
-					2,
-					2,
-					3
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "ADDITIONAL_RETALIATION"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					1,
-					1,
-					1,
-					1,
-					1,
-					2
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CASTS" //more casts more rebirths
-				},
-				"values" : [
-					0,
-					0,
-					1,
-					1,
-					1,
-					1,
-					2,
-					2,
-					3,
-					3
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "FEARFUL", //old fearless
-					"valueType" : "INDEPENDENT_MAX",
-					"val" : 0
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "SPELL_IMMUNITY",
-					"subtype" : "hypnotize"
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true
-				]
-			}
-		]
-	},
-
-	"supremeArchangel" : {
-		"stackExperience" : [
-			{
-				"bonus" : {
-					"type" : "PRIMARY_SKILL",
-					"subtype" : "attack"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "PRIMARY_SKILL",
-					"subtype" : "defence"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageBoth"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACK_HEALTH",
-					"valueType" : "PERCENT_TO_BASE"
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACKS_SPEED"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					1,
-					1,
-					2,
-					2,
-					3,
-					3,
-					4
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "SPELL_IMMUNITY",
-					"subtype" : "armageddon",
-					"addInfo" : 0
-				},
-				"values" : [
-					false,
-					false,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "MIND_IMMUNITY"
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "MAGIC_RESISTANCE"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					0,
-					10,
-					20,
-					30,
-					40,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CASTS"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					0,
-					0,
-					1,
-					1,
-					1,
-					1
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "NEGATIVE_EFFECTS_IMMUNITY",
-					"subtype" : "water"
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true
-				]
-			}
-		]
-	}
+  "bloodDragon": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "attack"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "defence"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageBoth",
+          "description": "Minimum and maximum damage",
+          "icon": "bonuses/placeholder.png"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "STACK_HEALTH",
+          "valueType": "PERCENT_TO_BASE"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 1, 1, 2, 2, 2, 2, 3]
+      },
+      {
+        "bonus": {
+          "type": "NONE",
+          "stacking": "stackExperienceSchoolHostile:core:fire",
+          "description": "Hostile fire spell immunity",
+          "icon": "bonuses/e_spfire1.png"
+        },
+        "values": [0, 0, 1, 1, 1, 1, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "NONE",
+          "stacking": "stackExperienceSchoolHostile:core:earth",
+          "description": "Hostile earth spell immunity",
+          "icon": "bonuses/e_speath1.png"
+        },
+        "values": [0, 0, 0, 0, 0, 0, 0, 0, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "NONE",
+          "stacking": "stackExperienceSchoolHostile:core:water",
+          "description": "Hostile water spell immunity",
+          "icon": "bonuses/e_spwater1.png"
+        },
+        "values": [0, 0, 0, 0, 1, 1, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "NONE",
+          "stacking": "stackExperienceSchoolHostile:core:air",
+          "description": "Hostile air spell immunity",
+          "icon": "bonuses/e_spair1.png"
+        },
+        "values": [0, 0, 0, 0, 0, 0, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "stackExperienceAging",
+          "icon": "bonuses/ageattack.png",
+          "description": "Aging, % chance"
+        },
+        "values": [8, 16, 24, 32, 40, 48, 56, 64, 72, 80]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "wake-of-gods.level8units:stackExperienceFear",
+          "description": "Fear (living enemies skip turns), % chance",
+          "icon": "icons/e_fear.png"
+        },
+        "values": [0, 0, 0, 0, 10, 10, 10, 10, 10, 10]
+      }
+    ]
+  },
+  "darknessDragon": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "attack"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "defence"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageBoth",
+          "description": "Minimum and maximum damage",
+          "icon": "bonuses/placeholder.png"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "STACK_HEALTH",
+          "valueType": "PERCENT_TO_BASE"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 1, 1, 2, 2, 2, 2, 3]
+      },
+      {
+        "bonus": {
+          "type": "HATE",
+          "subtype": "lordOfThunder"
+        },
+        "values": [60, 70, 80, 90, 100, 120, 140, 160, 180, 200]
+      },
+      {
+        "bonus": {
+          "type": "BLOCKS_RETALIATION"
+        },
+        "values": [false, false, false, false, false, false, true, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_AFTER_ATTACK",
+          "subtype": "berserk",
+          "addInfo": [2, 2],
+          "description": "Berserk after attack, % chance",
+          "icon": "bonuses/berserkattack.png"
+        },
+        "values": [3, 6, 9, 12, 15, 18, 21, 24, 27, 30]
+      }
+    ]
+  },
+  "diamondDragon": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "attack"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "defence"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageBoth",
+          "description": "Minimum and maximum damage",
+          "icon": "bonuses/placeholder.png"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "STACK_HEALTH",
+          "valueType": "PERCENT_TO_BASE"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 1, 1, 2, 2, 2, 2, 3]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_RESISTANCE_AURA"
+        },
+        "values": [false, false, false, false, false, false, true, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "HATE",
+          "subtype": "bloodDragon"
+        },
+        "values": [20, 40, 60, 80, 100, 120, 140, 160, 180, 200]
+      },
+      {
+        "bonus": {
+          "type": "GENERAL_DAMAGE_REDUCTION",
+          "subtype": "damageTypeAll",
+          "description": "Physical damage reduction, %",
+          "icon": "icons/E_BLOCK.png"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "RECEPTIVE"
+        },
+        "values": [false, false, false, false, false, false, false, false, true, true]
+      }
+    ]
+  },
+  "ghostBehemoth": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "attack"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "defence"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageBoth",
+          "description": "Minimum and maximum damage",
+          "icon": "bonuses/placeholder.png"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "STACK_HEALTH",
+          "valueType": "PERCENT_TO_BASE"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 2, 3, 3, 4, 4, 4, 4, 5]
+      },
+      {
+        "bonus": {
+          "type": "ADDITIONAL_ATTACK",
+          "description": "Extra attacks per action"
+        },
+        "values": [0, 0, 0, 0, 0, 0, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_IMMUNITY",
+          "subtype": "blind",
+          "addInfo": 0
+        },
+        "values": [false, false, false, false, false, false, false, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_IMMUNITY",
+          "subtype": "core:magicArrow",
+          "addInfo": 0
+        },
+        "values": [false, false, false, false, false, false, true, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_IMMUNITY",
+          "subtype": "core:lightningBolt",
+          "addInfo": 0
+        },
+        "values": [false, false, false, false, false, false, true, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_IMMUNITY",
+          "subtype": "core:chainLightning",
+          "addInfo": 0
+        },
+        "values": [false, false, false, false, false, false, true, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_IMMUNITY",
+          "subtype": "core:meteorShower",
+          "addInfo": 0
+        },
+        "values": [false, false, false, false, false, false, true, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_IMMUNITY",
+          "subtype": "core:implosion",
+          "addInfo": 0
+        },
+        "values": [false, false, false, false, false, false, true, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_IMMUNITY",
+          "subtype": "core:fireball",
+          "addInfo": 0
+        },
+        "values": [false, false, false, false, false, false, true, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_IMMUNITY",
+          "subtype": "core:armageddon",
+          "addInfo": 0
+        },
+        "values": [false, false, false, false, false, false, true, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_IMMUNITY",
+          "subtype": "core:inferno",
+          "addInfo": 0
+        },
+        "values": [false, false, false, false, false, false, true, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_IMMUNITY",
+          "subtype": "core:iceBolt",
+          "addInfo": 0
+        },
+        "values": [false, false, false, false, false, false, true, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_IMMUNITY",
+          "subtype": "core:frostRing",
+          "addInfo": 0
+        },
+        "values": [false, false, false, false, false, false, true, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "NONE",
+          "stacking": "stackExperienceFireShieldImmunity",
+          "description": "Fire Shield damage immunity",
+          "icon": "bonuses/FireShield.png"
+        },
+        "values": [0, 0, 0, 0, 0, 0, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "wake-of-gods.level8units:stackExperienceFear",
+          "description": "Fear (living enemies skip turns), % chance",
+          "icon": "icons/e_fear.png"
+        },
+        "values": [0, 0, 0, 0, 10, 10, 10, 10, 10, 10]
+      }
+    ]
+  },
+  "hellBaron": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "attack"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "defence"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageBoth",
+          "description": "Minimum and maximum damage",
+          "icon": "bonuses/placeholder.png"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "STACK_HEALTH",
+          "valueType": "PERCENT_TO_BASE"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 0, 1, 2, 2, 3, 4, 5]
+      },
+      {
+        "bonus": {
+          "type": "NONE",
+          "stacking": "stackExperienceSchoolHostile:core:fire",
+          "description": "Hostile fire spell immunity",
+          "icon": "bonuses/e_spfire1.png"
+        },
+        "values": [0, 0, 1, 1, 1, 1, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "NONE",
+          "stacking": "stackExperienceSchoolHostile:core:earth",
+          "description": "Hostile earth spell immunity",
+          "icon": "bonuses/e_speath1.png"
+        },
+        "values": [0, 0, 0, 0, 0, 0, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "MAGIC_RESISTANCE"
+        },
+        "values": [0, 0, 0, 0, 0, 10, 20, 30, 40, 50]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_BEFORE_ATTACK",
+          "subtype": "sorrow",
+          "addInfo": [3, 2],
+          "description": "Sorrow before attack, % chance",
+          "icon": "bonuses/sorrowattack.png"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "NONE",
+          "stacking": "stackExperienceHostileMind",
+          "description": "Hostile mind spell immunity",
+          "icon": "bonuses/e_mind.png"
+        },
+        "values": [0, 0, 0, 0, 0, 0, 0, 1, 1, 1]
+      }
+    ]
+  },
+  "hellHydra": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "attack"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "defence"
+        },
+        "values": [2, 3, 5, 6, 8, 9, 11, 12, 13, 14]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageBoth",
+          "description": "Minimum and maximum damage",
+          "icon": "bonuses/placeholder.png"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "STACK_HEALTH",
+          "valueType": "PERCENT_TO_BASE"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 1, 1, 2, 2, 4, 4, 5, 5, 6]
+      },
+      {
+        "bonus": {
+          "type": "DEFENSIVE_STANCE",
+          "valueType": "PERCENT_TO_BASE",
+          "description": "Extra defense when defending",
+          "icon": "bonuses/e_defbon.png"
+        },
+        "values": [4, 8, 12, 16, 20, 24, 28, 32, 36, 40]
+      },
+      {
+        "bonus": {
+          "type": "NONE",
+          "stacking": "stackExperienceSchoolHostile:core:fire",
+          "description": "Hostile fire spell immunity",
+          "icon": "bonuses/e_spfire1.png"
+        },
+        "values": [0, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "ADDITIONAL_RETALIATION"
+        },
+        "values": [0, 0, 0, 0, 1, 1, 2, 2, 3, 4]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "enchanted",
+          "addInfo": {
+            "spell": "fireShield"
+          },
+          "description": "Permanent Fire Shield on this stack",
+          "icon": "bonuses/FireShield.png"
+        },
+        "values": [0, 0, 1, 1, 2, 2, 3, 3, 3, 3]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "wake-of-gods.level8units:stackExperienceDeflect",
+          "addInfo": {
+            "mode": "chance",
+            "fixed": 50,
+            "messageSingular": "%s deflects part of the incoming attack!",
+            "messagePlural": "%s deflect part of the incoming attack!"
+          },
+          "description": "Deflect (50% damage reduction), % chance",
+          "icon": "icons/E_BLOCK.png"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "icon": "SpellInt.def:0:35",
+          "type": "NONE",
+          "stacking": "stackExperienceHostileLevelOneImmunity",
+          "description": "Hostile spell immunity up to listed level"
+        },
+        "values": [0, 0, 1, 1, 1, 1, 1, 1, 1, 1]
+      }
+    ]
+  },
+  "lordOfThunder": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "attack"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "defence"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageBoth",
+          "description": "Minimum and maximum damage",
+          "icon": "bonuses/placeholder.png"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "STACK_HEALTH",
+          "valueType": "PERCENT_TO_BASE"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 1, 1, 2, 2, 2, 2, 3]
+      },
+      {
+        "bonus": {
+          "type": "MAGIC_RESISTANCE"
+        },
+        "values": [0, 0, 0, 0, 0, 10, 20, 30, 40, 50]
+      },
+      {
+        "bonus": {
+          "type": "HATE",
+          "subtype": "darknessDragon"
+        },
+        "values": [60, 70, 80, 90, 100, 120, 140, 160, 180, 200]
+      },
+      {
+        "bonus": {
+          "type": "NONE",
+          "stacking": "stackExperienceSchoolHostile:core:air",
+          "description": "Hostile air spell immunity",
+          "icon": "bonuses/e_spair1.png"
+        },
+        "values": [0, 0, 0, 0, 1, 1, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "NO_WALL_PENALTY"
+        },
+        "values": [false, false, false, false, false, false, true, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "NO_DISTANCE_PENALTY"
+        },
+        "values": [false, false, false, false, false, false, false, false, true, true]
+      },
+      {
+        "bonus": {
+          "type": "RECEPTIVE"
+        },
+        "values": [false, false, true, true, true, true, true, true, true, true]
+      }
+    ]
+  },
+  "sacredPhoenix": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "attack"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "defence"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageBoth",
+          "description": "Minimum and maximum damage",
+          "icon": "bonuses/placeholder.png"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "STACK_HEALTH",
+          "valueType": "PERCENT_TO_BASE"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 1, 1, 2, 2, 2, 2, 3]
+      },
+      {
+        "bonus": {
+          "type": "ADDITIONAL_RETALIATION"
+        },
+        "values": [0, 0, 0, 0, 1, 1, 1, 1, 1, 2]
+      },
+      {
+        "bonus": {
+          "type": "FEARFUL",
+          "valueType": "AT_MOST",
+          "val": 0,
+          "description": "Fearless",
+          "icon": "icons/e_fearl.png"
+        },
+        "values": [false, false, false, false, true, true, true, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_IMMUNITY",
+          "subtype": "hypnotize"
+        },
+        "values": [false, false, false, false, false, false, false, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "NONE",
+          "stacking": "stackExperienceRebirthLimit",
+          "hidden": true,
+          "description": "Maximum rebirths per battle",
+          "icon": "bonuses/sacredrebirth.png"
+        },
+        "values": [0, 0, 2, 2, 2, 2, 3, 3, 3, 4]
+      }
+    ],
+    "abilities": {
+      "stackExperienceRebirthBase": {
+        "type": "NONE",
+        "stacking": "stackExperienceRebirthBaseLimit",
+        "hidden": true,
+        "val": 1
+      }
+    }
+  },
+  "supremeArchangel": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "attack"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "defence"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageBoth",
+          "description": "Minimum and maximum damage",
+          "icon": "bonuses/placeholder.png"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "STACK_HEALTH",
+          "valueType": "PERCENT_TO_BASE"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 1, 1, 2, 2, 3, 3, 4]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_IMMUNITY",
+          "subtype": "armageddon",
+          "addInfo": 0
+        },
+        "values": [false, false, true, true, true, true, true, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "MAGIC_RESISTANCE"
+        },
+        "values": [0, 0, 0, 0, 0, 10, 20, 30, 40, 50]
+      },
+      {
+        "bonus": {
+          "type": "CASTS"
+        },
+        "values": [0, 0, 0, 0, 0, 0, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "NONE",
+          "stacking": "stackExperienceSchoolHostile:core:water",
+          "description": "Hostile water spell immunity",
+          "icon": "bonuses/e_spwater1.png"
+        },
+        "values": [0, 0, 0, 0, 0, 0, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "NONE",
+          "stacking": "stackExperienceHostileMind",
+          "description": "Hostile mind spell immunity",
+          "icon": "bonuses/e_mind.png"
+        },
+        "values": [0, 0, 0, 0, 0, 0, 0, 1, 1, 1]
+      }
+    ]
+  }
 }

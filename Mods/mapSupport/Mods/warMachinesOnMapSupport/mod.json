@@ -1,57 +1,57 @@
 {
-	"name" : "War Machines on Map Support",
-	"description" : "This module enables war machines on map support for some WoG maps",
-	"modType" : "Compatibility",
-	"author" : "WoG Team",
-	"contact" : "http://forum.vcmi.eu/index.php",
-	"version" : "1.0",
-	"depends" : [
-		"wake-of-gods.warmachinesonmap"
-	],
-	"settings" : {
-		"mapFormat" : {
-			"inTheWakeOfGods" : {
-				"supported" : true,
-				"iconIndex" : 6,
-				"artifacts" : {
-					"spellBook" : 0,
-					"grail" : 2,
-					"catapult" : 3,
-					"ballista" : 4,
-					"ammoCart" : 5,
-					"firstAidTent" : 6
-				},
-				"templates" : {
-					"warArts/ava0000.def" : "ava0000.def",
-					"warArts/ava0002.def" : "ava0002.def",
-					"warArts/ava0003.def" : "ava0003.def",
-					"warArts/ava0004.def" : "ava0004.def",
-					"warArts/ava0005.def" : "ava0005.def",
-					"warArts/ava0006.def" : "ava0006.def",
-					"warArts/catap_ml.def" : "catap_ml.def",
-					"warArts/catap_mr.def" : "catap_mr.def"
-				}
-			}
-		}
-	},
-	"chinese" : {
-		"name" : "地图放置战争机器支持",
-		"description" : "这个模组为一些WoG地图启用地图放置战争机器支持。"
-	},
-	"polish" : {
-		"name" : "Wsparcie dla maszyn wojennych na mapie",
-		"description" : "Ten moduł umożliwia pojawianie się maszyn wojennych na mapie przygód."
-	},
-	"russian" : {
-		"name" : "Поддержка боевых машин на карте",
-		"description" : "Модуль позволяет использовать боевые машины на отдельных картах WoG"
-	},
-	"ukrainian" : {
-		"name" : "Підтримка бойових машин на мапі",
-		"description" : "Цей модуль додає підтримку бойових машин на мапі для деяких мап WoG."
-	},
-	"vietnamese" : {
-		"name" : "Hỗ trợ Cỗ máy chiến đấu trên bản đồ",
-		"description" : "Mô-đun này bật tính năng hỗ trợ Cỗ máy chiến đấu trên bản đồ cho một số bản đồ WoG"
-	}
+    "name": "War Machines on Map Support",
+    "description": "This module enables war machines on map support for some WoG maps",
+    "modType": "Compatibility",
+    "author": "WoG Team",
+    "contact": "http://forum.vcmi.eu/index.php",
+    "version": "1.0",
+    "depends": [
+        "wake-of-gods.mapobjects.warmachinesonmap"
+    ],
+    "settings": {
+        "mapFormat": {
+            "inTheWakeOfGods": {
+                "supported": true,
+                "iconIndex": 6,
+                "artifacts": {
+                    "spellBook": 0,
+                    "grail": 2,
+                    "catapult": 3,
+                    "ballista": 4,
+                    "ammoCart": 5,
+                    "firstAidTent": 6
+                },
+                "templates": {
+                    "warArts/ava0000.def": "ava0000.def",
+                    "warArts/ava0002.def": "ava0002.def",
+                    "warArts/ava0003.def": "ava0003.def",
+                    "warArts/ava0004.def": "ava0004.def",
+                    "warArts/ava0005.def": "ava0005.def",
+                    "warArts/ava0006.def": "ava0006.def",
+                    "warArts/catap_ml.def": "catap_ml.def",
+                    "warArts/catap_mr.def": "catap_mr.def"
+                }
+            }
+        }
+    },
+    "chinese": {
+        "name": "地图放置战争机器支持",
+        "description": "这个模组为一些WoG地图启用地图放置战争机器支持。"
+    },
+    "polish": {
+        "name": "Wsparcie dla maszyn wojennych na mapie",
+        "description": "Ten moduł umożliwia pojawianie się maszyn wojennych na mapie przygód."
+    },
+    "russian": {
+        "name": "Поддержка боевых машин на карте",
+        "description": "Модуль позволяет использовать боевые машины на отдельных картах WoG"
+    },
+    "ukrainian": {
+        "name": "Підтримка бойових машин на мапі",
+        "description": "Цей модуль додає підтримку бойових машин на мапі для деяких мап WoG."
+    },
+    "vietnamese": {
+        "name": "Hỗ trợ Cỗ máy chiến đấu trên bản đồ",
+        "description": "Mô-đun này bật tính năng hỗ trợ Cỗ máy chiến đấu trên bản đồ cho một số bản đồ WoG"
+    }
 }

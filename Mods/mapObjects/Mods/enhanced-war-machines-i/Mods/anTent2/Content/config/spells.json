@@ -1,0 +1,25 @@
+{
+    "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:ewmFirstAid": {
+        "levels": {
+            "base": {
+                "battleEffects": {
+                    "heal": {
+                        "optional": true
+                    },
+                    "cure": {
+                        "type": "core:dispel",
+                        "dispelPositive": false,
+                        "dispelNegative": true,
+                        "dispelNeutral": false,
+                        "optional": true
+                    }
+                }
+            }
+        },
+        "animation": {
+            "affect": [
+                "cure/effect"
+            ]
+        }
+    }
+}

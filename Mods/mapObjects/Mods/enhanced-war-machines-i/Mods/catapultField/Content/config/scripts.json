@@ -1,0 +1,24 @@
+{
+    "fieldSpawn": {
+        "implements": "battleEvent",
+        "script": "combat/fieldSpawn",
+        "patches": [],
+        "priority": 0,
+        "schema": {
+            "properties": {},
+            "additionalProperties": false
+        },
+        "description": ""
+    },
+    "fieldShotLimit": {
+        "implements": "battleEvent",
+        "script": "combat/fieldShotLimit",
+        "patches": [],
+        "priority": 0,
+        "schema": {
+            "properties": {},
+            "additionalProperties": false
+        },
+        "description": ""
+    }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Mysterious Creature Dwelling — HotA Factory Compatibility",
+  "description": "Offers Factory troops to Factory heroes at Mysterious Creature Dwellings.",
+  "version": "0.1.1",
+  "modType": "Compatibility",
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "depends": [
+    "wake-of-gods.mapobjects.mysteriouscreaturedwelling",
+    "hota.factory"
+  ],
+  "objects": [
+    "config/compatibility.json"
+  ],
+  "polish": {
+    "name": "Tajemnicze Siedlisko Stworzeń — zgodność z HotA Factory",
+    "description": "Bohaterowie frakcji Factory mogą kupować w siedlisku jednostki swojej frakcji."
+  },
+  "author": "VCMI / WoG adaptation; original WoG script by Dieter Averbeck and Thomas Franz (samot)"
+}

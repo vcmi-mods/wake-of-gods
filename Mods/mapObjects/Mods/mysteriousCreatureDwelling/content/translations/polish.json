@@ -1,0 +1,9 @@
+{
+  "mapObject.wake-of-gods.mapobjects.mysteriouscreaturedwelling.mysteriousCreatureDwelling.mysteriousCreatureDwelling.name": "Tajemnicze Siedlisko Stworzeń",
+  "wake-of-gods.mapobjects.mysteriouscreaturedwelling.description": "Handlarz sprzedaje oddziały raz każdemu bohaterowi. Poziom bohatera lub upływ czasu może odblokować silniejsze jednostki.",
+  "wake-of-gods.mapobjects.mysteriouscreaturedwelling.offer": "Gdy wchodzisz do Tajemniczego Siedliska Stworzeń, handlarz wychodzi ci na spotkanie.\n\n„Ach! Widzę, że jeszcze nie zdarzyło ci się kupić u nas stworzeń. Czy zechcesz kupić je za podaną niżej cenę?”",
+  "wake-of-gods.mapobjects.mysteriouscreaturedwelling.visited": "Witaj!\n\nPrzykro mi, ale już zdarzyło ci się kupić tutaj stworzenia.",
+  "wake-of-gods.mapobjects.mysteriouscreaturedwelling.unavailable": "„W twojej armii nie ma miejsca dla wszystkich tych stworzeń. Wróć później!”",
+  "wake-of-gods.mapobjects.mysteriouscreaturedwelling.insufficientGold": "„Nie próbuj się targować! Nie masz dość złota.”",
+  "wake-of-gods.mapobjects.mysteriouscreaturedwelling.emptyTooltip": "(puste)"
+}

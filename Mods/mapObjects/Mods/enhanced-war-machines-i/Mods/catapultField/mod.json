@@ -1,0 +1,32 @@
+{
+    "name": "Catapult – field battles (Beta)",
+    "description": "Temporary field Catapult with area damage and 2/4/8 shots per battle.",
+    "version": "1.0.0",
+    "author": "WoG port project",
+    "modType": "Mechanics",
+    "depends": [
+        "wake-of-gods.mapobjects.enhanced-war-machines-i.catapultsiege"
+    ],
+    "creatures": [
+        "config/creatures.json"
+    ],
+    "artifacts": [
+        "config/artifacts.json"
+    ],
+    "skills": [
+        "config/skills.json"
+    ],
+    "scripts": [
+        "config/scripts.json"
+    ],
+    "translations": [
+        "translations/english.json"
+    ],
+    "polish": {
+        "translations": [
+            "translations/polish.json"
+        ],
+        "name": "Katapulta – bitwy polowe (Beta)",
+        "description": "Tymczasowa katapulta z atakiem obszarowym i limitem 2/4/8 strzałów na bitwę."
+    }
+}

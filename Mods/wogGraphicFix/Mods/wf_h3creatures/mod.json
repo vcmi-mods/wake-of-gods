@@ -9,6 +9,8 @@
 		"config/wgfDwellings"
 	],
 	"softDepends" : [
+		"wake-of-gods.woggraphicfix.wf_animatedobjects",
+		"wake-of-gods.woggraphicfix.wf_heroes3datapatch",
 		"wake-of-gods.animatedobjects",
 		"wake-of-gods.heroes3datapatch",
 		"wake-of-gods.heroes3datapatch.heroes3datapatchera"

@@ -1,0 +1,418 @@
+{
+  "core:fountainOfFortune": {
+    "types": {
+      "fountainOfFortune": {
+        "description": "(Changes luck and refills Hydromel Potion)",
+        "rewards": [
+          {
+            "message": "{Fountain} {of} {Fortune}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Hydromel} {Potion}.\n\nThis potion increases Attack and Defense while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.",
+            "appearChance": {
+              "min": 0,
+              "max": 25
+            },
+            "bonuses": [
+              {
+                "type": "LUCK",
+                "val": -1,
+                "duration": "ONE_BATTLE",
+                "description": 69
+              }
+            ],
+            "artifacts": [
+              "hydromelPotion"
+            ],
+            "limiter": {
+              "noneOf": [
+                {
+                  "artifacts": [
+                    "hydromelPotion"
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "message": "{Fountain} {of} {Fortune}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Hydromel} {Potion}.\n\nThis potion increases Attack and Defense while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.",
+            "appearChance": {
+              "min": 0,
+              "max": 25
+            },
+            "bonuses": [
+              {
+                "type": "LUCK",
+                "val": -1,
+                "duration": "ONE_BATTLE",
+                "description": 69
+              }
+            ],
+            "artifacts": [
+              "hydromelPotion"
+            ],
+            "takenArtifacts": [
+              "hydromelPotion"
+            ],
+            "limiter": {
+              "artifacts": [
+                "hydromelPotion"
+              ]
+            }
+          },
+          {
+            "message": "{Fountain} {of} {Fortune}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Hydromel} {Potion}.\n\nThis potion increases Attack and Defense while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.",
+            "appearChance": {
+              "min": 25,
+              "max": 50
+            },
+            "bonuses": [
+              {
+                "type": "LUCK",
+                "val": 1,
+                "duration": "ONE_BATTLE",
+                "description": 69
+              }
+            ],
+            "artifacts": [
+              "hydromelPotion"
+            ],
+            "limiter": {
+              "noneOf": [
+                {
+                  "artifacts": [
+                    "hydromelPotion"
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "message": "{Fountain} {of} {Fortune}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Hydromel} {Potion}.\n\nThis potion increases Attack and Defense while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.",
+            "appearChance": {
+              "min": 25,
+              "max": 50
+            },
+            "bonuses": [
+              {
+                "type": "LUCK",
+                "val": 1,
+                "duration": "ONE_BATTLE",
+                "description": 69
+              }
+            ],
+            "artifacts": [
+              "hydromelPotion"
+            ],
+            "takenArtifacts": [
+              "hydromelPotion"
+            ],
+            "limiter": {
+              "artifacts": [
+                "hydromelPotion"
+              ]
+            }
+          },
+          {
+            "message": "{Fountain} {of} {Fortune}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Hydromel} {Potion}.\n\nThis potion increases Attack and Defense while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.",
+            "appearChance": {
+              "min": 50,
+              "max": 75
+            },
+            "bonuses": [
+              {
+                "type": "LUCK",
+                "val": 2,
+                "duration": "ONE_BATTLE",
+                "description": 69
+              }
+            ],
+            "artifacts": [
+              "hydromelPotion"
+            ],
+            "limiter": {
+              "noneOf": [
+                {
+                  "artifacts": [
+                    "hydromelPotion"
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "message": "{Fountain} {of} {Fortune}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Hydromel} {Potion}.\n\nThis potion increases Attack and Defense while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.",
+            "appearChance": {
+              "min": 50,
+              "max": 75
+            },
+            "bonuses": [
+              {
+                "type": "LUCK",
+                "val": 2,
+                "duration": "ONE_BATTLE",
+                "description": 69
+              }
+            ],
+            "artifacts": [
+              "hydromelPotion"
+            ],
+            "takenArtifacts": [
+              "hydromelPotion"
+            ],
+            "limiter": {
+              "artifacts": [
+                "hydromelPotion"
+              ]
+            }
+          },
+          {
+            "message": "{Fountain} {of} {Fortune}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Hydromel} {Potion}.\n\nThis potion increases Attack and Defense while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.",
+            "appearChance": {
+              "min": 75,
+              "max": 100
+            },
+            "bonuses": [
+              {
+                "type": "LUCK",
+                "val": 3,
+                "duration": "ONE_BATTLE",
+                "description": 69
+              }
+            ],
+            "artifacts": [
+              "hydromelPotion"
+            ],
+            "limiter": {
+              "noneOf": [
+                {
+                  "artifacts": [
+                    "hydromelPotion"
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "message": "{Fountain} {of} {Fortune}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Hydromel} {Potion}.\n\nThis potion increases Attack and Defense while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.",
+            "appearChance": {
+              "min": 75,
+              "max": 100
+            },
+            "bonuses": [
+              {
+                "type": "LUCK",
+                "val": 3,
+                "duration": "ONE_BATTLE",
+                "description": 69
+              }
+            ],
+            "artifacts": [
+              "hydromelPotion"
+            ],
+            "takenArtifacts": [
+              "hydromelPotion"
+            ],
+            "limiter": {
+              "artifacts": [
+                "hydromelPotion"
+              ]
+            }
+          }
+        ],
+        "onVisited": [
+          {
+            "message": "{Fountain} {of} {Fortune}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Hydromel} {Potion}.\n\nThis potion increases Attack and Defense while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.",
+            "artifacts": [
+              "hydromelPotion"
+            ],
+            "limiter": {
+              "noneOf": [
+                {
+                  "artifacts": [
+                    "hydromelPotion"
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "message": "{Fountain} {of} {Fortune}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Hydromel} {Potion}.\n\nThis potion increases Attack and Defense while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.",
+            "takenArtifacts": [
+              "hydromelPotion"
+            ],
+            "artifacts": [
+              "hydromelPotion"
+            ],
+            "limiter": {
+              "artifacts": [
+                "hydromelPotion"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "valhallasFountain": {
+    "handler": "configurable",
+    "name": "Valhalla's Fountain",
+    "types": {
+      "valhallasFountain": {
+        "aiValue": 100,
+        "rmg": {
+          "zoneLimit": 1,
+          "mapLimit": 4,
+          "value": 100,
+          "rarity": 100
+        },
+        "compatibilityIdentifiers": [
+          "zobj042"
+        ],
+        "sounds": {
+          "ambient": [
+            "LOOPFOUN"
+          ],
+          "visit": [
+            "LUCK"
+          ]
+        },
+        "templates": {
+          "zobj042": {
+            "animation": "mapObjects/zobj042.def",
+            "mask": [
+              "VVV",
+              "VVV",
+              "VVA"
+            ],
+            "visitableFrom": [
+              "---",
+              "-+-",
+              "+++"
+            ]
+          }
+        },
+        "description": "(Refill Berserker Potion)",
+        "visitMode": "unlimited",
+        "rewards": [
+          {
+            "message": "{Valhalla's} {Fountain}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Berserker} {Potion}.\n\nThis potion increases Attack and Luck while equipped, but prevents the drinker from casting spells in combat.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.",
+            "appearChance": {
+              "min": 0,
+              "max": 100
+            },
+            "artifacts": [
+              "berserkerPotion"
+            ],
+            "limiter": {
+              "noneOf": [
+                {
+                  "artifacts": [
+                    "berserkerPotion"
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "message": "{Valhalla's} {Fountain}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Berserker} {Potion}.\n\nThis potion increases Attack and Luck while equipped, but prevents the drinker from casting spells in combat.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.",
+            "appearChance": {
+              "min": 0,
+              "max": 100
+            },
+            "artifacts": [
+              "berserkerPotion"
+            ],
+            "takenArtifacts": [
+              "berserkerPotion"
+            ],
+            "limiter": {
+              "artifacts": [
+                "berserkerPotion"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "venusFountain": {
+    "handler": "configurable",
+    "name": "Venus's Fountain",
+    "types": {
+      "venusFountain": {
+        "aiValue": 100,
+        "rmg": {
+          "zoneLimit": 1,
+          "mapLimit": 4,
+          "value": 100,
+          "rarity": 100
+        },
+        "compatibilityIdentifiers": [
+          "zh4obj02"
+        ],
+        "sounds": {
+          "ambient": [
+            "LOOPFOUN"
+          ],
+          "visit": [
+            "LUCK"
+          ]
+        },
+        "templates": {
+          "zh4obj02": {
+            "animation": "mapObjects/zh4obj02.def",
+            "mask": [
+              "VVV",
+              "VBB",
+              "BAB"
+            ],
+            "visitableFrom": [
+              "---",
+              "-+-",
+              "+++"
+            ]
+          }
+        },
+        "description": "(Refill Venus's Blessing)",
+        "visitMode": "unlimited",
+        "rewards": [
+          {
+            "message": "{Venus's} {Blessing}\n\nYou arrive in front of a magnificent statue...\n\nYou fill a flask with water from the Magic Fountain.\nNow you have three doses of {Venus's} {Blessing}.\n\nThis potion increases morale and luck while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.",
+            "appearChance": {
+              "min": 0,
+              "max": 100
+            },
+            "artifacts": [
+              "venusBlessing"
+            ],
+            "limiter": {
+              "noneOf": [
+                {
+                  "artifacts": [
+                    "venusBlessing"
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "message": "{Venus's} {Blessing}\n\nYou arrive in front of a magnificent statue...\n\nYou fill a flask with water from the Magic Fountain.\nNow you have three doses of {Venus's} {Blessing}.\n\nThis potion increases morale and luck while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.",
+            "appearChance": {
+              "min": 0,
+              "max": 100
+            },
+            "artifacts": [
+              "venusBlessing"
+            ],
+            "takenArtifacts": [
+              "venusBlessing"
+            ],
+            "limiter": {
+              "artifacts": [
+                "venusBlessing"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

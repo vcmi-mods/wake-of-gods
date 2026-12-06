@@ -1,0 +1,21 @@
+{
+    "name": "PvP Balance First Aid Tent",
+    "description": "First Aid Tent compatibility patch.",
+    "version": "1.0.0",
+    "author": "WoG port project",
+    "modType": "Compatibility",
+    "depends": [
+        "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent",
+        "pvp-balance.skills"
+    ],
+    "spells": [
+        "config/spells.json"
+    ],
+    "skills": [
+        "config/skills.json"
+    ],
+    "polish": {
+        "name": "Namiot – PvP Balance",
+        "description": "Moduł zgodności namiotu medyka."
+    }
+}

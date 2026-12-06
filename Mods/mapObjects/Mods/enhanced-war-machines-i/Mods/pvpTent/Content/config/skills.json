@@ -1,0 +1,58 @@
+{
+    "core:firstAid": {
+        "base": {
+            "effects": {
+                "tentHealthPointBonus": {
+                    "limiters": [
+                        "anyOf",
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "core:firstAidTent"
+                        },
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+                        },
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+                        },
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+                        },
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel5"
+                        }
+                    ]
+                },
+                "tentSpellDamageReduction": {
+                    "limiters": [
+                        "anyOf",
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "core:firstAidTent"
+                        },
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+                        },
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+                        },
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+                        },
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel5"
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

@@ -1,2745 +1,1247 @@
 {
-	"core:imp" : {
-		"stackExperience" : [
-			{
-				"bonus" : {
-					"subtype" : "attack",
-					"type" : "PRIMARY_SKILL"
-				},
-				"values" : [
-					0,
-					1,
-					1,
-					1,
-					1,
-					2,
-					2,
-					2,
-					2,
-					3
-				]
-			},
-			{
-				"bonus" : {
-					"subtype" : "defence",
-					"type" : "PRIMARY_SKILL"
-				},
-				"values" : [
-					1,
-					1,
-					1,
-					1,
-					2,
-					2,
-					2,
-					2,
-					3,
-					3
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMax"
-				},
-				"values" : [
-					0,
-					0,
-					1,
-					1,
-					1,
-					1,
-					2,
-					2,
-					2,
-					2
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMin"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					1,
-					1,
-					1,
-					1,
-					2,
-					2,
-					2
-				]
-			},
-			{
-				"bonus" : {
-					"valueType" : "PERCENT_TO_BASE",
-					"type" : "STACK_HEALTH"
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACKS_SPEED"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					1,
-					1,
-					1,
-					1,
-					1,
-					2
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "HATE",
-					"subtype" : "gremlin",
-					"icon" : "bonuses/hate_impxgremlin.png"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					0,
-					10,
-					20,
-					30,
-					40,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
-					"subtype" : "enchanted",
-					"addInfo" : {
-						"spell" : "fortune"
-					},
-					"icon" : "bonuses/enchantedfortune.png"
-				},
-				"values" : [
-					1,
-					1,
-					1,
-					1,
-					2,
-					2,
-					2,
-					3,
-					3,
-					3
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "FLYING",
-					"icon" : "bonuses/e_fly2.png"
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true
-				]
-			}
-		]
-	},
-	"core:familiar" : {
-		"stackExperience" : [
-			{
-				"bonus" : {
-					"subtype" : "attack",
-					"type" : "PRIMARY_SKILL"
-				},
-				"values" : [
-					0,
-					1,
-					1,
-					1,
-					1,
-					2,
-					2,
-					2,
-					2,
-					3
-				]
-			},
-			{
-				"bonus" : {
-					"subtype" : "defence",
-					"type" : "PRIMARY_SKILL"
-				},
-				"values" : [
-					1,
-					1,
-					1,
-					1,
-					2,
-					2,
-					2,
-					2,
-					3,
-					3
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMax"
-				},
-				"values" : [
-					0,
-					0,
-					1,
-					1,
-					1,
-					1,
-					2,
-					2,
-					2,
-					2
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMin"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					1,
-					1,
-					1,
-					1,
-					2,
-					2,
-					2
-				]
-			},
-			{
-				"bonus" : {
-					"valueType" : "PERCENT_TO_BASE",
-					"type" : "STACK_HEALTH"
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACKS_SPEED"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					1,
-					1,
-					1,
-					1,
-					1,
-					2
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "HATE",
-					"subtype" : "masterGremlin",
-					"icon" : "bonuses/hate_familiarxmastergremlin.png"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					0,
-					10,
-					20,
-					30,
-					40,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
-					"subtype" : "enchanted",
-					"addInfo" : {
-						"spell" : "fortune"
-					},
-					"icon" : "bonuses/enchantedfortune.png"
-				},
-				"values" : [
-					1,
-					1,
-					1,
-					1,
-					2,
-					2,
-					2,
-					3,
-					3,
-					3
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "FLYING",
-					"icon" : "bonuses/e_fly2.png"
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true
-				]
-			}
-		]
-	},
-
-	"core:gog" : {
-		"stackExperience" : [
-			{
-				"bonus" : {
-					"subtype" : "attack",
-					"type" : "PRIMARY_SKILL"
-				},
-				"values" : [
-					0,
-					1,
-					1,
-					2,
-					2,
-					2,
-					3,
-					3,
-					3,
-					4
-				]
-			},
-			{
-				"bonus" : {
-					"subtype" : "defence",
-					"type" : "PRIMARY_SKILL"
-				},
-				"values" : [
-					1,
-					1,
-					1,
-					2,
-					2,
-					3,
-					3,
-					3,
-					4,
-					4
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMax"
-				},
-				"values" : [
-					0,
-					1,
-					1,
-					1,
-					2,
-					2,
-					2,
-					3,
-					3,
-					4
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMin"
-				},
-				"values" : [
-					0,
-					0,
-					1,
-					1,
-					1,
-					2,
-					2,
-					3,
-					3,
-					3
-				]
-			},
-			{
-				"bonus" : {
-					"valueType" : "PERCENT_TO_BASE",
-					"type" : "STACK_HEALTH"
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACKS_SPEED"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					1,
-					1,
-					1,
-					1,
-					1,
-					1,
-					1
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "ADDITIONAL_ATTACK"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					0,
-					0,
-					1,
-					1,
-					1,
-					1
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
-					"subtype" : "enchanted",
-					"addInfo" : {
-						"spell" : "protectFire"
-					},
-					"icon" : "bonuses/damage_reduction_fire.png"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					1,
-					1,
-					1,
-					1,
-					1,
-					1
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "NO_DISTANCE_PENALTY"
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true
-				]
-			}
-		]
-	},
-
-	"core:magog" : {
-		"stackExperience" : [
-			{
-				"bonus" : {
-					"subtype" : "attack",
-					"type" : "PRIMARY_SKILL"
-				},
-				"values" : [
-					0,
-					1,
-					1,
-					2,
-					2,
-					2,
-					3,
-					3,
-					3,
-					4
-				]
-			},
-			{
-				"bonus" : {
-					"subtype" : "defence",
-					"type" : "PRIMARY_SKILL"
-				},
-				"values" : [
-					1,
-					1,
-					1,
-					2,
-					2,
-					3,
-					3,
-					3,
-					4,
-					4
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMax"
-				},
-				"values" : [
-					0,
-					1,
-					1,
-					1,
-					2,
-					2,
-					2,
-					3,
-					3,
-					4
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMin"
-				},
-				"values" : [
-					0,
-					0,
-					1,
-					1,
-					1,
-					2,
-					2,
-					3,
-					3,
-					3
-				]
-			},
-			{
-				"bonus" : {
-					"valueType" : "PERCENT_TO_BASE",
-					"type" : "STACK_HEALTH"
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACKS_SPEED"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					1,
-					1,
-					1,
-					1,
-					1,
-					1,
-					2
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "SPELL_BEFORE_ATTACK",
-					"icon" : "bonuses/fireballattack.png",
-					"subtype" : "fireball",
-					"addInfo" : [
-						3,
-						1
-					]
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
-					"subtype" : "enchanted",
-					"addInfo" : {
-						"spell" : "protectFire"
-					},
-					"icon" : "bonuses/damage_reduction_fire.png"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					1,
-					1,
-					1,
-					1,
-					1,
-					1
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "NO_DISTANCE_PENALTY"
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true
-				]
-			}
-		]
-	},
-
-	"core:hellHound" : {
-		"stackExperience" : [
-			{
-				"bonus" : {
-					"subtype" : "attack",
-					"type" : "PRIMARY_SKILL"
-				},
-				"values" : [
-					1,
-					1,
-					2,
-					2,
-					3,
-					3,
-					4,
-					4,
-					5,
-					5
-				]
-			},
-			{
-				"bonus" : {
-					"subtype" : "defence",
-					"type" : "PRIMARY_SKILL"
-				},
-				"values" : [
-					1,
-					1,
-					2,
-					2,
-					3,
-					3,
-					4,
-					4,
-					5,
-					5
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMax"
-				},
-				"values" : [
-					0,
-					1,
-					1,
-					2,
-					2,
-					3,
-					3,
-					4,
-					4,
-					5
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMin"
-				},
-				"values" : [
-					0,
-					1,
-					1,
-					2,
-					2,
-					3,
-					3,
-					4,
-					4,
-					5
-				]
-			},
-			{
-				"bonus" : {
-					"valueType" : "PERCENT_TO_BASE",
-					"type" : "STACK_HEALTH"
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACKS_SPEED"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					1,
-					1,
-					1,
-					1,
-					1,
-					1,
-					2
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "ADDITIONAL_ATTACK"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					0,
-					1,
-					1,
-					1,
-					1,
-					1
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
-					"subtype" : "enchanted",
-					"addInfo" : {
-						"spell" : "protectFire"
-					},
-					"icon" : "bonuses/damage_reduction_fire.png"
-				},
-				"values" : [
-					0,
-					0,
-					1,
-					1,
-					1,
-					1,
-					1,
-					2,
-					2,
-					2
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "FEARFUL", //old fearless
-					"valueType" : "INDEPENDENT_MIN",
-					"val" : 0
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "HATE",
-					"subtype" : "griffin",
-					"icon" : "bonuses/hate_hellhoundxgriffin.png"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					0,
-					10,
-					20,
-					30,
-					40,
-					50
-				]
-			}
-		]
-	},
-
-	"core:cerberus" : {
-		"stackExperience" : [
-			{
-				"bonus" : {
-					"subtype" : "attack",
-					"type" : "PRIMARY_SKILL"
-				},
-				"values" : [
-					1,
-					1,
-					2,
-					2,
-					3,
-					3,
-					4,
-					4,
-					5,
-					5
-				]
-			},
-			{
-				"bonus" : {
-					"subtype" : "defence",
-					"type" : "PRIMARY_SKILL"
-				},
-				"values" : [
-					1,
-					1,
-					2,
-					2,
-					3,
-					3,
-					4,
-					4,
-					5,
-					5
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMax"
-				},
-				"values" : [
-					0,
-					1,
-					1,
-					2,
-					2,
-					3,
-					3,
-					4,
-					4,
-					5
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMin"
-				},
-				"values" : [
-					0,
-					1,
-					1,
-					2,
-					2,
-					3,
-					3,
-					4,
-					4,
-					5
-				]
-			},
-			{
-				"bonus" : {
-					"valueType" : "PERCENT_TO_BASE",
-					"type" : "STACK_HEALTH"
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACKS_SPEED"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					1,
-					1,
-					1,
-					1,
-					1,
-					1,
-					2
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "ADDITIONAL_RETALIATION",
-					"icon" : "bonuses/e_retail_cerberus.png"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					1,
-					1,
-					1,
-					2,
-					2,
-					2
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
-					"subtype" : "enchanted",
-					"addInfo" : {
-						"spell" : "protectFire"
-					},
-					"icon" : "bonuses/damage_reduction_fire.png"
-				},
-				"values" : [
-					0,
-					0,
-					1,
-					1,
-					1,
-					1,
-					1,
-					2,
-					2,
-					2
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "FEARFUL", //old fearless
-					"valueType" : "INDEPENDENT_MIN",
-					"val" : 0
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "HATE",
-					"subtype" : "royalGriffin",
-					"icon" : "bonuses/hate_cerberusxroyalgriffin.png"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					0,
-					10,
-					20,
-					30,
-					40,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "SPELL_AFTER_ATTACK",
-					"subtype" : "disease",
-					"icon" : "bonuses/diseaseattack.png",
-					"addInfo" : [
-						3,
-						2
-					]
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			}
-		]
-	},
-
-	"core:demon" : {
-		"stackExperience" : [
-			{
-				"bonus" : {
-					"subtype" : "attack",
-					"type" : "PRIMARY_SKILL"
-				},
-				"values" : [
-					1,
-					2,
-					2,
-					3,
-					4,
-					5,
-					6,
-					6,
-					7,
-					8
-				]
-			},
-			{
-				"bonus" : {
-					"subtype" : "defence",
-					"type" : "PRIMARY_SKILL"
-				},
-				"values" : [
-					1,
-					2,
-					2,
-					3,
-					4,
-					4,
-					5,
-					6,
-					7,
-					8
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMax"
-				},
-				"values" : [
-					0,
-					1,
-					1,
-					2,
-					2,
-					3,
-					3,
-					4,
-					4,
-					5
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMin"
-				},
-				"values" : [
-					0,
-					1,
-					1,
-					2,
-					2,
-					3,
-					3,
-					4,
-					4,
-					4
-				]
-			},
-			{
-				"bonus" : {
-					"valueType" : "PERCENT_TO_BASE",
-					"type" : "STACK_HEALTH"
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACKS_SPEED"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					1,
-					1,
-					1,
-					1,
-					1,
-					1,
-					1
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "DOUBLE_DAMAGE_CHANCE"
-				},
-				"values" : [
-					0,
-					0,
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					40,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
-					"subtype" : "enchanted",
-					"addInfo" : {
-						"spell" : "protectFire"
-					},
-					"icon" : "bonuses/damage_reduction_fire.png"
-				},
-				"values" : [
-					1,
-					1,
-					1,
-					1,
-					1,
-					1,
-					2,
-					2,
-					2,
-					2
-				]
-			},
-			//			{
-			//				"bonus" : //				{
-			//					"type" : "DEFLECTOR", ale taki inny, szansa na odbicie 75% damage
-			//					"subtype" : 50,
-			//				},
-			//				"values" : [ 1, 2, 3, 4, 5, 10, 20, 30, 40, 50 ]
-			//			},
-			{
-				"bonus" : {
-					"type" : "FEARFUL", //old fearless
-					"valueType" : "INDEPENDENT_MIN",
-					"val" : 0
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true
-				]
-			}
-		]
-	},
-
-	"core:hornedDemon" : {
-		"stackExperience" : [
-			{
-				"bonus" : {
-					"subtype" : "attack",
-					"type" : "PRIMARY_SKILL"
-				},
-				"values" : [
-					1,
-					2,
-					2,
-					3,
-					4,
-					5,
-					6,
-					6,
-					7,
-					8
-				]
-			},
-			{
-				"bonus" : {
-					"subtype" : "defence",
-					"type" : "PRIMARY_SKILL"
-				},
-				"values" : [
-					1,
-					2,
-					2,
-					3,
-					4,
-					4,
-					5,
-					6,
-					7,
-					8
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMax"
-				},
-				"values" : [
-					0,
-					1,
-					1,
-					2,
-					2,
-					3,
-					3,
-					4,
-					4,
-					5
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMin"
-				},
-				"values" : [
-					0,
-					1,
-					1,
-					2,
-					2,
-					3,
-					3,
-					4,
-					4,
-					4
-				]
-			},
-			{
-				"bonus" : {
-					"valueType" : "PERCENT_TO_BASE",
-					"type" : "STACK_HEALTH"
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACKS_SPEED"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					1,
-					1,
-					1,
-					1,
-					1,
-					1,
-					2
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "DOUBLE_DAMAGE_CHANCE"
-				},
-				"values" : [
-					0,
-					0,
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					40,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
-					"subtype" : "enchanted",
-					"addInfo" : {
-						"spell" : "protectFire"
-					},
-					"icon" : "bonuses/damage_reduction_fire.png"
-				},
-				"values" : [
-					1,
-					1,
-					1,
-					1,
-					1,
-					1,
-					2,
-					2,
-					2,
-					2
-				]
-			},
-			//			{
-			//				"bonus" : //				{
-			//					"type" : "DEFLECTOR", ale taki inny, szansa na odbicie 75% damage
-			//					"subtype" : 50,
-			//				},
-			//				"values" : [ 1, 2, 3, 4, 5, 10, 20, 30, 40, 50 ]
-			//			},
-			{
-				"bonus" : {
-					"type" : "FEARFUL", //old fearless
-					"valueType" : "INDEPENDENT_MIN",
-					"val" : 0
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true
-				]
-			}
-		]
-	},
-
-	"core:pitFiend" : {
-		"stackExperience" : [
-			{
-				"bonus" : {
-					"subtype" : "attack",
-					"type" : "PRIMARY_SKILL"
-				},
-				"values" : [
-					1,
-					1,
-					2,
-					3,
-					4,
-					5,
-					5,
-					6,
-					7,
-					8
-				]
-			},
-			{
-				"bonus" : {
-					"subtype" : "defence",
-					"type" : "PRIMARY_SKILL"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					3,
-					4,
-					4,
-					6,
-					6,
-					7,
-					8
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMax"
-				},
-				"values" : [
-					1,
-					2,
-					2,
-					3,
-					4,
-					4,
-					5,
-					6,
-					7,
-					7
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMin"
-				},
-				"values" : [
-					0,
-					1,
-					2,
-					3,
-					3,
-					4,
-					5,
-					6,
-					6,
-					7
-				]
-			},
-			{
-				"bonus" : {
-					"valueType" : "PERCENT_TO_BASE",
-					"type" : "STACK_HEALTH"
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACKS_SPEED"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					1,
-					1,
-					1,
-					1,
-					1,
-					1,
-					2
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "ADDITIONAL_ATTACK"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					0,
-					0,
-					1,
-					1,
-					1,
-					1
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
-					"subtype" : "enchanted",
-					"addInfo" : {
-						"spell" : "protectFire"
-					},
-					"icon" : "bonuses/damage_reduction_fire.png"
-				},
-				"values" : [
-					1,
-					1,
-					1,
-					2,
-					2,
-					2,
-					2,
-					3,
-					3,
-					3
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "FEARFUL", //old fearless
-					"valueType" : "INDEPENDENT_MIN",
-					"val" : 0
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "MIND_IMMUNITY" // Not Immune Beneficial Mind Spells
-					// "subtype" : 1 //all except positive - TODO - implement
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true,
-					true
-				]
-			}
-			//tu powinien być bonus przywołujący demony w drugiej rundzie
-		]
-	},
-
-	"core:pitLord" : {
-		"stackExperience" : [
-			{
-				"bonus" : {
-					"subtype" : "attack",
-					"type" : "PRIMARY_SKILL"
-				},
-				"values" : [
-					1,
-					1,
-					2,
-					3,
-					4,
-					5,
-					5,
-					6,
-					7,
-					8
-				]
-			},
-			{
-				"bonus" : {
-					"subtype" : "defence",
-					"type" : "PRIMARY_SKILL"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					3,
-					4,
-					4,
-					6,
-					6,
-					7,
-					8
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMax"
-				},
-				"values" : [
-					1,
-					2,
-					2,
-					3,
-					4,
-					4,
-					5,
-					6,
-					7,
-					7
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMin"
-				},
-				"values" : [
-					0,
-					1,
-					2,
-					3,
-					3,
-					4,
-					5,
-					6,
-					6,
-					7
-				]
-			},
-			{
-				"bonus" : {
-					"valueType" : "PERCENT_TO_BASE",
-					"type" : "STACK_HEALTH"
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACKS_SPEED"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					1,
-					1,
-					1,
-					1,
-					1,
-					1,
-					2
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "ADDITIONAL_ATTACK"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					0,
-					0,
-					1,
-					1,
-					1,
-					1
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
-					"subtype" : "enchanted",
-					"addInfo" : {
-						"spell" : "protectFire"
-					},
-					"icon" : "bonuses/damage_reduction_fire.png"
-				},
-				"values" : [
-					1,
-					1,
-					1,
-					2,
-					2,
-					2,
-					2,
-					3,
-					3,
-					3
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "FEARFUL", //old fearless
-					"valueType" : "INDEPENDENT_MIN",
-					"val" : 0
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "MIND_IMMUNITY" // Not Immune Beneficial Mind Spells
-					// "subtype" : 1 //all except positive - TODO - implement
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true,
-					true
-				]
-			}
-			//tu powinien być bonus przywołujący demony w drugiej rundzie
-		]
-	},
-
-	"core:efreet" : {
-		"stackExperience" : [
-			{
-				"bonus" : {
-					"subtype" : "attack",
-					"type" : "PRIMARY_SKILL"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9
-				]
-			},
-			{
-				"bonus" : {
-					"subtype" : "defence",
-					"type" : "PRIMARY_SKILL"
-				},
-				"values" : [
-					1,
-					2,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMax"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					8,
-					9
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMin"
-				},
-				"values" : [
-					0,
-					1,
-					2,
-					3,
-					4,
-					5,
-					5,
-					6,
-					7,
-					8
-				]
-			},
-			{
-				"bonus" : {
-					"valueType" : "PERCENT_TO_BASE",
-					"type" : "STACK_HEALTH"
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACKS_SPEED"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					1,
-					1,
-					1,
-					1,
-					1,
-					1,
-					2
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "HATE",
-					"subtype" : "genie",
-					"icon" : "bonuses/hategenies.png"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					0,
-					10,
-					20,
-					30,
-					40,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
-					"subtype" : "enchanted",
-					"addInfo" : {
-						"spell" : "fireShield"
-					},
-					"icon" : "bonuses/fireshield.png"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					0,
-					0,
-					1,
-					1,
-					2,
-					3
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "FEARFUL", //old fearless
-					"valueType" : "INDEPENDENT_MIN",
-					"val" : 0
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "MIND_IMMUNITY" //powinno być Not Immune Beneficial Mind Spells
-					//"subtype" : 1, // except beneficial - TODO - Implement
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "RECEPTIVE"
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "SPELL_BEFORE_ATTACK",
-					"subtype" : "fireElemental",
-					"icon" : "bonuses/summonwithattack_fire.png",
-					"addInfo" : [
-						3,
-						0
-					]
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			}
-		]
-	},
-
-	"core:efreetSultan" : {
-		"stackExperience" : [
-			{
-				"bonus" : {
-					"subtype" : "attack",
-					"type" : "PRIMARY_SKILL"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9
-				]
-			},
-			{
-				"bonus" : {
-					"subtype" : "defence",
-					"type" : "PRIMARY_SKILL"
-				},
-				"values" : [
-					1,
-					2,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMax"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					8,
-					9
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMin"
-				},
-				"values" : [
-					0,
-					1,
-					2,
-					3,
-					4,
-					5,
-					5,
-					6,
-					7,
-					8
-				]
-			},
-			{
-				"bonus" : {
-					"valueType" : "PERCENT_TO_BASE",
-					"type" : "STACK_HEALTH"
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACKS_SPEED"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					1,
-					1,
-					2,
-					2,
-					2,
-					2,
-					3
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "HATE",
-					"subtype" : "masterGenie",
-					"icon" : "bonuses/hategenies1.png"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					0,
-					10,
-					20,
-					30,
-					40,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
-					"subtype" : "enchanted",
-					"addInfo" : {
-						"spell" : "fireShield"
-					},
-					"icon" : "bonuses/fireshield.png"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					0,
-					0,
-					0,
-					0,
-					0,
-					3
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "FEARFUL", //old fearless
-					"valueType" : "INDEPENDENT_MIN",
-					"val" : 0
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "MIND_IMMUNITY" //powinno być Not Immune Beneficial Mind Spells
-					//"subtype" : 1, // except beneficial - TODO - Implement
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "RECEPTIVE"
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "SPELL_BEFORE_ATTACK",
-					"subtype" : "fireElemental",
-					"icon" : "bonuses/summonwithattack_fire.png",
-					"addInfo" : [
-						3,
-						0
-					]
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "BLOCKS_RETALIATION"
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true
-				]
-			}
-		]
-	},
-
-	"core:devil" : {
-		"stackExperience" : [
-			{
-				"bonus" : {
-					"subtype" : "attack",
-					"type" : "PRIMARY_SKILL"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"subtype" : "defence",
-					"type" : "PRIMARY_SKILL"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMax"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMin"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"valueType" : "PERCENT_TO_BASE",
-					"type" : "STACK_HEALTH"
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACKS_SPEED"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					1,
-					1,
-					2,
-					2,
-					3,
-					3
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "NEGATIVE_EFFECTS_IMMUNITY",
-					"subtype" : "fire"
-				},
-				"values" : [
-					false,
-					false,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "NEGATIVE_EFFECTS_IMMUNITY",
-					"subtype" : "earth"
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "FEARFUL", //old fearless
-					"valueType" : "INDEPENDENT_MIN",
-					"val" : 0
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "MIND_IMMUNITY" //powinno być Not Immune Beneficial Mind Spells
-					//"subtype" : 1, // except beneficial - TODO - Implement
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "MAGIC_RESISTANCE"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					0,
-					10,
-					20,
-					30,
-					40,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "SPELL_BEFORE_ATTACK",
-					"subtype" : "misfortune",
-					"icon" : "bonuses/misfortuneattack.png",
-					"addInfo" : [
-						3,
-						0
-					]
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			}
-		]
-	},
-
-	"core:archDevil" : {
-		"stackExperience" : [
-			{
-				"bonus" : {
-					"subtype" : "attack",
-					"type" : "PRIMARY_SKILL"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"subtype" : "defence",
-					"type" : "PRIMARY_SKILL"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMax"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMin"
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"valueType" : "PERCENT_TO_BASE",
-					"type" : "STACK_HEALTH"
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACKS_SPEED"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					1,
-					1,
-					2,
-					2,
-					3,
-					4
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "NEGATIVE_EFFECTS_IMMUNITY",
-					"subtype" : "fire"
-				},
-				"values" : [
-					false,
-					false,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "NEGATIVE_EFFECTS_IMMUNITY",
-					"subtype" : "earth"
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "FEARFUL", //old fearless
-					"valueType" : "INDEPENDENT_MIN",
-					"val" : 0
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "MIND_IMMUNITY" //powinno być Not Immune Beneficial Mind Spells
-					//"subtype" : 1 //all except positive - TODO - Implement
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "MAGIC_RESISTANCE"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					0,
-					10,
-					20,
-					30,
-					40,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "SPELL_AFTER_ATTACK",
-					"subtype" : "berserk",
-					"icon" : "bonuses/berserkattack.png",
-					"addInfo" : [
-						1,
-						0
-					]
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			}
-		]
-	}
+  "core:imp": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [0, 1, 1, 1, 1, 2, 2, 2, 2, 3]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [0, 0, 1, 1, 1, 1, 2, 2, 2, 2]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [0, 0, 0, 1, 1, 1, 1, 2, 2, 2]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 0, 1, 1, 1, 1, 1, 2]
+      },
+      {
+        "bonus": {
+          "type": "HATE",
+          "subtype": "gremlin",
+          "icon": "bonuses/hate_impxgremlin.png"
+        },
+        "values": [0, 0, 0, 0, 0, 10, 20, 30, 40, 50]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "enchanted",
+          "addInfo": {
+            "spell": "fortune"
+          },
+          "icon": "bonuses/enchantedfortune.png",
+          "description": "Permanent Fortune on this stack"
+        },
+        "values": [1, 1, 1, 1, 2, 2, 2, 3, 3, 3]
+      },
+      {
+        "bonus": {
+          "type": "FLYING",
+          "icon": "bonuses/e_fly2.png"
+        },
+        "values": [false, false, false, false, true, true, true, true, true, true]
+      }
+    ]
+  },
+  "core:familiar": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [0, 1, 1, 1, 1, 2, 2, 2, 2, 3]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [0, 0, 1, 1, 1, 1, 2, 2, 2, 2]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [0, 0, 0, 1, 1, 1, 1, 2, 2, 2]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 0, 1, 1, 1, 1, 1, 2]
+      },
+      {
+        "bonus": {
+          "type": "HATE",
+          "subtype": "masterGremlin",
+          "icon": "bonuses/hate_familiarxmastergremlin.png"
+        },
+        "values": [0, 0, 0, 0, 0, 10, 20, 30, 40, 50]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "enchanted",
+          "addInfo": {
+            "spell": "fortune"
+          },
+          "icon": "bonuses/enchantedfortune.png",
+          "description": "Permanent Fortune on this stack"
+        },
+        "values": [1, 1, 1, 1, 2, 2, 2, 3, 3, 3]
+      },
+      {
+        "bonus": {
+          "type": "FLYING",
+          "icon": "bonuses/e_fly2.png"
+        },
+        "values": [false, false, false, false, true, true, true, true, true, true]
+      }
+    ]
+  },
+  "core:gog": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [0, 1, 1, 2, 2, 2, 3, 3, 3, 4]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 1, 1, 2, 2, 3, 3, 3, 4, 4]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [0, 1, 1, 1, 2, 2, 2, 3, 3, 4]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [0, 0, 1, 1, 1, 2, 2, 3, 3, 3]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 1, 1, 1, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "ADDITIONAL_ATTACK",
+          "description": "Extra attacks per action"
+        },
+        "values": [0, 0, 0, 0, 0, 0, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "enchanted",
+          "addInfo": {
+            "spell": "protectFire"
+          },
+          "icon": "bonuses/damage_reduction_fire.png",
+          "description": "Permanent Protection from Fire on this stack"
+        },
+        "values": [0, 0, 0, 0, 1, 1, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "NO_DISTANCE_PENALTY"
+        },
+        "values": [false, false, false, false, false, false, false, true, true, true]
+      }
+    ]
+  },
+  "core:magog": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [0, 1, 1, 2, 2, 2, 3, 3, 3, 4]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 1, 1, 2, 2, 3, 3, 3, 4, 4]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [0, 1, 1, 1, 2, 2, 2, 3, 3, 4]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [0, 0, 1, 1, 1, 2, 2, 3, 3, 3]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 1, 1, 1, 1, 1, 1, 2]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_BEFORE_ATTACK",
+          "icon": "bonuses/fireballattack.png",
+          "subtype": "fireball",
+          "addInfo": [3, 1],
+          "description": "Fireball before attack, % chance"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "enchanted",
+          "addInfo": {
+            "spell": "protectFire"
+          },
+          "icon": "bonuses/damage_reduction_fire.png",
+          "description": "Permanent Protection from Fire on this stack"
+        },
+        "values": [0, 0, 0, 0, 1, 1, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "NO_DISTANCE_PENALTY"
+        },
+        "values": [false, false, false, false, false, false, false, true, true, true]
+      }
+    ]
+  },
+  "core:hellHound": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 1, 2, 2, 3, 3, 4, 4, 5, 5]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 1, 2, 2, 3, 3, 4, 4, 5, 5]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [0, 1, 1, 2, 2, 3, 3, 4, 4, 5]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [0, 1, 1, 2, 2, 3, 3, 4, 4, 5]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 1, 1, 1, 1, 1, 1, 2]
+      },
+      {
+        "bonus": {
+          "type": "ADDITIONAL_ATTACK",
+          "description": "Extra attacks per action"
+        },
+        "values": [0, 0, 0, 0, 0, 1, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "enchanted",
+          "addInfo": {
+            "spell": "protectFire"
+          },
+          "icon": "bonuses/damage_reduction_fire.png",
+          "description": "Permanent Protection from Fire on this stack"
+        },
+        "values": [0, 0, 1, 1, 1, 1, 1, 2, 2, 2]
+      },
+      {
+        "bonus": {
+          "type": "FEARFUL",
+          "valueType": "AT_MOST",
+          "val": 0,
+          "description": "Fearless",
+          "icon": "icons/e_fearl.png"
+        },
+        "values": [false, false, false, false, false, false, false, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "HATE",
+          "subtype": "griffin",
+          "icon": "bonuses/hate_hellhoundxgriffin.png"
+        },
+        "values": [0, 0, 0, 0, 0, 10, 20, 30, 40, 50]
+      }
+    ]
+  },
+  "core:cerberus": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 1, 2, 2, 3, 3, 4, 4, 5, 5]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 1, 2, 2, 3, 3, 4, 4, 5, 5]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [0, 1, 1, 2, 2, 3, 3, 4, 4, 5]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [0, 1, 1, 2, 2, 3, 3, 4, 4, 5]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 1, 1, 1, 1, 1, 1, 2]
+      },
+      {
+        "bonus": {
+          "type": "ADDITIONAL_RETALIATION",
+          "icon": "bonuses/e_retail_cerberus.png"
+        },
+        "values": [0, 0, 0, 0, 1, 1, 1, 2, 2, 2]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "enchanted",
+          "addInfo": {
+            "spell": "protectFire"
+          },
+          "icon": "bonuses/damage_reduction_fire.png",
+          "description": "Permanent Protection from Fire on this stack"
+        },
+        "values": [0, 0, 1, 1, 1, 1, 1, 2, 2, 2]
+      },
+      {
+        "bonus": {
+          "type": "FEARFUL",
+          "valueType": "AT_MOST",
+          "val": 0,
+          "description": "Fearless",
+          "icon": "icons/e_fearl.png"
+        },
+        "values": [false, false, false, false, false, false, false, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "HATE",
+          "subtype": "royalGriffin",
+          "icon": "bonuses/hate_cerberusxroyalgriffin.png"
+        },
+        "values": [0, 0, 0, 0, 0, 10, 20, 30, 40, 50]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_AFTER_ATTACK",
+          "subtype": "disease",
+          "icon": "bonuses/diseaseattack.png",
+          "addInfo": [3, 2],
+          "description": "Disease after attack, % chance"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      }
+    ]
+  },
+  "core:demon": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 2, 2, 3, 4, 5, 6, 6, 7, 8]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 2, 3, 3, 4, 4, 5, 6, 7, 8]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [0, 1, 1, 2, 2, 3, 3, 4, 4, 5]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [0, 0, 1, 2, 2, 3, 3, 4, 4, 4]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 1, 1, 1, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "DOUBLE_DAMAGE_CHANCE"
+        },
+        "values": [0, 0, 5, 10, 15, 20, 25, 30, 40, 50]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "enchanted",
+          "addInfo": {
+            "spell": "protectFire"
+          },
+          "icon": "bonuses/damage_reduction_fire.png",
+          "description": "Permanent Protection from Fire on this stack"
+        },
+        "values": [1, 1, 1, 1, 1, 1, 2, 2, 2, 2]
+      },
+      {
+        "bonus": {
+          "type": "FEARFUL",
+          "valueType": "AT_MOST",
+          "val": 0,
+          "description": "Fearless",
+          "icon": "icons/e_fearl.png"
+        },
+        "values": [false, false, false, false, false, false, false, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "stackExperienceDeflect",
+          "addInfo": {
+            "mode": "chance",
+            "fixed": 75,
+            "messageSingular": "%s deflects part of the incoming attack!",
+            "messagePlural": "%s deflect part of the incoming attack!"
+          },
+          "description": "Deflect (75% damage reduction), % chance",
+          "icon": "icons/E_BLOCK.png"
+        },
+        "values": [1, 2, 3, 4, 5, 10, 15, 20, 25, 30]
+      }
+    ]
+  },
+  "core:hornedDemon": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 2, 2, 3, 4, 5, 6, 6, 7, 8]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 2, 3, 3, 4, 4, 5, 6, 7, 8]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [0, 1, 1, 2, 2, 3, 3, 4, 4, 5]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [0, 0, 1, 2, 2, 3, 3, 4, 4, 4]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 1, 1, 1, 1, 1, 1, 2]
+      },
+      {
+        "bonus": {
+          "type": "DOUBLE_DAMAGE_CHANCE"
+        },
+        "values": [0, 0, 5, 10, 15, 20, 25, 30, 40, 50]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "enchanted",
+          "addInfo": {
+            "spell": "protectFire"
+          },
+          "icon": "bonuses/damage_reduction_fire.png",
+          "description": "Permanent Protection from Fire on this stack"
+        },
+        "values": [1, 1, 1, 1, 1, 1, 2, 2, 2, 2]
+      },
+      {
+        "bonus": {
+          "type": "FEARFUL",
+          "valueType": "AT_MOST",
+          "val": 0,
+          "description": "Fearless",
+          "icon": "icons/e_fearl.png"
+        },
+        "values": [false, false, false, false, false, false, false, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "stackExperienceDeflect",
+          "addInfo": {
+            "mode": "chance",
+            "fixed": 75,
+            "messageSingular": "%s deflects part of the incoming attack!",
+            "messagePlural": "%s deflect part of the incoming attack!"
+          },
+          "description": "Deflect (75% damage reduction), % chance",
+          "icon": "icons/E_BLOCK.png"
+        },
+        "values": [1, 2, 3, 4, 5, 10, 15, 20, 25, 30]
+      }
+    ]
+  },
+  "core:pitFiend": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 1, 2, 3, 4, 5, 5, 6, 7, 8]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 2, 3, 3, 4, 5, 6, 6, 7, 8]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [1, 2, 2, 3, 4, 4, 5, 6, 7, 7]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [0, 1, 2, 3, 3, 4, 5, 6, 6, 7]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 1, 1, 1, 1, 1, 1, 2]
+      },
+      {
+        "bonus": {
+          "type": "ADDITIONAL_ATTACK",
+          "description": "Extra attacks per action"
+        },
+        "values": [0, 0, 0, 0, 0, 0, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "enchanted",
+          "addInfo": {
+            "spell": "protectFire"
+          },
+          "icon": "bonuses/damage_reduction_fire.png",
+          "description": "Permanent Protection from Fire on this stack"
+        },
+        "values": [1, 1, 1, 2, 2, 2, 2, 3, 3, 3]
+      },
+      {
+        "bonus": {
+          "type": "FEARFUL",
+          "valueType": "AT_MOST",
+          "val": 0,
+          "description": "Fearless",
+          "icon": "icons/e_fearl.png"
+        },
+        "values": [false, false, false, false, false, false, true, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "wake-of-gods.stackexperience:stackExperienceSummon",
+          "addInfo": {
+            "creature": "core:demon",
+            "messageSingular": "%s summons %d %s at the beginning of round two!",
+            "messagePlural": "%s summon %d %s at the beginning of round two!"
+          },
+          "description": "Summon Demons on round 2, % of stack",
+          "icon": "CPRSMALL.def:0:50"
+        },
+        "values": [0, 0, 10, 10, 15, 15, 20, 20, 25, 25]
+      },
+      {
+        "bonus": {
+          "type": "NONE",
+          "stacking": "stackExperienceHostileMind",
+          "description": "Hostile mind spell immunity",
+          "icon": "bonuses/e_mind.png"
+        },
+        "values": [0, 0, 0, 0, 0, 1, 1, 1, 1, 1]
+      }
+    ]
+  },
+  "core:pitLord": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 1, 2, 3, 4, 5, 5, 6, 7, 8]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 2, 3, 3, 4, 5, 6, 6, 7, 8]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [1, 2, 2, 3, 4, 4, 5, 6, 7, 7]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [0, 1, 2, 3, 3, 4, 5, 6, 6, 7]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 1, 1, 1, 1, 1, 1, 2]
+      },
+      {
+        "bonus": {
+          "type": "ADDITIONAL_ATTACK",
+          "description": "Extra attacks per action"
+        },
+        "values": [0, 0, 0, 0, 0, 0, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "enchanted",
+          "addInfo": {
+            "spell": "protectFire"
+          },
+          "icon": "bonuses/damage_reduction_fire.png",
+          "description": "Permanent Protection from Fire on this stack"
+        },
+        "values": [1, 1, 1, 2, 2, 2, 2, 3, 3, 3]
+      },
+      {
+        "bonus": {
+          "type": "FEARFUL",
+          "valueType": "AT_MOST",
+          "val": 0,
+          "description": "Fearless",
+          "icon": "icons/e_fearl.png"
+        },
+        "values": [false, false, false, false, false, false, true, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "wake-of-gods.stackexperience:stackExperienceSummon",
+          "addInfo": {
+            "creature": "core:hornedDemon",
+            "messageSingular": "%s summons %d %s at the beginning of round two!",
+            "messagePlural": "%s summon %d %s at the beginning of round two!"
+          },
+          "description": "Summon Horned Demons on round 2, % of stack",
+          "icon": "CPRSMALL.def:0:51"
+        },
+        "values": [0, 0, 5, 5, 10, 10, 15, 15, 20, 20]
+      },
+      {
+        "bonus": {
+          "type": "NONE",
+          "stacking": "stackExperienceHostileMind",
+          "description": "Hostile mind spell immunity",
+          "icon": "bonuses/e_mind.png"
+        },
+        "values": [0, 0, 0, 0, 0, 1, 1, 1, 1, 1]
+      }
+    ]
+  },
+  "core:efreet": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 2, 3, 4, 4, 5, 6, 7, 8, 9]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 2, 2, 3, 4, 5, 6, 7, 8, 9]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 8, 9]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [0, 1, 2, 3, 4, 5, 5, 6, 7, 8]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 1, 1, 1, 1, 1, 1, 2]
+      },
+      {
+        "bonus": {
+          "type": "HATE",
+          "subtype": "genie",
+          "icon": "bonuses/hategenies.png"
+        },
+        "values": [0, 0, 0, 0, 0, 10, 20, 30, 40, 50]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "enchanted",
+          "addInfo": {
+            "spell": "fireShield"
+          },
+          "icon": "bonuses/FireShield.png",
+          "description": "Permanent Fire Shield on this stack"
+        },
+        "values": [0, 0, 0, 0, 0, 0, 1, 1, 2, 3]
+      },
+      {
+        "bonus": {
+          "type": "FEARFUL",
+          "valueType": "AT_MOST",
+          "val": 0,
+          "description": "Fearless",
+          "icon": "icons/e_fearl.png"
+        },
+        "values": [false, false, false, false, true, true, true, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_BEFORE_ATTACK",
+          "subtype": "fireElemental",
+          "icon": "bonuses/summonwithattack_fire.png",
+          "addInfo": [3, 0],
+          "description": "Summon Fire Elementals before attack, % chance"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "RECEPTIVE"
+        },
+        "values": [false, false, false, true, true, true, true, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "NONE",
+          "stacking": "stackExperienceHostileMind",
+          "description": "Hostile mind spell immunity",
+          "icon": "bonuses/e_mind.png"
+        },
+        "values": [0, 0, 0, 0, 1, 1, 1, 1, 1, 1]
+      }
+    ]
+  },
+  "core:efreetSultan": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 2, 3, 4, 4, 5, 6, 7, 8, 9]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 2, 2, 3, 4, 5, 6, 7, 8, 9]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 8, 9]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [0, 1, 2, 3, 4, 5, 5, 6, 7, 8]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 1, 1, 2, 2, 2, 2, 3]
+      },
+      {
+        "bonus": {
+          "type": "HATE",
+          "subtype": "masterGenie",
+          "icon": "bonuses/hategenies1.png"
+        },
+        "values": [0, 0, 0, 0, 0, 10, 20, 30, 40, 50]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "enchanted",
+          "addInfo": {
+            "spell": "fireShield"
+          },
+          "icon": "bonuses/fireshield.png"
+        },
+        "values": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      },
+      {
+        "bonus": {
+          "type": "FEARFUL",
+          "valueType": "AT_MOST",
+          "val": 0,
+          "description": "Fearless",
+          "icon": "icons/e_fearl.png"
+        },
+        "values": [false, false, false, false, true, true, true, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_BEFORE_ATTACK",
+          "subtype": "fireElemental",
+          "icon": "bonuses/summonwithattack_fire.png",
+          "addInfo": [3, 0],
+          "description": "Summon Fire Elementals before attack, % chance"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "BLOCKS_RETALIATION"
+        },
+        "values": [false, false, false, false, false, false, true, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "enchanted",
+          "addInfo": {
+            "spell": "fireShield",
+            "massive": true
+          },
+          "icon": "bonuses/FireShield.png",
+          "description": "Permanent Fire Shield on allies"
+        },
+        "values": [0, 0, 0, 0, 0, 0, 0, 0, 0, 2]
+      },
+      {
+        "bonus": {
+          "type": "RECEPTIVE"
+        },
+        "values": [false, false, false, true, true, true, true, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "NONE",
+          "stacking": "stackExperienceHostileMind",
+          "description": "Hostile mind spell immunity",
+          "icon": "bonuses/e_mind.png"
+        },
+        "values": [0, 0, 0, 0, 1, 1, 1, 1, 1, 1]
+      }
+    ]
+  },
+  "core:devil": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 0, 1, 1, 2, 2, 3, 3]
+      },
+      {
+        "bonus": {
+          "type": "NONE",
+          "stacking": "stackExperienceSchoolHostile:core:fire",
+          "description": "Hostile fire spell immunity",
+          "icon": "bonuses/e_spfire1.png"
+        },
+        "values": [0, 0, 1, 1, 1, 1, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "NONE",
+          "stacking": "stackExperienceSchoolHostile:core:earth",
+          "description": "Hostile earth spell immunity",
+          "icon": "bonuses/e_speath1.png"
+        },
+        "values": [0, 0, 0, 0, 0, 0, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "FEARFUL",
+          "valueType": "AT_MOST",
+          "val": 0,
+          "description": "Fearless",
+          "icon": "icons/e_fearl.png"
+        },
+        "values": [false, false, false, false, true, true, true, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "MAGIC_RESISTANCE"
+        },
+        "values": [0, 0, 0, 0, 0, 10, 20, 30, 40, 50]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_BEFORE_ATTACK",
+          "subtype": "misfortune",
+          "icon": "bonuses/misfortuneattack.png",
+          "addInfo": [3, 0],
+          "description": "Misfortune before attack, % chance"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "NONE",
+          "stacking": "stackExperienceHostileMind",
+          "description": "Hostile mind spell immunity",
+          "icon": "bonuses/e_mind.png"
+        },
+        "values": [0, 0, 0, 0, 0, 0, 1, 1, 1, 1]
+      }
+    ]
+  },
+  "core:archDevil": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 0, 1, 1, 2, 2, 3, 4]
+      },
+      {
+        "bonus": {
+          "type": "NONE",
+          "stacking": "stackExperienceSchoolHostile:core:fire",
+          "description": "Hostile fire spell immunity",
+          "icon": "bonuses/e_spfire1.png"
+        },
+        "values": [0, 0, 1, 1, 1, 1, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "NONE",
+          "stacking": "stackExperienceSchoolHostile:core:earth",
+          "description": "Hostile earth spell immunity",
+          "icon": "bonuses/e_speath1.png"
+        },
+        "values": [0, 0, 0, 0, 0, 0, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "FEARFUL",
+          "valueType": "AT_MOST",
+          "val": 0,
+          "description": "Fearless",
+          "icon": "icons/e_fearl.png"
+        },
+        "values": [false, false, false, false, true, true, true, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "MAGIC_RESISTANCE"
+        },
+        "values": [0, 0, 0, 0, 0, 10, 20, 30, 40, 50]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_AFTER_ATTACK",
+          "subtype": "berserk",
+          "icon": "bonuses/berserkattack.png",
+          "addInfo": [1, 0],
+          "description": "Berserk after attack, % chance"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "NONE",
+          "stacking": "stackExperienceHostileMind",
+          "description": "Hostile mind spell immunity",
+          "icon": "bonuses/e_mind.png"
+        },
+        "values": [0, 0, 0, 0, 0, 0, 0, 1, 1, 1]
+      }
+    ]
+  }
 }

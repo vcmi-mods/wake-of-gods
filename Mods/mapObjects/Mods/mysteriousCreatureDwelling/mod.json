@@ -1,0 +1,25 @@
+{
+  "name": "Mysterious Creature Dwelling (Script 15)",
+  "description": "Recruit a company of creatures once per hero, with stronger troops unlocked by hero level or time.",
+  "author": "Original WoG script by Dieter Averbeck and Thomas Franz (samot)",
+  "version": "0.1.1",
+  "modType": "Objects",
+  "keepDisabled": true,
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "objects": [
+    "config/mysteriousCreatureDwelling.json"
+  ],
+  "translations": [
+    "translations/english.json",
+    "config/translations/wikiEnglish.json"
+  ],
+  "polish": {
+    "name": "Tajemnicze Siedlisko Stworzeń (skrypt 15)",
+    "description": "Kup oddziały raz na bohatera. Poziom bohatera lub upływ czasu odblokowuje silniejsze jednostki.",
+    "translations": [
+      "translations/polish.json"
+    ]
+  }
+}

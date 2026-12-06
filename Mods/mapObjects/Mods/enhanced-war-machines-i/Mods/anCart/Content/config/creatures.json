@@ -1,0 +1,14 @@
+{
+    "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel2": {
+        "hitPoints": 210
+    },
+    "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel3": {
+        "hitPoints": 220
+    },
+    "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel4": {
+        "hitPoints": 230
+    },
+    "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel5": {
+        "hitPoints": 240
+    }
+}

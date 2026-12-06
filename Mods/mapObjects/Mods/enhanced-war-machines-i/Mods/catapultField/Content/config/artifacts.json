@@ -1,0 +1,35 @@
+{
+    "core:catapult": {
+        "bonuses": {
+            "ewmFieldLevelHP": {
+                "type": "STACK_HEALTH",
+                "val": 50,
+                "valueType": "ADDITIVE_VALUE",
+                "updater": {
+                    "type": "TIMES_HERO_LEVEL",
+                    "stepSize": 1
+                },
+                "limiters": [
+                    [
+                        "anyOf",
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.catapultfield:fieldCatapult1",
+                            "includeUpgrades": false
+                        },
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.catapultfield:fieldCatapult2",
+                            "includeUpgrades": false
+                        },
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.catapultfield:fieldCatapult3",
+                            "includeUpgrades": false
+                        }
+                    ]
+                ]
+            }
+        }
+    }
+}

@@ -1,0 +1,29 @@
+{
+  "supremeArchangel": {
+    "description": "Supreme Archangels fly, prevent retaliation, raise allied morale and can cast Resurrection twice. They deal extra damage to Devils, Arch Devils and Hell Barons, and are immune to fear.\n\nWith Stack Experience enabled, Supreme Archangels gain or improve abilities such as additional Resurrection casts, magic resistance and spell immunity."
+  },
+  "diamondDragon": {
+    "description": "Diamond Dragons fly, breathe through two hexes, blind their targets and are immune to all spell levels and fear. They produce gems daily.\n\nWith Stack Experience enabled, Diamond Dragons gain or improve abilities such as a magic resistance aura, damage reduction and extra damage against Blood Dragon."
+  },
+  "lordOfThunder": {
+    "description": "Lords of Thunder attack twice, can unleash a Thunderbolt and are protected by Air Shield. They deal extra damage to Red, Black and Darkness Dragons and are immune to fear.\n\nWith Stack Experience enabled, Lords of Thunder gain or improve abilities such as magic resistance, shooting without wall penalties and shooting without distance penalties."
+  },
+  "hellBaron": {
+    "description": "Hell Barons teleport, prevent retaliation and can petrify their enemies. They lower enemy luck, deal extra damage to Angels, Archangels and Supreme Archangels, and are immune to fear.\n\nWith Stack Experience enabled, Hell Barons gain or improve abilities such as magic resistance, Sorrow before attacking and additional spell immunities."
+  },
+  "bloodDragon": {
+    "description": "Blood Dragons are flying undead that drain life, can age their targets and lower enemy morale. They inspire fear and are immune to it.\n\nWith Stack Experience enabled, Blood Dragons gain or improve abilities such as aging, fear and hostile spell immunity."
+  },
+  "darknessDragon": {
+    "description": "Darkness Dragons fly, breathe through two hexes and return after attacking. They are immune to all spell levels and fear, inspire fear, shroud their hero on the adventure map and deal extra damage to Giants, Titans and Lords of Thunder.\n\nWith Stack Experience enabled, Darkness Dragons gain or improve abilities such as no enemy retaliation, Berserk after attacking and extra damage against Lord Of Thunder."
+  },
+  "ghostBehemoth": {
+    "description": "Ghost Behemots teleport, ignore enemy defense, retaliate additional times and increase allied luck. They inspire fear and are immune to it.\n\nWith Stack Experience enabled, Ghost Behemots gain or improve abilities such as extra attacks, fear and spell immunity."
+  },
+  "hellHydra": {
+    "description": "Hell Hydras attack all adjacent enemies without retaliation, have a two-hex breath attack, regenerate health and can retaliate an extra time. Their acid breath weakens defense and can deal extra damage. They are immune to fear.\n\nWith Stack Experience enabled, Hell Hydras gain or improve abilities such as attack deflection, extra retaliations and spell immunity."
+  },
+  "sacredPhoenix": {
+    "description": "Sacred Phoenixes fly, breathe through two hexes, can be reborn and return damage through Fire Shield. They are immune to Fire Magic and fear, and benefit from Slayer.\n\nWith Stack Experience enabled, Sacred Phoenixes gain or improve abilities such as additional rebirths, extra retaliations and Hypnotize immunity."
+  }
+}

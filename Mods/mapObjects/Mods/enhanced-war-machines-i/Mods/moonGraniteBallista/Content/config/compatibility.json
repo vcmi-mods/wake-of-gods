@@ -1,0 +1,20 @@
+{
+    "moon-artifacts:moonGranite": {
+        "bonuses": {
+            "golemTransmutation": {
+                "limiters": [
+                    "anyOf",
+                    {
+                        "type": "HAS_ANOTHER_BONUS_LIMITER",
+                        "bonusType": "NON_LIVING"
+                    },
+                    {
+                        "type": "CREATURE_TYPE_LIMITER",
+                        "creature": "ballista",
+                        "includeUpgrades": true
+                    }
+                ]
+            }
+        }
+    }
+}

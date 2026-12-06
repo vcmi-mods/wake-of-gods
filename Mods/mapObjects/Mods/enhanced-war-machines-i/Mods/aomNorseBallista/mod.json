@@ -1,0 +1,17 @@
+{
+    "name": "Age of Mythology: Norse – Ballista Compatibility",
+    "description": "Age of Mythology: Norse – Ballista Compatibility (levels 1–5).",
+    "version": "1.0.0",
+    "author": "WoG port project",
+    "modType": "Compatibility",
+    "depends": [
+        "aom-norse"
+    ],
+    "polish": {
+        "name": "Zgodność z Age of Mythology: Norse – balista",
+        "description": "Zgodność z Age of Mythology: Norse – balista (poziomy 1–5)."
+    },
+    "creatures": [
+        "config/compatibility.json"
+    ]
+}

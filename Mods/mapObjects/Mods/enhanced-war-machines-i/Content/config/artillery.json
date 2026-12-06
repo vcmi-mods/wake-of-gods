@@ -1,0 +1,172 @@
+{
+    "core:artillery": {
+        "base": {
+            "effects": {
+                "ewmMastery": {
+                    "type": "BATTLE_EVENT_TRIGGER",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:artilleryMastery",
+                    "hidden": true,
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "core:ballista",
+                            "includeUpgrades": true
+                        }
+                    ],
+                    "val": 0,
+                    "valueType": "AT_LEAST"
+                },
+                "val2": {
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "core:ballista",
+                            "includeUpgrades": true
+                        }
+                    ]
+                },
+                "ewmmain2": {
+                    "type": "BONUS_DAMAGE_CHANCE",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2",
+                    "valueType": "BASE_NUMBER",
+                    "val": 0,
+                    "hidden": true
+                },
+                "ewmctrl2": {
+                    "type": "MANUAL_CONTROL",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2",
+                    "valueType": "BASE_NUMBER",
+                    "val": 100,
+                    "hidden": true
+                },
+                "ewmdamagePower2": {
+                    "type": "BONUS_DAMAGE_PERCENTAGE",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2",
+                    "valueType": "BASE_NUMBER",
+                    "val": 100,
+                    "hidden": true
+                },
+                "ewmmain3": {
+                    "type": "BONUS_DAMAGE_CHANCE",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3",
+                    "valueType": "BASE_NUMBER",
+                    "val": 0,
+                    "hidden": true
+                },
+                "ewmctrl3": {
+                    "type": "MANUAL_CONTROL",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3",
+                    "valueType": "BASE_NUMBER",
+                    "val": 100,
+                    "hidden": true
+                },
+                "ewmdamagePower3": {
+                    "type": "BONUS_DAMAGE_PERCENTAGE",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3",
+                    "valueType": "BASE_NUMBER",
+                    "val": 100,
+                    "hidden": true
+                },
+                "ewmmain4": {
+                    "type": "BONUS_DAMAGE_CHANCE",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4",
+                    "valueType": "BASE_NUMBER",
+                    "val": 0,
+                    "hidden": true
+                },
+                "ewmctrl4": {
+                    "type": "MANUAL_CONTROL",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4",
+                    "valueType": "BASE_NUMBER",
+                    "val": 100,
+                    "hidden": true
+                },
+                "ewmdamagePower4": {
+                    "type": "BONUS_DAMAGE_PERCENTAGE",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4",
+                    "valueType": "BASE_NUMBER",
+                    "val": 100,
+                    "hidden": true
+                },
+                "ewmmain5": {
+                    "type": "BONUS_DAMAGE_CHANCE",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5",
+                    "valueType": "BASE_NUMBER",
+                    "val": 0,
+                    "hidden": true
+                },
+                "ewmctrl5": {
+                    "type": "MANUAL_CONTROL",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5",
+                    "valueType": "BASE_NUMBER",
+                    "val": 100,
+                    "hidden": true
+                },
+                "ewmdamagePower5": {
+                    "type": "BONUS_DAMAGE_PERCENTAGE",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5",
+                    "valueType": "BASE_NUMBER",
+                    "val": 100,
+                    "hidden": true
+                }
+            }
+        },
+        "basic": {
+            "effects": {
+                "ewmMastery": {
+                    "val": 1
+                },
+                "ewmmain2": {
+                    "val": 50
+                },
+                "ewmmain3": {
+                    "val": 50
+                },
+                "ewmmain4": {
+                    "val": 50
+                },
+                "ewmmain5": {
+                    "val": 50
+                }
+            }
+        },
+        "advanced": {
+            "effects": {
+                "ewmMastery": {
+                    "val": 2
+                },
+                "ewmmain2": {
+                    "val": 75
+                },
+                "ewmmain3": {
+                    "val": 75
+                },
+                "ewmmain4": {
+                    "val": 75
+                },
+                "ewmmain5": {
+                    "val": 75
+                }
+            }
+        },
+        "expert": {
+            "effects": {
+                "ewmMastery": {
+                    "val": 3
+                },
+                "ewmmain2": {
+                    "val": 100
+                },
+                "ewmmain3": {
+                    "val": 100
+                },
+                "ewmmain4": {
+                    "val": 100
+                },
+                "ewmmain5": {
+                    "val": 100
+                }
+            }
+        }
+    }
+}

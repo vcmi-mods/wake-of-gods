@@ -1,0 +1,45 @@
+{
+  "name": "First Aid Tent progression",
+  "description": "Optional First Aid Tent module.",
+  "version": "1.0.0",
+  "author": "WoG port project",
+  "modType": "Mechanics",
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "creatures": [
+    "config/tent.json"
+  ],
+  "artifacts": [
+    "config/artifacts.json"
+  ],
+  "spells": [
+    "config/spells.json"
+  ],
+  "scripts": [
+    "config/scripts.json"
+  ],
+  "skills": [
+    "config/firstAid.json"
+  ],
+  "factions": [
+    "config/tentUpgrades.json"
+  ],
+  "translations": [
+    "translations/english.json",
+    "config/translations/wikiEnglish.json"
+  ],
+  "polish": {
+    "translations": [
+      "translations/polish.json"
+    ],
+    "name": "Rozwój namiotu medyka",
+    "description": "Opcjonalny podmod namiotu medyka."
+  },
+  "conflicts": [
+    "vcmi-addition-to-wog.first-aid-resurrect"
+  ],
+  "softDepends": [
+    "vcmi-addition-to-wog.first-aid-resurrect"
+  ]
+}

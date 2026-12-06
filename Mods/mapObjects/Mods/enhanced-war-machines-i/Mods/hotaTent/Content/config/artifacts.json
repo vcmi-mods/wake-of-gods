@@ -1,0 +1,62 @@
+{
+    "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2": {
+        "bonuses": {
+            "grantFirstAidStackHealth": {
+                "type": "FIRST_AID_AVAILABLE",
+                "propagator": "ARMY",
+                "limiters": [
+                    "noneOf",
+                    {
+                        "type": "HAS_ANOTHER_BONUS_LIMITER",
+                        "bonusType": "SIEGE_WEAPON"
+                    }
+                ]
+            }
+        }
+    },
+    "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3": {
+        "bonuses": {
+            "grantFirstAidStackHealth": {
+                "type": "FIRST_AID_AVAILABLE",
+                "propagator": "ARMY",
+                "limiters": [
+                    "noneOf",
+                    {
+                        "type": "HAS_ANOTHER_BONUS_LIMITER",
+                        "bonusType": "SIEGE_WEAPON"
+                    }
+                ]
+            }
+        }
+    },
+    "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4": {
+        "bonuses": {
+            "grantFirstAidStackHealth": {
+                "type": "FIRST_AID_AVAILABLE",
+                "propagator": "ARMY",
+                "limiters": [
+                    "noneOf",
+                    {
+                        "type": "HAS_ANOTHER_BONUS_LIMITER",
+                        "bonusType": "SIEGE_WEAPON"
+                    }
+                ]
+            }
+        }
+    },
+    "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel5": {
+        "bonuses": {
+            "grantFirstAidStackHealth": {
+                "type": "FIRST_AID_AVAILABLE",
+                "propagator": "ARMY",
+                "limiters": [
+                    "noneOf",
+                    {
+                        "type": "HAS_ANOTHER_BONUS_LIMITER",
+                        "bonusType": "SIEGE_WEAPON"
+                    }
+                ]
+            }
+        }
+    }
+}

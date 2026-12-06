@@ -1,0 +1,52 @@
+{
+    "core:artillery": {
+        "basic": {
+            "effects": {
+                "ewmmain2": {
+                    "val": 100
+                },
+                "ewmmain3": {
+                    "val": 100
+                },
+                "ewmmain4": {
+                    "val": 100
+                },
+                "ewmmain5": {
+                    "val": 100
+                }
+            }
+        },
+        "advanced": {
+            "effects": {
+                "ewmmain2": {
+                    "val": 100
+                },
+                "ewmmain3": {
+                    "val": 100
+                },
+                "ewmmain4": {
+                    "val": 100
+                },
+                "ewmmain5": {
+                    "val": 100
+                }
+            }
+        },
+        "expert": {
+            "effects": {
+                "ewmmain2": {
+                    "val": 100
+                },
+                "ewmmain3": {
+                    "val": 100
+                },
+                "ewmmain4": {
+                    "val": 100
+                },
+                "ewmmain5": {
+                    "val": 100
+                }
+            }
+        }
+    }
+}
