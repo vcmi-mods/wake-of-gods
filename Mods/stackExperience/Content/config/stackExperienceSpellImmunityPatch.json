@@ -24,7 +24,7 @@
 			"append" : "spells/stackExperienceSpellImmunity"
 		}
 	},
-	"core:attachCombatScript" : {
+	"core:attachBattleEvent" : {
 		"patches" : {
 			"append" : "spells/stackExperienceSpellImmunity"
 		}
