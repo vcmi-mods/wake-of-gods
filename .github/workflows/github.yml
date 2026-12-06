@@ -128,8 +128,7 @@ jobs:
       - name: Refresh translation files
         if: steps.check.outputs.translations_present == 'true' && github.event_name != 'pull_request'
         run: |
-          find . -iname english.json -delete
-          python3 .github/merge_dirs.py "$HOME/.cache/vcmi/extracted/translationFull/${MOD_NAME}" .
+          python3 .github/refresh_translations.py "$HOME/.cache/vcmi/extracted/translationFull/${MOD_NAME}" .
 
       # Generation must finish before the commit and before the dummy-run, so the
       # commit captures every generated file and the dummy-run validates the final state.
