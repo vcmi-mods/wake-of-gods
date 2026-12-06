@@ -1,274 +1,274 @@
 {
-    "hota.bulwark:bulwark": {
-        "town": {
-            "buildings": {
-                "blacksmith": {
-                    "manualHeroVisit": false,
-                    "configuration": {
-                        "visitMode": "once",
-                        "selectMode": "selectFirst",
-                        "canRefuse": true,
-                        "resetParameters": {
-                            "days": 1,
-                            "visitors": true
-                        },
-                        "rewards": [
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "core:firstAidTent"
-                                    ],
-                                    "heroLevel": 2,
-                                    "resources": {
-                                        "gold": 300
-                                    }
-                                },
-                                "message": "{First Aid Tent}\n\nUpgrade your Level {1} First Aid Tent?\nNext level will cost {300} gold.\n\nLevel {2}: {175} Hit Points.",
-                                "resources": {
-                                    "gold": -300
-                                },
-                                "takenArtifacts": [
-                                    "core:firstAidTent"
-                                ],
-                                "artifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
-                                ]
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
-                                    ],
-                                    "heroLevel": 3,
-                                    "resources": {
-                                        "gold": 450
-                                    }
-                                },
-                                "message": "{First Aid Tent}\n\nUpgrade your Level {2} First Aid Tent?\nNext level will cost {450} gold.\n\nLevel {3}: {200} Hit Points.",
-                                "resources": {
-                                    "gold": -450
-                                },
-                                "takenArtifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
-                                ],
-                                "artifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
-                                ]
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
-                                    ],
-                                    "heroLevel": 4,
-                                    "resources": {
-                                        "gold": 600
-                                    }
-                                },
-                                "message": "{First Aid Tent}\n\nUpgrade your Level {3} First Aid Tent?\nNext level will cost {600} gold.\n\nLevel {4}: {225} Hit Points.",
-                                "resources": {
-                                    "gold": -600
-                                },
-                                "takenArtifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
-                                ],
-                                "artifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
-                                ]
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
-                                    ],
-                                    "heroLevel": 5,
-                                    "resources": {
-                                        "gold": 750
-                                    }
-                                },
-                                "message": "{First Aid Tent}\n\nUpgrade your Level {4} First Aid Tent?\nNext level will cost {750} gold.\n\nLevel {5}: {250} Hit Points.",
-                                "resources": {
-                                    "gold": -750
-                                },
-                                "takenArtifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
-                                ],
-                                "artifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel5"
-                                ]
-                            }
-                        ],
-                        "onEmpty": [
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "core:firstAidTent"
-                                    ],
-                                    "noneOf": [
-                                        {
-                                            "heroLevel": 2
-                                        }
-                                    ]
-                                },
-                                "message": "The hero's level is too low."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "core:firstAidTent"
-                                    ],
-                                    "heroLevel": 2,
-                                    "noneOf": [
-                                        {
-                                            "resources": {
-                                                "gold": 300
-                                            }
-                                        }
-                                    ]
-                                },
-                                "message": "Not enough money."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
-                                    ],
-                                    "noneOf": [
-                                        {
-                                            "heroLevel": 3
-                                        }
-                                    ]
-                                },
-                                "message": "The hero's level is too low."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
-                                    ],
-                                    "heroLevel": 3,
-                                    "noneOf": [
-                                        {
-                                            "resources": {
-                                                "gold": 450
-                                            }
-                                        }
-                                    ]
-                                },
-                                "message": "Not enough money."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
-                                    ],
-                                    "noneOf": [
-                                        {
-                                            "heroLevel": 4
-                                        }
-                                    ]
-                                },
-                                "message": "The hero's level is too low."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
-                                    ],
-                                    "heroLevel": 4,
-                                    "noneOf": [
-                                        {
-                                            "resources": {
-                                                "gold": 600
-                                            }
-                                        }
-                                    ]
-                                },
-                                "message": "Not enough money."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
-                                    ],
-                                    "noneOf": [
-                                        {
-                                            "heroLevel": 5
-                                        }
-                                    ]
-                                },
-                                "message": "The hero's level is too low."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
-                                    ],
-                                    "heroLevel": 5,
-                                    "noneOf": [
-                                        {
-                                            "resources": {
-                                                "gold": 750
-                                            }
-                                        }
-                                    ]
-                                },
-                                "message": "Not enough money."
-                            }
-                        ],
-                        "onVisited": [
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "core:firstAidTent"
-                                    ],
-                                    "heroLevel": 2,
-                                    "resources": {
-                                        "gold": 300
-                                    }
-                                },
-                                "message": "Usable once per day.\nCome back tomorrow."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
-                                    ],
-                                    "heroLevel": 3,
-                                    "resources": {
-                                        "gold": 450
-                                    }
-                                },
-                                "message": "Usable once per day.\nCome back tomorrow."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
-                                    ],
-                                    "heroLevel": 4,
-                                    "resources": {
-                                        "gold": 600
-                                    }
-                                },
-                                "message": "Usable once per day.\nCome back tomorrow."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
-                                    ],
-                                    "heroLevel": 5,
-                                    "resources": {
-                                        "gold": 750
-                                    }
-                                },
-                                "message": "Usable once per day.\nCome back tomorrow."
-                            }
-                        ]
-                    }
-                }
-            }
-        }
-    }
+	"hota.bulwark:bulwark" : {
+		"town" : {
+			"buildings" : {
+				"blacksmith" : {
+					"manualHeroVisit" : false,
+					"configuration" : {
+						"visitMode" : "once",
+						"selectMode" : "selectFirst",
+						"canRefuse" : true,
+						"resetParameters" : {
+							"days" : 1,
+							"visitors" : true
+						},
+						"rewards" : [
+							{
+								"limiter" : {
+									"artifacts" : [
+										"core:firstAidTent"
+									],
+									"heroLevel" : 2,
+									"resources" : {
+										"gold" : 300
+									}
+								},
+								"message" : "{First Aid Tent}\n\nUpgrade your Level {1} First Aid Tent?\nNext level will cost {300} gold.\n\nLevel {2}: {175} Hit Points.",
+								"resources" : {
+									"gold" : -300
+								},
+								"takenArtifacts" : [
+									"core:firstAidTent"
+								],
+								"artifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+								]
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+									],
+									"heroLevel" : 3,
+									"resources" : {
+										"gold" : 450
+									}
+								},
+								"message" : "{First Aid Tent}\n\nUpgrade your Level {2} First Aid Tent?\nNext level will cost {450} gold.\n\nLevel {3}: {200} Hit Points.",
+								"resources" : {
+									"gold" : -450
+								},
+								"takenArtifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+								],
+								"artifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+								]
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+									],
+									"heroLevel" : 4,
+									"resources" : {
+										"gold" : 600
+									}
+								},
+								"message" : "{First Aid Tent}\n\nUpgrade your Level {3} First Aid Tent?\nNext level will cost {600} gold.\n\nLevel {4}: {225} Hit Points.",
+								"resources" : {
+									"gold" : -600
+								},
+								"takenArtifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+								],
+								"artifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+								]
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+									],
+									"heroLevel" : 5,
+									"resources" : {
+										"gold" : 750
+									}
+								},
+								"message" : "{First Aid Tent}\n\nUpgrade your Level {4} First Aid Tent?\nNext level will cost {750} gold.\n\nLevel {5}: {250} Hit Points.",
+								"resources" : {
+									"gold" : -750
+								},
+								"takenArtifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+								],
+								"artifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel5"
+								]
+							}
+						],
+						"onEmpty" : [
+							{
+								"limiter" : {
+									"artifacts" : [
+										"core:firstAidTent"
+									],
+									"noneOf" : [
+										{
+											"heroLevel" : 2
+										}
+									]
+								},
+								"message" : "The hero's level is too low."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"core:firstAidTent"
+									],
+									"heroLevel" : 2,
+									"noneOf" : [
+										{
+											"resources" : {
+												"gold" : 300
+											}
+										}
+									]
+								},
+								"message" : "Not enough money."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+									],
+									"noneOf" : [
+										{
+											"heroLevel" : 3
+										}
+									]
+								},
+								"message" : "The hero's level is too low."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+									],
+									"heroLevel" : 3,
+									"noneOf" : [
+										{
+											"resources" : {
+												"gold" : 450
+											}
+										}
+									]
+								},
+								"message" : "Not enough money."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+									],
+									"noneOf" : [
+										{
+											"heroLevel" : 4
+										}
+									]
+								},
+								"message" : "The hero's level is too low."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+									],
+									"heroLevel" : 4,
+									"noneOf" : [
+										{
+											"resources" : {
+												"gold" : 600
+											}
+										}
+									]
+								},
+								"message" : "Not enough money."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+									],
+									"noneOf" : [
+										{
+											"heroLevel" : 5
+										}
+									]
+								},
+								"message" : "The hero's level is too low."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+									],
+									"heroLevel" : 5,
+									"noneOf" : [
+										{
+											"resources" : {
+												"gold" : 750
+											}
+										}
+									]
+								},
+								"message" : "Not enough money."
+							}
+						],
+						"onVisited" : [
+							{
+								"limiter" : {
+									"artifacts" : [
+										"core:firstAidTent"
+									],
+									"heroLevel" : 2,
+									"resources" : {
+										"gold" : 300
+									}
+								},
+								"message" : "Usable once per day.\nCome back tomorrow."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+									],
+									"heroLevel" : 3,
+									"resources" : {
+										"gold" : 450
+									}
+								},
+								"message" : "Usable once per day.\nCome back tomorrow."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+									],
+									"heroLevel" : 4,
+									"resources" : {
+										"gold" : 600
+									}
+								},
+								"message" : "Usable once per day.\nCome back tomorrow."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+									],
+									"heroLevel" : 5,
+									"resources" : {
+										"gold" : 750
+									}
+								},
+								"message" : "Usable once per day.\nCome back tomorrow."
+							}
+						]
+					}
+				}
+			}
+		}
+	}
 }

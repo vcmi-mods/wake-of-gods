@@ -1,23 +1,23 @@
 {
-    "name": "Catapult – siege progression",
-    "description": "Scales native siege Catapult health with hero level and Ballistics.",
-    "version": "1.0.0",
-    "author": "WoG port project",
-    "modType": "Mechanics",
-    "compatibility": {
-        "min": "1.8.0"
-    },
-    "creatures": [
-        "config/creatures.json"
-    ],
-    "artifacts": [
-        "config/artifacts.json"
-    ],
-    "skills": [
-        "config/skills.json"
-    ],
-    "polish": {
-        "name": "Katapulta – oblężenia",
-        "description": "Zdrowie katapulty zależne od poziomu bohatera i Balistyki."
-    }
+	"name" : "Catapult – siege progression",
+	"description" : "Scales native siege Catapult health with hero level and Ballistics.",
+	"version" : "1.0.0",
+	"author" : "WoG port project",
+	"modType" : "Mechanics",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"creatures" : [
+		"config/creatures.json"
+	],
+	"artifacts" : [
+		"config/artifacts.json"
+	],
+	"skills" : [
+		"config/skills.json"
+	],
+	"polish" : {
+		"name" : "Katapulta – oblężenia",
+		"description" : "Zdrowie katapulty zależne od poziomu bohatera i Balistyki."
+	}
 }

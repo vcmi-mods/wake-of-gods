@@ -1,1090 +1,1090 @@
 {
-    "core:castle": {
-        "town": {
-            "buildings": {
-                "blacksmith": {
-                    "manualHeroVisit": false,
-                    "configuration": {
-                        "visitMode": "once",
-                        "selectMode": "selectFirst",
-                        "canRefuse": true,
-                        "resetParameters": {
-                            "days": 1,
-                            "visitors": true
-                        },
-                        "rewards": [
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "core:ballista"
-                                    ],
-                                    "heroLevel": 2,
-                                    "resources": {
-                                        "gold": 1000
-                                    }
-                                },
-                                "message": "{Ballista}\n\nUpgrade your Level {1} Ballista?\nNext level will cost {1000} gold.\n\nLevel {2} Ballista: {300} Hit Points.",
-                                "resources": {
-                                    "gold": -1000
-                                },
-                                "takenArtifacts": [
-                                    "core:ballista"
-                                ],
-                                "artifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
-                                ]
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
-                                    ],
-                                    "heroLevel": 3,
-                                    "resources": {
-                                        "gold": 1500
-                                    }
-                                },
-                                "message": "{Ballista}\n\nUpgrade your Level {2} Ballista?\nNext level will cost {1500} gold.\n\nLevel {3} Ballista: {350} Hit Points.",
-                                "resources": {
-                                    "gold": -1500
-                                },
-                                "takenArtifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
-                                ],
-                                "artifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
-                                ]
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
-                                    ],
-                                    "heroLevel": 4,
-                                    "resources": {
-                                        "gold": 2000
-                                    }
-                                },
-                                "message": "{Ballista}\n\nUpgrade your Level {3} Ballista?\nNext level will cost {2000} gold.\n\nLevel {4} Ballista: {400} Hit Points.",
-                                "resources": {
-                                    "gold": -2000
-                                },
-                                "takenArtifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
-                                ],
-                                "artifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
-                                ]
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
-                                    ],
-                                    "heroLevel": 5,
-                                    "resources": {
-                                        "gold": 2500
-                                    }
-                                },
-                                "message": "{Ballista}\n\nUpgrade your Level {4} Ballista?\nNext level will cost {2500} gold.\n\nLevel {5} Ballista: {450} Hit Points.",
-                                "resources": {
-                                    "gold": -2500
-                                },
-                                "takenArtifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
-                                ],
-                                "artifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5"
-                                ]
-                            }
-                        ],
-                        "onEmpty": [
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "core:ballista"
-                                    ],
-                                    "noneOf": [
-                                        {
-                                            "heroLevel": 2
-                                        }
-                                    ]
-                                },
-                                "message": "The hero's level is too low."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "core:ballista"
-                                    ],
-                                    "heroLevel": 2,
-                                    "noneOf": [
-                                        {
-                                            "resources": {
-                                                "gold": 1000
-                                            }
-                                        }
-                                    ]
-                                },
-                                "message": "Not enough money."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
-                                    ],
-                                    "noneOf": [
-                                        {
-                                            "heroLevel": 3
-                                        }
-                                    ]
-                                },
-                                "message": "The hero's level is too low."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
-                                    ],
-                                    "heroLevel": 3,
-                                    "noneOf": [
-                                        {
-                                            "resources": {
-                                                "gold": 1500
-                                            }
-                                        }
-                                    ]
-                                },
-                                "message": "Not enough money."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
-                                    ],
-                                    "noneOf": [
-                                        {
-                                            "heroLevel": 4
-                                        }
-                                    ]
-                                },
-                                "message": "The hero's level is too low."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
-                                    ],
-                                    "heroLevel": 4,
-                                    "noneOf": [
-                                        {
-                                            "resources": {
-                                                "gold": 2000
-                                            }
-                                        }
-                                    ]
-                                },
-                                "message": "Not enough money."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
-                                    ],
-                                    "noneOf": [
-                                        {
-                                            "heroLevel": 5
-                                        }
-                                    ]
-                                },
-                                "message": "The hero's level is too low."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
-                                    ],
-                                    "heroLevel": 5,
-                                    "noneOf": [
-                                        {
-                                            "resources": {
-                                                "gold": 2500
-                                            }
-                                        }
-                                    ]
-                                },
-                                "message": "Not enough money."
-                            }
-                        ],
-                        "onVisited": [
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "core:ballista"
-                                    ],
-                                    "heroLevel": 2,
-                                    "resources": {
-                                        "gold": 1000
-                                    }
-                                },
-                                "message": "Usable once per day.\nCome back tomorrow."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
-                                    ],
-                                    "heroLevel": 3,
-                                    "resources": {
-                                        "gold": 1500
-                                    }
-                                },
-                                "message": "Usable once per day.\nCome back tomorrow."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
-                                    ],
-                                    "heroLevel": 4,
-                                    "resources": {
-                                        "gold": 2000
-                                    }
-                                },
-                                "message": "Usable once per day.\nCome back tomorrow."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
-                                    ],
-                                    "heroLevel": 5,
-                                    "resources": {
-                                        "gold": 2500
-                                    }
-                                },
-                                "message": "Usable once per day.\nCome back tomorrow."
-                            }
-                        ]
-                    }
-                }
-            }
-        }
-    },
-    "core:dungeon": {
-        "town": {
-            "buildings": {
-                "blacksmith": {
-                    "manualHeroVisit": false,
-                    "configuration": {
-                        "visitMode": "once",
-                        "selectMode": "selectFirst",
-                        "canRefuse": true,
-                        "resetParameters": {
-                            "days": 1,
-                            "visitors": true
-                        },
-                        "rewards": [
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "core:ballista"
-                                    ],
-                                    "heroLevel": 2,
-                                    "resources": {
-                                        "gold": 1000
-                                    }
-                                },
-                                "message": "{Ballista}\n\nUpgrade your Level {1} Ballista?\nNext level will cost {1000} gold.\n\nLevel {2} Ballista: {300} Hit Points.",
-                                "resources": {
-                                    "gold": -1000
-                                },
-                                "takenArtifacts": [
-                                    "core:ballista"
-                                ],
-                                "artifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
-                                ]
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
-                                    ],
-                                    "heroLevel": 3,
-                                    "resources": {
-                                        "gold": 1500
-                                    }
-                                },
-                                "message": "{Ballista}\n\nUpgrade your Level {2} Ballista?\nNext level will cost {1500} gold.\n\nLevel {3} Ballista: {350} Hit Points.",
-                                "resources": {
-                                    "gold": -1500
-                                },
-                                "takenArtifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
-                                ],
-                                "artifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
-                                ]
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
-                                    ],
-                                    "heroLevel": 4,
-                                    "resources": {
-                                        "gold": 2000
-                                    }
-                                },
-                                "message": "{Ballista}\n\nUpgrade your Level {3} Ballista?\nNext level will cost {2000} gold.\n\nLevel {4} Ballista: {400} Hit Points.",
-                                "resources": {
-                                    "gold": -2000
-                                },
-                                "takenArtifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
-                                ],
-                                "artifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
-                                ]
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
-                                    ],
-                                    "heroLevel": 5,
-                                    "resources": {
-                                        "gold": 2500
-                                    }
-                                },
-                                "message": "{Ballista}\n\nUpgrade your Level {4} Ballista?\nNext level will cost {2500} gold.\n\nLevel {5} Ballista: {450} Hit Points.",
-                                "resources": {
-                                    "gold": -2500
-                                },
-                                "takenArtifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
-                                ],
-                                "artifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5"
-                                ]
-                            }
-                        ],
-                        "onEmpty": [
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "core:ballista"
-                                    ],
-                                    "noneOf": [
-                                        {
-                                            "heroLevel": 2
-                                        }
-                                    ]
-                                },
-                                "message": "The hero's level is too low."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "core:ballista"
-                                    ],
-                                    "heroLevel": 2,
-                                    "noneOf": [
-                                        {
-                                            "resources": {
-                                                "gold": 1000
-                                            }
-                                        }
-                                    ]
-                                },
-                                "message": "Not enough money."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
-                                    ],
-                                    "noneOf": [
-                                        {
-                                            "heroLevel": 3
-                                        }
-                                    ]
-                                },
-                                "message": "The hero's level is too low."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
-                                    ],
-                                    "heroLevel": 3,
-                                    "noneOf": [
-                                        {
-                                            "resources": {
-                                                "gold": 1500
-                                            }
-                                        }
-                                    ]
-                                },
-                                "message": "Not enough money."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
-                                    ],
-                                    "noneOf": [
-                                        {
-                                            "heroLevel": 4
-                                        }
-                                    ]
-                                },
-                                "message": "The hero's level is too low."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
-                                    ],
-                                    "heroLevel": 4,
-                                    "noneOf": [
-                                        {
-                                            "resources": {
-                                                "gold": 2000
-                                            }
-                                        }
-                                    ]
-                                },
-                                "message": "Not enough money."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
-                                    ],
-                                    "noneOf": [
-                                        {
-                                            "heroLevel": 5
-                                        }
-                                    ]
-                                },
-                                "message": "The hero's level is too low."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
-                                    ],
-                                    "heroLevel": 5,
-                                    "noneOf": [
-                                        {
-                                            "resources": {
-                                                "gold": 2500
-                                            }
-                                        }
-                                    ]
-                                },
-                                "message": "Not enough money."
-                            }
-                        ],
-                        "onVisited": [
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "core:ballista"
-                                    ],
-                                    "heroLevel": 2,
-                                    "resources": {
-                                        "gold": 1000
-                                    }
-                                },
-                                "message": "Usable once per day.\nCome back tomorrow."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
-                                    ],
-                                    "heroLevel": 3,
-                                    "resources": {
-                                        "gold": 1500
-                                    }
-                                },
-                                "message": "Usable once per day.\nCome back tomorrow."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
-                                    ],
-                                    "heroLevel": 4,
-                                    "resources": {
-                                        "gold": 2000
-                                    }
-                                },
-                                "message": "Usable once per day.\nCome back tomorrow."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
-                                    ],
-                                    "heroLevel": 5,
-                                    "resources": {
-                                        "gold": 2500
-                                    }
-                                },
-                                "message": "Usable once per day.\nCome back tomorrow."
-                            }
-                        ]
-                    }
-                }
-            }
-        }
-    },
-    "core:conflux": {
-        "town": {
-            "buildings": {
-                "blacksmith": {
-                    "manualHeroVisit": false,
-                    "configuration": {
-                        "visitMode": "once",
-                        "selectMode": "selectFirst",
-                        "canRefuse": true,
-                        "resetParameters": {
-                            "days": 1,
-                            "visitors": true
-                        },
-                        "rewards": [
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "core:ballista"
-                                    ],
-                                    "heroLevel": 2,
-                                    "resources": {
-                                        "gold": 1000
-                                    }
-                                },
-                                "message": "{Ballista}\n\nUpgrade your Level {1} Ballista?\nNext level will cost {1000} gold.\n\nLevel {2} Ballista: {300} Hit Points.",
-                                "resources": {
-                                    "gold": -1000
-                                },
-                                "takenArtifacts": [
-                                    "core:ballista"
-                                ],
-                                "artifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
-                                ]
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
-                                    ],
-                                    "heroLevel": 3,
-                                    "resources": {
-                                        "gold": 1500
-                                    }
-                                },
-                                "message": "{Ballista}\n\nUpgrade your Level {2} Ballista?\nNext level will cost {1500} gold.\n\nLevel {3} Ballista: {350} Hit Points.",
-                                "resources": {
-                                    "gold": -1500
-                                },
-                                "takenArtifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
-                                ],
-                                "artifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
-                                ]
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
-                                    ],
-                                    "heroLevel": 4,
-                                    "resources": {
-                                        "gold": 2000
-                                    }
-                                },
-                                "message": "{Ballista}\n\nUpgrade your Level {3} Ballista?\nNext level will cost {2000} gold.\n\nLevel {4} Ballista: {400} Hit Points.",
-                                "resources": {
-                                    "gold": -2000
-                                },
-                                "takenArtifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
-                                ],
-                                "artifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
-                                ]
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
-                                    ],
-                                    "heroLevel": 5,
-                                    "resources": {
-                                        "gold": 2500
-                                    }
-                                },
-                                "message": "{Ballista}\n\nUpgrade your Level {4} Ballista?\nNext level will cost {2500} gold.\n\nLevel {5} Ballista: {450} Hit Points.",
-                                "resources": {
-                                    "gold": -2500
-                                },
-                                "takenArtifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
-                                ],
-                                "artifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5"
-                                ]
-                            }
-                        ],
-                        "onEmpty": [
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "core:ballista"
-                                    ],
-                                    "noneOf": [
-                                        {
-                                            "heroLevel": 2
-                                        }
-                                    ]
-                                },
-                                "message": "The hero's level is too low."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "core:ballista"
-                                    ],
-                                    "heroLevel": 2,
-                                    "noneOf": [
-                                        {
-                                            "resources": {
-                                                "gold": 1000
-                                            }
-                                        }
-                                    ]
-                                },
-                                "message": "Not enough money."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
-                                    ],
-                                    "noneOf": [
-                                        {
-                                            "heroLevel": 3
-                                        }
-                                    ]
-                                },
-                                "message": "The hero's level is too low."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
-                                    ],
-                                    "heroLevel": 3,
-                                    "noneOf": [
-                                        {
-                                            "resources": {
-                                                "gold": 1500
-                                            }
-                                        }
-                                    ]
-                                },
-                                "message": "Not enough money."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
-                                    ],
-                                    "noneOf": [
-                                        {
-                                            "heroLevel": 4
-                                        }
-                                    ]
-                                },
-                                "message": "The hero's level is too low."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
-                                    ],
-                                    "heroLevel": 4,
-                                    "noneOf": [
-                                        {
-                                            "resources": {
-                                                "gold": 2000
-                                            }
-                                        }
-                                    ]
-                                },
-                                "message": "Not enough money."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
-                                    ],
-                                    "noneOf": [
-                                        {
-                                            "heroLevel": 5
-                                        }
-                                    ]
-                                },
-                                "message": "The hero's level is too low."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
-                                    ],
-                                    "heroLevel": 5,
-                                    "noneOf": [
-                                        {
-                                            "resources": {
-                                                "gold": 2500
-                                            }
-                                        }
-                                    ]
-                                },
-                                "message": "Not enough money."
-                            }
-                        ],
-                        "onVisited": [
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "core:ballista"
-                                    ],
-                                    "heroLevel": 2,
-                                    "resources": {
-                                        "gold": 1000
-                                    }
-                                },
-                                "message": "Usable once per day.\nCome back tomorrow."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
-                                    ],
-                                    "heroLevel": 3,
-                                    "resources": {
-                                        "gold": 1500
-                                    }
-                                },
-                                "message": "Usable once per day.\nCome back tomorrow."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
-                                    ],
-                                    "heroLevel": 4,
-                                    "resources": {
-                                        "gold": 2000
-                                    }
-                                },
-                                "message": "Usable once per day.\nCome back tomorrow."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
-                                    ],
-                                    "heroLevel": 5,
-                                    "resources": {
-                                        "gold": 2500
-                                    }
-                                },
-                                "message": "Usable once per day.\nCome back tomorrow."
-                            }
-                        ]
-                    }
-                }
-            }
-        }
-    },
-    "core:stronghold": {
-        "town": {
-            "buildings": {
-                "special3": {
-                    "manualHeroVisit": false,
-                    "configuration": {
-                        "visitMode": "once",
-                        "selectMode": "selectFirst",
-                        "canRefuse": true,
-                        "resetParameters": {
-                            "days": 1,
-                            "visitors": true
-                        },
-                        "rewards": [
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "core:ballista"
-                                    ],
-                                    "heroLevel": 2,
-                                    "resources": {
-                                        "gold": 1000
-                                    }
-                                },
-                                "message": "{Ballista}\n\nUpgrade your Level {1} Ballista?\nNext level will cost {1000} gold.\n\nLevel {2} Ballista: {300} Hit Points.",
-                                "resources": {
-                                    "gold": -1000
-                                },
-                                "takenArtifacts": [
-                                    "core:ballista"
-                                ],
-                                "artifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
-                                ]
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
-                                    ],
-                                    "heroLevel": 3,
-                                    "resources": {
-                                        "gold": 1500
-                                    }
-                                },
-                                "message": "{Ballista}\n\nUpgrade your Level {2} Ballista?\nNext level will cost {1500} gold.\n\nLevel {3} Ballista: {350} Hit Points.",
-                                "resources": {
-                                    "gold": -1500
-                                },
-                                "takenArtifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
-                                ],
-                                "artifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
-                                ]
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
-                                    ],
-                                    "heroLevel": 4,
-                                    "resources": {
-                                        "gold": 2000
-                                    }
-                                },
-                                "message": "{Ballista}\n\nUpgrade your Level {3} Ballista?\nNext level will cost {2000} gold.\n\nLevel {4} Ballista: {400} Hit Points.",
-                                "resources": {
-                                    "gold": -2000
-                                },
-                                "takenArtifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
-                                ],
-                                "artifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
-                                ]
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
-                                    ],
-                                    "heroLevel": 5,
-                                    "resources": {
-                                        "gold": 2500
-                                    }
-                                },
-                                "message": "{Ballista}\n\nUpgrade your Level {4} Ballista?\nNext level will cost {2500} gold.\n\nLevel {5} Ballista: {450} Hit Points.",
-                                "resources": {
-                                    "gold": -2500
-                                },
-                                "takenArtifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
-                                ],
-                                "artifacts": [
-                                    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5"
-                                ]
-                            }
-                        ],
-                        "onEmpty": [
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "core:ballista"
-                                    ],
-                                    "noneOf": [
-                                        {
-                                            "heroLevel": 2
-                                        }
-                                    ]
-                                },
-                                "message": "The hero's level is too low."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "core:ballista"
-                                    ],
-                                    "heroLevel": 2,
-                                    "noneOf": [
-                                        {
-                                            "resources": {
-                                                "gold": 1000
-                                            }
-                                        }
-                                    ]
-                                },
-                                "message": "Not enough money."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
-                                    ],
-                                    "noneOf": [
-                                        {
-                                            "heroLevel": 3
-                                        }
-                                    ]
-                                },
-                                "message": "The hero's level is too low."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
-                                    ],
-                                    "heroLevel": 3,
-                                    "noneOf": [
-                                        {
-                                            "resources": {
-                                                "gold": 1500
-                                            }
-                                        }
-                                    ]
-                                },
-                                "message": "Not enough money."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
-                                    ],
-                                    "noneOf": [
-                                        {
-                                            "heroLevel": 4
-                                        }
-                                    ]
-                                },
-                                "message": "The hero's level is too low."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
-                                    ],
-                                    "heroLevel": 4,
-                                    "noneOf": [
-                                        {
-                                            "resources": {
-                                                "gold": 2000
-                                            }
-                                        }
-                                    ]
-                                },
-                                "message": "Not enough money."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
-                                    ],
-                                    "noneOf": [
-                                        {
-                                            "heroLevel": 5
-                                        }
-                                    ]
-                                },
-                                "message": "The hero's level is too low."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
-                                    ],
-                                    "heroLevel": 5,
-                                    "noneOf": [
-                                        {
-                                            "resources": {
-                                                "gold": 2500
-                                            }
-                                        }
-                                    ]
-                                },
-                                "message": "Not enough money."
-                            }
-                        ],
-                        "onVisited": [
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "core:ballista"
-                                    ],
-                                    "heroLevel": 2,
-                                    "resources": {
-                                        "gold": 1000
-                                    }
-                                },
-                                "message": "Usable once per day.\nCome back tomorrow."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
-                                    ],
-                                    "heroLevel": 3,
-                                    "resources": {
-                                        "gold": 1500
-                                    }
-                                },
-                                "message": "Usable once per day.\nCome back tomorrow."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
-                                    ],
-                                    "heroLevel": 4,
-                                    "resources": {
-                                        "gold": 2000
-                                    }
-                                },
-                                "message": "Usable once per day.\nCome back tomorrow."
-                            },
-                            {
-                                "limiter": {
-                                    "artifacts": [
-                                        "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
-                                    ],
-                                    "heroLevel": 5,
-                                    "resources": {
-                                        "gold": 2500
-                                    }
-                                },
-                                "message": "Usable once per day.\nCome back tomorrow."
-                            }
-                        ]
-                    }
-                }
-            }
-        }
-    }
+	"core:castle" : {
+		"town" : {
+			"buildings" : {
+				"blacksmith" : {
+					"manualHeroVisit" : false,
+					"configuration" : {
+						"visitMode" : "once",
+						"selectMode" : "selectFirst",
+						"canRefuse" : true,
+						"resetParameters" : {
+							"days" : 1,
+							"visitors" : true
+						},
+						"rewards" : [
+							{
+								"limiter" : {
+									"artifacts" : [
+										"core:ballista"
+									],
+									"heroLevel" : 2,
+									"resources" : {
+										"gold" : 1000
+									}
+								},
+								"message" : "{Ballista}\n\nUpgrade your Level {1} Ballista?\nNext level will cost {1000} gold.\n\nLevel {2} Ballista: {300} Hit Points.",
+								"resources" : {
+									"gold" : -1000
+								},
+								"takenArtifacts" : [
+									"core:ballista"
+								],
+								"artifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
+								]
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
+									],
+									"heroLevel" : 3,
+									"resources" : {
+										"gold" : 1500
+									}
+								},
+								"message" : "{Ballista}\n\nUpgrade your Level {2} Ballista?\nNext level will cost {1500} gold.\n\nLevel {3} Ballista: {350} Hit Points.",
+								"resources" : {
+									"gold" : -1500
+								},
+								"takenArtifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
+								],
+								"artifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
+								]
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
+									],
+									"heroLevel" : 4,
+									"resources" : {
+										"gold" : 2000
+									}
+								},
+								"message" : "{Ballista}\n\nUpgrade your Level {3} Ballista?\nNext level will cost {2000} gold.\n\nLevel {4} Ballista: {400} Hit Points.",
+								"resources" : {
+									"gold" : -2000
+								},
+								"takenArtifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
+								],
+								"artifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
+								]
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
+									],
+									"heroLevel" : 5,
+									"resources" : {
+										"gold" : 2500
+									}
+								},
+								"message" : "{Ballista}\n\nUpgrade your Level {4} Ballista?\nNext level will cost {2500} gold.\n\nLevel {5} Ballista: {450} Hit Points.",
+								"resources" : {
+									"gold" : -2500
+								},
+								"takenArtifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
+								],
+								"artifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5"
+								]
+							}
+						],
+						"onEmpty" : [
+							{
+								"limiter" : {
+									"artifacts" : [
+										"core:ballista"
+									],
+									"noneOf" : [
+										{
+											"heroLevel" : 2
+										}
+									]
+								},
+								"message" : "The hero's level is too low."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"core:ballista"
+									],
+									"heroLevel" : 2,
+									"noneOf" : [
+										{
+											"resources" : {
+												"gold" : 1000
+											}
+										}
+									]
+								},
+								"message" : "Not enough money."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
+									],
+									"noneOf" : [
+										{
+											"heroLevel" : 3
+										}
+									]
+								},
+								"message" : "The hero's level is too low."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
+									],
+									"heroLevel" : 3,
+									"noneOf" : [
+										{
+											"resources" : {
+												"gold" : 1500
+											}
+										}
+									]
+								},
+								"message" : "Not enough money."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
+									],
+									"noneOf" : [
+										{
+											"heroLevel" : 4
+										}
+									]
+								},
+								"message" : "The hero's level is too low."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
+									],
+									"heroLevel" : 4,
+									"noneOf" : [
+										{
+											"resources" : {
+												"gold" : 2000
+											}
+										}
+									]
+								},
+								"message" : "Not enough money."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
+									],
+									"noneOf" : [
+										{
+											"heroLevel" : 5
+										}
+									]
+								},
+								"message" : "The hero's level is too low."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
+									],
+									"heroLevel" : 5,
+									"noneOf" : [
+										{
+											"resources" : {
+												"gold" : 2500
+											}
+										}
+									]
+								},
+								"message" : "Not enough money."
+							}
+						],
+						"onVisited" : [
+							{
+								"limiter" : {
+									"artifacts" : [
+										"core:ballista"
+									],
+									"heroLevel" : 2,
+									"resources" : {
+										"gold" : 1000
+									}
+								},
+								"message" : "Usable once per day.\nCome back tomorrow."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
+									],
+									"heroLevel" : 3,
+									"resources" : {
+										"gold" : 1500
+									}
+								},
+								"message" : "Usable once per day.\nCome back tomorrow."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
+									],
+									"heroLevel" : 4,
+									"resources" : {
+										"gold" : 2000
+									}
+								},
+								"message" : "Usable once per day.\nCome back tomorrow."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
+									],
+									"heroLevel" : 5,
+									"resources" : {
+										"gold" : 2500
+									}
+								},
+								"message" : "Usable once per day.\nCome back tomorrow."
+							}
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:dungeon" : {
+		"town" : {
+			"buildings" : {
+				"blacksmith" : {
+					"manualHeroVisit" : false,
+					"configuration" : {
+						"visitMode" : "once",
+						"selectMode" : "selectFirst",
+						"canRefuse" : true,
+						"resetParameters" : {
+							"days" : 1,
+							"visitors" : true
+						},
+						"rewards" : [
+							{
+								"limiter" : {
+									"artifacts" : [
+										"core:ballista"
+									],
+									"heroLevel" : 2,
+									"resources" : {
+										"gold" : 1000
+									}
+								},
+								"message" : "{Ballista}\n\nUpgrade your Level {1} Ballista?\nNext level will cost {1000} gold.\n\nLevel {2} Ballista: {300} Hit Points.",
+								"resources" : {
+									"gold" : -1000
+								},
+								"takenArtifacts" : [
+									"core:ballista"
+								],
+								"artifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
+								]
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
+									],
+									"heroLevel" : 3,
+									"resources" : {
+										"gold" : 1500
+									}
+								},
+								"message" : "{Ballista}\n\nUpgrade your Level {2} Ballista?\nNext level will cost {1500} gold.\n\nLevel {3} Ballista: {350} Hit Points.",
+								"resources" : {
+									"gold" : -1500
+								},
+								"takenArtifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
+								],
+								"artifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
+								]
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
+									],
+									"heroLevel" : 4,
+									"resources" : {
+										"gold" : 2000
+									}
+								},
+								"message" : "{Ballista}\n\nUpgrade your Level {3} Ballista?\nNext level will cost {2000} gold.\n\nLevel {4} Ballista: {400} Hit Points.",
+								"resources" : {
+									"gold" : -2000
+								},
+								"takenArtifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
+								],
+								"artifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
+								]
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
+									],
+									"heroLevel" : 5,
+									"resources" : {
+										"gold" : 2500
+									}
+								},
+								"message" : "{Ballista}\n\nUpgrade your Level {4} Ballista?\nNext level will cost {2500} gold.\n\nLevel {5} Ballista: {450} Hit Points.",
+								"resources" : {
+									"gold" : -2500
+								},
+								"takenArtifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
+								],
+								"artifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5"
+								]
+							}
+						],
+						"onEmpty" : [
+							{
+								"limiter" : {
+									"artifacts" : [
+										"core:ballista"
+									],
+									"noneOf" : [
+										{
+											"heroLevel" : 2
+										}
+									]
+								},
+								"message" : "The hero's level is too low."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"core:ballista"
+									],
+									"heroLevel" : 2,
+									"noneOf" : [
+										{
+											"resources" : {
+												"gold" : 1000
+											}
+										}
+									]
+								},
+								"message" : "Not enough money."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
+									],
+									"noneOf" : [
+										{
+											"heroLevel" : 3
+										}
+									]
+								},
+								"message" : "The hero's level is too low."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
+									],
+									"heroLevel" : 3,
+									"noneOf" : [
+										{
+											"resources" : {
+												"gold" : 1500
+											}
+										}
+									]
+								},
+								"message" : "Not enough money."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
+									],
+									"noneOf" : [
+										{
+											"heroLevel" : 4
+										}
+									]
+								},
+								"message" : "The hero's level is too low."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
+									],
+									"heroLevel" : 4,
+									"noneOf" : [
+										{
+											"resources" : {
+												"gold" : 2000
+											}
+										}
+									]
+								},
+								"message" : "Not enough money."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
+									],
+									"noneOf" : [
+										{
+											"heroLevel" : 5
+										}
+									]
+								},
+								"message" : "The hero's level is too low."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
+									],
+									"heroLevel" : 5,
+									"noneOf" : [
+										{
+											"resources" : {
+												"gold" : 2500
+											}
+										}
+									]
+								},
+								"message" : "Not enough money."
+							}
+						],
+						"onVisited" : [
+							{
+								"limiter" : {
+									"artifacts" : [
+										"core:ballista"
+									],
+									"heroLevel" : 2,
+									"resources" : {
+										"gold" : 1000
+									}
+								},
+								"message" : "Usable once per day.\nCome back tomorrow."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
+									],
+									"heroLevel" : 3,
+									"resources" : {
+										"gold" : 1500
+									}
+								},
+								"message" : "Usable once per day.\nCome back tomorrow."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
+									],
+									"heroLevel" : 4,
+									"resources" : {
+										"gold" : 2000
+									}
+								},
+								"message" : "Usable once per day.\nCome back tomorrow."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
+									],
+									"heroLevel" : 5,
+									"resources" : {
+										"gold" : 2500
+									}
+								},
+								"message" : "Usable once per day.\nCome back tomorrow."
+							}
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:conflux" : {
+		"town" : {
+			"buildings" : {
+				"blacksmith" : {
+					"manualHeroVisit" : false,
+					"configuration" : {
+						"visitMode" : "once",
+						"selectMode" : "selectFirst",
+						"canRefuse" : true,
+						"resetParameters" : {
+							"days" : 1,
+							"visitors" : true
+						},
+						"rewards" : [
+							{
+								"limiter" : {
+									"artifacts" : [
+										"core:ballista"
+									],
+									"heroLevel" : 2,
+									"resources" : {
+										"gold" : 1000
+									}
+								},
+								"message" : "{Ballista}\n\nUpgrade your Level {1} Ballista?\nNext level will cost {1000} gold.\n\nLevel {2} Ballista: {300} Hit Points.",
+								"resources" : {
+									"gold" : -1000
+								},
+								"takenArtifacts" : [
+									"core:ballista"
+								],
+								"artifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
+								]
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
+									],
+									"heroLevel" : 3,
+									"resources" : {
+										"gold" : 1500
+									}
+								},
+								"message" : "{Ballista}\n\nUpgrade your Level {2} Ballista?\nNext level will cost {1500} gold.\n\nLevel {3} Ballista: {350} Hit Points.",
+								"resources" : {
+									"gold" : -1500
+								},
+								"takenArtifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
+								],
+								"artifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
+								]
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
+									],
+									"heroLevel" : 4,
+									"resources" : {
+										"gold" : 2000
+									}
+								},
+								"message" : "{Ballista}\n\nUpgrade your Level {3} Ballista?\nNext level will cost {2000} gold.\n\nLevel {4} Ballista: {400} Hit Points.",
+								"resources" : {
+									"gold" : -2000
+								},
+								"takenArtifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
+								],
+								"artifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
+								]
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
+									],
+									"heroLevel" : 5,
+									"resources" : {
+										"gold" : 2500
+									}
+								},
+								"message" : "{Ballista}\n\nUpgrade your Level {4} Ballista?\nNext level will cost {2500} gold.\n\nLevel {5} Ballista: {450} Hit Points.",
+								"resources" : {
+									"gold" : -2500
+								},
+								"takenArtifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
+								],
+								"artifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5"
+								]
+							}
+						],
+						"onEmpty" : [
+							{
+								"limiter" : {
+									"artifacts" : [
+										"core:ballista"
+									],
+									"noneOf" : [
+										{
+											"heroLevel" : 2
+										}
+									]
+								},
+								"message" : "The hero's level is too low."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"core:ballista"
+									],
+									"heroLevel" : 2,
+									"noneOf" : [
+										{
+											"resources" : {
+												"gold" : 1000
+											}
+										}
+									]
+								},
+								"message" : "Not enough money."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
+									],
+									"noneOf" : [
+										{
+											"heroLevel" : 3
+										}
+									]
+								},
+								"message" : "The hero's level is too low."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
+									],
+									"heroLevel" : 3,
+									"noneOf" : [
+										{
+											"resources" : {
+												"gold" : 1500
+											}
+										}
+									]
+								},
+								"message" : "Not enough money."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
+									],
+									"noneOf" : [
+										{
+											"heroLevel" : 4
+										}
+									]
+								},
+								"message" : "The hero's level is too low."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
+									],
+									"heroLevel" : 4,
+									"noneOf" : [
+										{
+											"resources" : {
+												"gold" : 2000
+											}
+										}
+									]
+								},
+								"message" : "Not enough money."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
+									],
+									"noneOf" : [
+										{
+											"heroLevel" : 5
+										}
+									]
+								},
+								"message" : "The hero's level is too low."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
+									],
+									"heroLevel" : 5,
+									"noneOf" : [
+										{
+											"resources" : {
+												"gold" : 2500
+											}
+										}
+									]
+								},
+								"message" : "Not enough money."
+							}
+						],
+						"onVisited" : [
+							{
+								"limiter" : {
+									"artifacts" : [
+										"core:ballista"
+									],
+									"heroLevel" : 2,
+									"resources" : {
+										"gold" : 1000
+									}
+								},
+								"message" : "Usable once per day.\nCome back tomorrow."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
+									],
+									"heroLevel" : 3,
+									"resources" : {
+										"gold" : 1500
+									}
+								},
+								"message" : "Usable once per day.\nCome back tomorrow."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
+									],
+									"heroLevel" : 4,
+									"resources" : {
+										"gold" : 2000
+									}
+								},
+								"message" : "Usable once per day.\nCome back tomorrow."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
+									],
+									"heroLevel" : 5,
+									"resources" : {
+										"gold" : 2500
+									}
+								},
+								"message" : "Usable once per day.\nCome back tomorrow."
+							}
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:stronghold" : {
+		"town" : {
+			"buildings" : {
+				"special3" : {
+					"manualHeroVisit" : false,
+					"configuration" : {
+						"visitMode" : "once",
+						"selectMode" : "selectFirst",
+						"canRefuse" : true,
+						"resetParameters" : {
+							"days" : 1,
+							"visitors" : true
+						},
+						"rewards" : [
+							{
+								"limiter" : {
+									"artifacts" : [
+										"core:ballista"
+									],
+									"heroLevel" : 2,
+									"resources" : {
+										"gold" : 1000
+									}
+								},
+								"message" : "{Ballista}\n\nUpgrade your Level {1} Ballista?\nNext level will cost {1000} gold.\n\nLevel {2} Ballista: {300} Hit Points.",
+								"resources" : {
+									"gold" : -1000
+								},
+								"takenArtifacts" : [
+									"core:ballista"
+								],
+								"artifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
+								]
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
+									],
+									"heroLevel" : 3,
+									"resources" : {
+										"gold" : 1500
+									}
+								},
+								"message" : "{Ballista}\n\nUpgrade your Level {2} Ballista?\nNext level will cost {1500} gold.\n\nLevel {3} Ballista: {350} Hit Points.",
+								"resources" : {
+									"gold" : -1500
+								},
+								"takenArtifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
+								],
+								"artifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
+								]
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
+									],
+									"heroLevel" : 4,
+									"resources" : {
+										"gold" : 2000
+									}
+								},
+								"message" : "{Ballista}\n\nUpgrade your Level {3} Ballista?\nNext level will cost {2000} gold.\n\nLevel {4} Ballista: {400} Hit Points.",
+								"resources" : {
+									"gold" : -2000
+								},
+								"takenArtifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
+								],
+								"artifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
+								]
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
+									],
+									"heroLevel" : 5,
+									"resources" : {
+										"gold" : 2500
+									}
+								},
+								"message" : "{Ballista}\n\nUpgrade your Level {4} Ballista?\nNext level will cost {2500} gold.\n\nLevel {5} Ballista: {450} Hit Points.",
+								"resources" : {
+									"gold" : -2500
+								},
+								"takenArtifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
+								],
+								"artifacts" : [
+									"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5"
+								]
+							}
+						],
+						"onEmpty" : [
+							{
+								"limiter" : {
+									"artifacts" : [
+										"core:ballista"
+									],
+									"noneOf" : [
+										{
+											"heroLevel" : 2
+										}
+									]
+								},
+								"message" : "The hero's level is too low."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"core:ballista"
+									],
+									"heroLevel" : 2,
+									"noneOf" : [
+										{
+											"resources" : {
+												"gold" : 1000
+											}
+										}
+									]
+								},
+								"message" : "Not enough money."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
+									],
+									"noneOf" : [
+										{
+											"heroLevel" : 3
+										}
+									]
+								},
+								"message" : "The hero's level is too low."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
+									],
+									"heroLevel" : 3,
+									"noneOf" : [
+										{
+											"resources" : {
+												"gold" : 1500
+											}
+										}
+									]
+								},
+								"message" : "Not enough money."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
+									],
+									"noneOf" : [
+										{
+											"heroLevel" : 4
+										}
+									]
+								},
+								"message" : "The hero's level is too low."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
+									],
+									"heroLevel" : 4,
+									"noneOf" : [
+										{
+											"resources" : {
+												"gold" : 2000
+											}
+										}
+									]
+								},
+								"message" : "Not enough money."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
+									],
+									"noneOf" : [
+										{
+											"heroLevel" : 5
+										}
+									]
+								},
+								"message" : "The hero's level is too low."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
+									],
+									"heroLevel" : 5,
+									"noneOf" : [
+										{
+											"resources" : {
+												"gold" : 2500
+											}
+										}
+									]
+								},
+								"message" : "Not enough money."
+							}
+						],
+						"onVisited" : [
+							{
+								"limiter" : {
+									"artifacts" : [
+										"core:ballista"
+									],
+									"heroLevel" : 2,
+									"resources" : {
+										"gold" : 1000
+									}
+								},
+								"message" : "Usable once per day.\nCome back tomorrow."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
+									],
+									"heroLevel" : 3,
+									"resources" : {
+										"gold" : 1500
+									}
+								},
+								"message" : "Usable once per day.\nCome back tomorrow."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
+									],
+									"heroLevel" : 4,
+									"resources" : {
+										"gold" : 2000
+									}
+								},
+								"message" : "Usable once per day.\nCome back tomorrow."
+							},
+							{
+								"limiter" : {
+									"artifacts" : [
+										"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
+									],
+									"heroLevel" : 5,
+									"resources" : {
+										"gold" : 2500
+									}
+								},
+								"message" : "Usable once per day.\nCome back tomorrow."
+							}
+						]
+					}
+				}
+			}
+		}
+	}
 }

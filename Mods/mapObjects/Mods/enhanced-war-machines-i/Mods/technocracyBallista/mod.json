@@ -1,17 +1,17 @@
 {
-    "name": "Technocracy Town – Ballista Compatibility",
-    "description": "Technocracy Town – Ballista Compatibility (levels 1–5).",
-    "version": "1.0.0",
-    "author": "WoG port project",
-    "modType": "Compatibility",
-    "depends": [
-        "technocracy-town"
-    ],
-    "polish": {
-        "name": "Zgodność z Technocracy Town – balista",
-        "description": "Zgodność z Technocracy Town – balista (poziomy 1–5)."
-    },
-    "heroes": [
-        "config/compatibility.json"
-    ]
+	"name" : "Technocracy Town – Ballista Compatibility",
+	"description" : "Technocracy Town – Ballista Compatibility (levels 1–5).",
+	"version" : "1.0.0",
+	"author" : "WoG port project",
+	"modType" : "Compatibility",
+	"depends" : [
+		"technocracy-town"
+	],
+	"polish" : {
+		"name" : "Zgodność z Technocracy Town – balista",
+		"description" : "Zgodność z Technocracy Town – balista (poziomy 1–5)."
+	},
+	"heroes" : [
+		"config/compatibility.json"
+	]
 }

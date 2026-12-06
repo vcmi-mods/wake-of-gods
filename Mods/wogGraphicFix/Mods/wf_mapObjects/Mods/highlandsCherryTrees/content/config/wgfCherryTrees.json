@@ -1,261 +1,261 @@
 {
-	"core:trees": {
-		"types": {
-			"object": {
-				"templates": {
-					"WFcher01": {
-						"animation": "cherryTrees/WFcher01.def",
-						"mask": [
+	"core:trees" : {
+		"types" : {
+			"object" : {
+				"templates" : {
+					"WFcher01" : {
+						"animation" : "cherryTrees/WFcher01.def",
+						"mask" : [
 							"VVVV",
 							"VVBB",
 							"VBBV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"hota.highlandsterrain:highlands"
 						]
 					},
-					"WFcher02": {
-						"animation": "cherryTrees/WFcher02.def",
-						"mask": [
+					"WFcher02" : {
+						"animation" : "cherryTrees/WFcher02.def",
+						"mask" : [
 							"VVVV",
 							"VVBB",
 							"VBBV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"hota.highlandsterrain:highlands"
 						]
 					},
-					"WFcher03": {
-						"animation": "cherryTrees/WFcher03.def",
-						"mask": [
+					"WFcher03" : {
+						"animation" : "cherryTrees/WFcher03.def",
+						"mask" : [
 							"VVVV",
 							"VBBV",
 							"VVBB"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"hota.highlandsterrain:highlands"
 						]
 					},
-					"WFcher04": {
-						"animation": "cherryTrees/WFcher04.def",
-						"mask": [
+					"WFcher04" : {
+						"animation" : "cherryTrees/WFcher04.def",
+						"mask" : [
 							"VVVV",
 							"VBBV",
 							"VVBB"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"hota.highlandsterrain:highlands"
 						]
 					},
-					"WFcher05": {
-						"animation": "cherryTrees/WFcher05.def",
-						"mask": [
-							"VVVV",
-							"VBBV",
-							"VBBB",
-							"VVBB"
-						],
-						"allowedTerrains": [
-							"hota.highlandsterrain:highlands"
-						]
-					},
-					"WFcher06": {
-						"animation": "cherryTrees/WFcher06.def",
-						"mask": [
-							"VVVV",
-							"VVBB",
-							"VBBB",
-							"VBBV"
-						],
-						"allowedTerrains": [
-							"hota.highlandsterrain:highlands"
-						]
-					},
-					"WFcher07": {
-						"animation": "cherryTrees/WFcher07.def",
-						"mask": [
-							"VV",
-							"VB"
-						],
-						"allowedTerrains": [
-							"hota.highlandsterrain:highlands"
-						]
-					},
-					"WFcher08": {
-						"animation": "cherryTrees/WFcher08.def",
-						"mask": [
-							"VV",
-							"VB"
-						],
-						"allowedTerrains": [
-							"hota.highlandsterrain:highlands"
-						]
-					},
-					"WFcher09": {
-						"animation": "cherryTrees/WFcher09.def",
-						"mask": [
-							"VV",
-							"VB"
-						],
-						"allowedTerrains": [
-							"hota.highlandsterrain:highlands"
-						]
-					},
-					"WFcher10": {
-						"animation": "cherryTrees/WFcher10.def",
-						"mask": [
-							"VV",
-							"VB"
-						],
-						"allowedTerrains": [
-							"hota.highlandsterrain:highlands"
-						]
-					},
-					"WFcher11": {
-						"animation": "cherryTrees/WFcher11.def",
-						"mask": [
-							"VV",
-							"VB"
-						],
-						"allowedTerrains": [
-							"hota.highlandsterrain:highlands"
-						]
-					},
-					"WFcher12": {
-						"animation": "cherryTrees/WFcher12.def",
-						"mask": [
-							"VV",
-							"VB"
-						],
-						"allowedTerrains": [
-							"hota.highlandsterrain:highlands"
-						]
-					},
-					"WFchew01": {
-						"animation": "cherryTrees/WFchew01.def",
-						"mask": [
-							"VVVV",
-							"VVBB",
-							"VBBV"
-						],
-						"allowedTerrains": [
-							"hota.highlandsterrain:highlands"
-						]
-					},
-					"WFchew02": {
-						"animation": "cherryTrees/WFchew02.def",
-						"mask": [
-							"VVVV",
-							"VVBB",
-							"VBBV"
-						],
-						"allowedTerrains": [
-							"hota.highlandsterrain:highlands"
-						]
-					},
-					"WFchew03": {
-						"animation": "cherryTrees/WFchew03.def",
-						"mask": [
-							"VVVV",
-							"VBBV",
-							"VVBB"
-						],
-						"allowedTerrains": [
-							"hota.highlandsterrain:highlands"
-						]
-					},
-					"WFchew04": {
-						"animation": "cherryTrees/WFchew04.def",
-						"mask": [
-							"VVVV",
-							"VBBV",
-							"VVBB"
-						],
-						"allowedTerrains": [
-							"hota.highlandsterrain:highlands"
-						]
-					},
-					"WFchew05": {
-						"animation": "cherryTrees/WFchew05.def",
-						"mask": [
+					"WFcher05" : {
+						"animation" : "cherryTrees/WFcher05.def",
+						"mask" : [
 							"VVVV",
 							"VBBV",
 							"VBBB",
 							"VVBB"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"hota.highlandsterrain:highlands"
 						]
 					},
-					"WFchew06": {
-						"animation": "cherryTrees/WFchew06.def",
-						"mask": [
+					"WFcher06" : {
+						"animation" : "cherryTrees/WFcher06.def",
+						"mask" : [
 							"VVVV",
 							"VVBB",
 							"VBBB",
 							"VBBV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"hota.highlandsterrain:highlands"
 						]
 					},
-					"WFchew07": {
-						"animation": "cherryTrees/WFchew07.def",
-						"mask": [
+					"WFcher07" : {
+						"animation" : "cherryTrees/WFcher07.def",
+						"mask" : [
 							"VV",
 							"VB"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"hota.highlandsterrain:highlands"
 						]
 					},
-					"WFchew08": {
-						"animation": "cherryTrees/WFchew08.def",
-						"mask": [
+					"WFcher08" : {
+						"animation" : "cherryTrees/WFcher08.def",
+						"mask" : [
 							"VV",
 							"VB"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"hota.highlandsterrain:highlands"
 						]
 					},
-					"WFchew09": {
-						"animation": "cherryTrees/WFchew09.def",
-						"mask": [
+					"WFcher09" : {
+						"animation" : "cherryTrees/WFcher09.def",
+						"mask" : [
 							"VV",
 							"VB"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"hota.highlandsterrain:highlands"
 						]
 					},
-					"WFchew10": {
-						"animation": "cherryTrees/WFchew10.def",
-						"mask": [
+					"WFcher10" : {
+						"animation" : "cherryTrees/WFcher10.def",
+						"mask" : [
 							"VV",
 							"VB"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"hota.highlandsterrain:highlands"
 						]
 					},
-					"WFchew11": {
-						"animation": "cherryTrees/WFchew11.def",
-						"mask": [
+					"WFcher11" : {
+						"animation" : "cherryTrees/WFcher11.def",
+						"mask" : [
 							"VV",
 							"VB"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"hota.highlandsterrain:highlands"
 						]
 					},
-					"WFchew12": {
-						"animation": "cherryTrees/WFchew12.def",
-						"mask": [
+					"WFcher12" : {
+						"animation" : "cherryTrees/WFcher12.def",
+						"mask" : [
 							"VV",
 							"VB"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
+							"hota.highlandsterrain:highlands"
+						]
+					},
+					"WFchew01" : {
+						"animation" : "cherryTrees/WFchew01.def",
+						"mask" : [
+							"VVVV",
+							"VVBB",
+							"VBBV"
+						],
+						"allowedTerrains" : [
+							"hota.highlandsterrain:highlands"
+						]
+					},
+					"WFchew02" : {
+						"animation" : "cherryTrees/WFchew02.def",
+						"mask" : [
+							"VVVV",
+							"VVBB",
+							"VBBV"
+						],
+						"allowedTerrains" : [
+							"hota.highlandsterrain:highlands"
+						]
+					},
+					"WFchew03" : {
+						"animation" : "cherryTrees/WFchew03.def",
+						"mask" : [
+							"VVVV",
+							"VBBV",
+							"VVBB"
+						],
+						"allowedTerrains" : [
+							"hota.highlandsterrain:highlands"
+						]
+					},
+					"WFchew04" : {
+						"animation" : "cherryTrees/WFchew04.def",
+						"mask" : [
+							"VVVV",
+							"VBBV",
+							"VVBB"
+						],
+						"allowedTerrains" : [
+							"hota.highlandsterrain:highlands"
+						]
+					},
+					"WFchew05" : {
+						"animation" : "cherryTrees/WFchew05.def",
+						"mask" : [
+							"VVVV",
+							"VBBV",
+							"VBBB",
+							"VVBB"
+						],
+						"allowedTerrains" : [
+							"hota.highlandsterrain:highlands"
+						]
+					},
+					"WFchew06" : {
+						"animation" : "cherryTrees/WFchew06.def",
+						"mask" : [
+							"VVVV",
+							"VVBB",
+							"VBBB",
+							"VBBV"
+						],
+						"allowedTerrains" : [
+							"hota.highlandsterrain:highlands"
+						]
+					},
+					"WFchew07" : {
+						"animation" : "cherryTrees/WFchew07.def",
+						"mask" : [
+							"VV",
+							"VB"
+						],
+						"allowedTerrains" : [
+							"hota.highlandsterrain:highlands"
+						]
+					},
+					"WFchew08" : {
+						"animation" : "cherryTrees/WFchew08.def",
+						"mask" : [
+							"VV",
+							"VB"
+						],
+						"allowedTerrains" : [
+							"hota.highlandsterrain:highlands"
+						]
+					},
+					"WFchew09" : {
+						"animation" : "cherryTrees/WFchew09.def",
+						"mask" : [
+							"VV",
+							"VB"
+						],
+						"allowedTerrains" : [
+							"hota.highlandsterrain:highlands"
+						]
+					},
+					"WFchew10" : {
+						"animation" : "cherryTrees/WFchew10.def",
+						"mask" : [
+							"VV",
+							"VB"
+						],
+						"allowedTerrains" : [
+							"hota.highlandsterrain:highlands"
+						]
+					},
+					"WFchew11" : {
+						"animation" : "cherryTrees/WFchew11.def",
+						"mask" : [
+							"VV",
+							"VB"
+						],
+						"allowedTerrains" : [
+							"hota.highlandsterrain:highlands"
+						]
+					},
+					"WFchew12" : {
+						"animation" : "cherryTrees/WFchew12.def",
+						"mask" : [
+							"VV",
+							"VB"
+						],
+						"allowedTerrains" : [
 							"hota.highlandsterrain:highlands"
 						]
 					}

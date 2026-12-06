@@ -1,114 +1,114 @@
 {
-  "gorynychLair": {
-    "name": "Gorynych's Lair",
-    "handler": "configurable",
-    "types": {
-      "gorynychLair": {
-        "name": "Gorynych's Lair",
-        "templates": {
-          "gorynychLair": {
-            "animation": "objects/zh4obj01.def",
-            "mask": [
-              "VVVVVVVV",
-              "VVVVVVVV",
-              "VVVVVVVV",
-              "VVVVVVVV",
-              "VVVVBBBV",
-              "VVVVBABV"
-            ],
-            "visitableFrom": [
-              "---",
-              "+-+",
-              "+++"
-            ]
-          }
-        },
-        "onGuardedMessage": "This is Gorynych's Lair. Do you wish to enter?",
-        "onVisitedMessage": "Gorynych's Lair.",
-        "notVisitedTooltip": "(Do not enter)",
-        "visitedTooltip": "(Enter)",
-        "guardsLayout": "default",
-        "visitMode": "once",
-        "selectMode": "selectFirst",
-        "rewards": [
-          {
-            "message": "You have defeated 20 Gorynyches and received:",
-            "mapDice": 0,
-            "appearChance": {
-              "dice": 0,
-              "min": 0,
-              "max": 25
-            },
-            "guards": [
-              {
-                "type": "wake-of-gods.creatures:gorynych",
-                "amount": 20
-              }
-            ],
-            "artifacts": [
-              "everflowingCrystalCloak",
-              "orbOfSilt"
-            ]
-          },
-          {
-            "message": "You have defeated 24 Gorynyches and received:",
-            "mapDice": 1,
-            "appearChance": {
-              "dice": 0,
-              "min": 25,
-              "max": 50
-            },
-            "guards": [
-              {
-                "type": "wake-of-gods.creatures:gorynych",
-                "amount": 24
-              }
-            ],
-            "artifacts": [
-              "everflowingCrystalCloak",
-              "orbOfSilt"
-            ]
-          },
-          {
-            "message": "You have defeated 28 Gorynyches and received:",
-            "mapDice": 2,
-            "appearChance": {
-              "dice": 0,
-              "min": 50,
-              "max": 75
-            },
-            "guards": [
-              {
-                "type": "wake-of-gods.creatures:gorynych",
-                "amount": 28
-              }
-            ],
-            "artifacts": [
-              "everflowingCrystalCloak",
-              "orbOfSilt"
-            ]
-          },
-          {
-            "message": "You have defeated 32 Gorynyches and received:",
-            "mapDice": 3,
-            "appearChance": {
-              "dice": 0,
-              "min": 75,
-              "max": 100
-            },
-            "guards": [
-              {
-                "type": "wake-of-gods.creatures:gorynych",
-                "amount": 32
-              }
-            ],
-            "artifacts": [
-              "everflowingCrystalCloak",
-              "orbOfSilt"
-            ]
-          }
-        ]
-      }
-    }
-  }
+	"gorynychLair" : {
+		"name" : "Gorynych's Lair",
+		"handler" : "configurable",
+		"types" : {
+			"gorynychLair" : {
+				"name" : "Gorynych's Lair",
+				"templates" : {
+					"gorynychLair" : {
+						"animation" : "objects/zh4obj01.def",
+						"mask" : [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVBBBV",
+							"VVVVBABV"
+						],
+						"visitableFrom" : [
+							"---",
+							"+-+",
+							"+++"
+						]
+					}
+				},
+				"onGuardedMessage" : "This is Gorynych's Lair. Do you wish to enter?",
+				"onVisitedMessage" : "Gorynych's Lair.",
+				"notVisitedTooltip" : "(Do not enter)",
+				"visitedTooltip" : "(Enter)",
+				"guardsLayout" : "default",
+				"visitMode" : "once",
+				"selectMode" : "selectFirst",
+				"rewards" : [
+					{
+						"message" : "You have defeated 20 Gorynyches and received:",
+						"mapDice" : 0,
+						"appearChance" : {
+							"dice" : 0,
+							"min" : 0,
+							"max" : 25
+						},
+						"guards" : [
+							{
+								"type" : "wake-of-gods.creatures:gorynych",
+								"amount" : 20
+							}
+						],
+						"artifacts" : [
+							"everflowingCrystalCloak",
+							"orbOfSilt"
+						]
+					},
+					{
+						"message" : "You have defeated 24 Gorynyches and received:",
+						"mapDice" : 1,
+						"appearChance" : {
+							"dice" : 0,
+							"min" : 25,
+							"max" : 50
+						},
+						"guards" : [
+							{
+								"type" : "wake-of-gods.creatures:gorynych",
+								"amount" : 24
+							}
+						],
+						"artifacts" : [
+							"everflowingCrystalCloak",
+							"orbOfSilt"
+						]
+					},
+					{
+						"message" : "You have defeated 28 Gorynyches and received:",
+						"mapDice" : 2,
+						"appearChance" : {
+							"dice" : 0,
+							"min" : 50,
+							"max" : 75
+						},
+						"guards" : [
+							{
+								"type" : "wake-of-gods.creatures:gorynych",
+								"amount" : 28
+							}
+						],
+						"artifacts" : [
+							"everflowingCrystalCloak",
+							"orbOfSilt"
+						]
+					},
+					{
+						"message" : "You have defeated 32 Gorynyches and received:",
+						"mapDice" : 3,
+						"appearChance" : {
+							"dice" : 0,
+							"min" : 75,
+							"max" : 100
+						},
+						"guards" : [
+							{
+								"type" : "wake-of-gods.creatures:gorynych",
+								"amount" : 32
+							}
+						],
+						"artifacts" : [
+							"everflowingCrystalCloak",
+							"orbOfSilt"
+						]
+					}
+				]
+			}
+		}
+	}
 }

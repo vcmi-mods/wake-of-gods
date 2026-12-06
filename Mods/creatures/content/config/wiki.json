@@ -1,38 +1,38 @@
 {
-  "ghost": {
-    "description": "Wraith Ghosts are flying undead that steal souls and are immune to Armageddon and fear.\n\nWith Stack Experience enabled, Wraith Ghosts gain or improve abilities such as Sorrow after attacking and immunity to Slow."
-  },
-  "gorynych": {
-    "description": "Gorynyches fly, strike all adjacent enemies and prevent enemy retaliation. They are immune to fear.\n\nWith Stack Experience enabled, Gorynyches gain or improve abilities such as extra attacks, regeneration and extra damage against Green Dragon."
-  },
-  "warZealot": {
-    "description": "War Zealots are ranged fighters with no melee penalty, protected by Magic Mirror and immune to fear.\n\nWith Stack Experience enabled, War Zealots gain or improve abilities such as shooting without distance penalties, extra ranged attacks and immunity to Dispel of beneficial spells."
-  },
-  "arcticSharpshooter": {
-    "description": "Arctic Sharpshooters fight at range or in melee without a melee penalty. Air Shield protects them against ranged attacks; they are immune to fear.\n\nWith Stack Experience enabled, Arctic Sharpshooters gain or improve abilities such as shooting while blocked, immunity to Ice Bolt and immunity to Frost Ring."
-  },
-  "lavaSharpshooter": {
-    "description": "Lava Sharpshooters fight at range or in melee without a melee penalty. Air Shield protects them against ranged attacks; they are immune to fear.\n\nWith Stack Experience enabled, Lava Sharpshooters gain or improve abilities such as shooting while blocked and immunity to hostile fire spells."
-  },
-  "nightmare": {
-    "description": "Nightmares can kill enemies with Death Stare and are immune to mind spells and fear.\n\nWith Stack Experience enabled, Nightmares gain or improve abilities such as Death Stare, extra retaliations and Death Ripple before attacking."
-  },
-  "hellSteed": {
-    "description": "Hell Steeds are immune to Fire Magic and return damage through Fire Shield. Their melee attacks have a chance to create a Fire Wall.\n\nWith Stack Experience enabled, Hell Steeds gain or improve abilities such as Fireball after attacking, fear immunity and the ability to receive beneficial spells despite immunity."
-  },
-  "santaGremlin": {
-    "description": "Santa Gremlins can cast Ice Bolt and summon guardians in battle.\n\nWith Stack Experience enabled, Santa Gremlins gain or improve abilities such as extra summoned guardians and upgraded summoned guardians."
-  },
-  "sylvanCentaur": {
-    "description": "Sylvan Centaurs shoot twice and benefit from a Mirth enchantment.\n\nWith Stack Experience enabled, Sylvan Centaurs gain or improve abilities such as hostile spell immunity."
-  },
-  "wogSorceress": {
-    "description": "Arcane Sorceresses can cast harmful spells on their targets after ranged attacks. The available spells and chance depend on stack size.\n\nWith Stack Experience enabled, Arcane Sorceresses gain or improve abilities such as Clone before attacking and summoning Enchanter units."
-  },
-  "werewolf": {
-    "description": "Lunar Werewolves can infect enemies with lycanthropy. During the full moon (days 14–16 of each month), they are affected by Berserk.\n\nWith Stack Experience enabled, Lunar Werewolves gain or improve abilities such as regeneration and extra damage against selected enemies."
-  },
-  "dracolich": {
-    "description": "Dracoliches are flying undead dragons with a two-hex breath attack and a ranged Death Cloud attack. They can deflect physical attacks, reduce incoming spell damage and lower enemy morale.\n\nWith Stack Experience enabled, Dracoliches gain or improve abilities such as a magic resistance aura and Poison after attacking."
-  }
+	"ghost" : {
+		"description" : "Wraith Ghosts are flying undead that steal souls and are immune to Armageddon and fear.\n\nWith Stack Experience enabled, Wraith Ghosts gain or improve abilities such as Sorrow after attacking and immunity to Slow."
+	},
+	"gorynych" : {
+		"description" : "Gorynyches fly, strike all adjacent enemies and prevent enemy retaliation. They are immune to fear.\n\nWith Stack Experience enabled, Gorynyches gain or improve abilities such as extra attacks, regeneration and extra damage against Green Dragon."
+	},
+	"warZealot" : {
+		"description" : "War Zealots are ranged fighters with no melee penalty, protected by Magic Mirror and immune to fear.\n\nWith Stack Experience enabled, War Zealots gain or improve abilities such as shooting without distance penalties, extra ranged attacks and immunity to Dispel of beneficial spells."
+	},
+	"arcticSharpshooter" : {
+		"description" : "Arctic Sharpshooters fight at range or in melee without a melee penalty. Air Shield protects them against ranged attacks; they are immune to fear.\n\nWith Stack Experience enabled, Arctic Sharpshooters gain or improve abilities such as shooting while blocked, immunity to Ice Bolt and immunity to Frost Ring."
+	},
+	"lavaSharpshooter" : {
+		"description" : "Lava Sharpshooters fight at range or in melee without a melee penalty. Air Shield protects them against ranged attacks; they are immune to fear.\n\nWith Stack Experience enabled, Lava Sharpshooters gain or improve abilities such as shooting while blocked and immunity to hostile fire spells."
+	},
+	"nightmare" : {
+		"description" : "Nightmares can kill enemies with Death Stare and are immune to mind spells and fear.\n\nWith Stack Experience enabled, Nightmares gain or improve abilities such as Death Stare, extra retaliations and Death Ripple before attacking."
+	},
+	"hellSteed" : {
+		"description" : "Hell Steeds are immune to Fire Magic and return damage through Fire Shield. Their melee attacks have a chance to create a Fire Wall.\n\nWith Stack Experience enabled, Hell Steeds gain or improve abilities such as Fireball after attacking, fear immunity and the ability to receive beneficial spells despite immunity."
+	},
+	"santaGremlin" : {
+		"description" : "Santa Gremlins can cast Ice Bolt and summon guardians in battle.\n\nWith Stack Experience enabled, Santa Gremlins gain or improve abilities such as extra summoned guardians and upgraded summoned guardians."
+	},
+	"sylvanCentaur" : {
+		"description" : "Sylvan Centaurs shoot twice and benefit from a Mirth enchantment.\n\nWith Stack Experience enabled, Sylvan Centaurs gain or improve abilities such as hostile spell immunity."
+	},
+	"wogSorceress" : {
+		"description" : "Arcane Sorceresses can cast harmful spells on their targets after ranged attacks. The available spells and chance depend on stack size.\n\nWith Stack Experience enabled, Arcane Sorceresses gain or improve abilities such as Clone before attacking and summoning Enchanter units."
+	},
+	"werewolf" : {
+		"description" : "Lunar Werewolves can infect enemies with lycanthropy. During the full moon (days 14–16 of each month), they are affected by Berserk.\n\nWith Stack Experience enabled, Lunar Werewolves gain or improve abilities such as regeneration and extra damage against selected enemies."
+	},
+	"dracolich" : {
+		"description" : "Dracoliches are flying undead dragons with a two-hex breath attack and a ranged Death Cloud attack. They can deflect physical attacks, reduce incoming spell damage and lower enemy morale.\n\nWith Stack Experience enabled, Dracoliches gain or improve abilities such as a magic resistance aura and Poison after attacking."
+	}
 }

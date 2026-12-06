@@ -1,22 +1,22 @@
 {
-    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2": {
-        "sound": {
-            "shoot": "creatures/ballista/ballistaShoot"
-        }
-    },
-    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3": {
-        "sound": {
-            "shoot": "creatures/ballista/ballistaShoot"
-        }
-    },
-    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4": {
-        "sound": {
-            "shoot": "creatures/ballista/ballistaShoot"
-        }
-    },
-    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5": {
-        "sound": {
-            "shoot": "creatures/ballista/ballistaShoot"
-        }
-    }
+	"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2" : {
+		"sound" : {
+			"shoot" : "creatures/ballista/ballistaShoot"
+		}
+	},
+	"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3" : {
+		"sound" : {
+			"shoot" : "creatures/ballista/ballistaShoot"
+		}
+	},
+	"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4" : {
+		"sound" : {
+			"shoot" : "creatures/ballista/ballistaShoot"
+		}
+	},
+	"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5" : {
+		"sound" : {
+			"shoot" : "creatures/ballista/ballistaShoot"
+		}
+	}
 }

@@ -1,8 +1,8 @@
 {
-  "entries": {
-    "wog.wiki.magicmushrooms": {
-      "name": "wog.wiki.magicmushrooms.name",
-      "description": "wog.wiki.magicmushrooms.description"
-    }
-  }
+	"entries" : {
+		"wog.wiki.magicmushrooms" : {
+			"name" : "wog.wiki.magicmushrooms.name",
+			"description" : "wog.wiki.magicmushrooms.description"
+		}
+	}
 }

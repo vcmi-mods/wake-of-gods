@@ -1,67 +1,67 @@
 {
-    "airMessenger": {
-        "name": {
-            "singular": "Air Messenger",
-            "plural": "Air Messengers"
-        },
-        "faction": "neutral",
-        "level": 5,
-        "cost": {
-            "gold": 750
-        },
-        "speed": 6,
-        "hitPoints": 70,
-        "attack": 13,
-        "defense": 12,
-        "damage": {
-            "min": 10,
-            "max": 14
-        },
-        "fightValue": 775,
-        "aiValue": 775,
-        "advMapAmount": {
-            "min": 8,
-            "max": 10
-        },
-        "growth": 2,
-        "hasDoubleWeek": false,
-        "abilities": {
-            "airProtection": {
-                "type": "BATTLE_EVENT_TRIGGER",
-                "subtype": "enchanted",
-                "addInfo": {
-                    "spell": "protectAir"
-                },
-                "val": 3
-            },
-            "fearless": {
-                "type": "FEARFUL",
-                "valueType": "AT_MOST",
-                "val": 0,
-                "description": "{Fearless}\nImmune to Fear ability",
-                "icon": "icons/e_fearl.png"
-            }
-        },
-        "graphics": {
-            "animation": "creatures/airMessenger/ZM166GD",
-            "map": "creatures/airMessenger/zmm166d",
-            "iconSmall": "creatures/airMessenger/CPrS166N",
-            "iconLarge": "creatures/airMessenger/CPrL166M",
-            "mapAttackFromRight": "avwattak/ZAvW166a",
-            "mapAttackFromLeft": "avwattak/ZAvW166b",
-            "timeBetweenFidgets": 1,
-            "animationTime": {
-                "walk": 1.2,
-                "attack": 1,
-                "idle": 10
-            }
-        },
-        "sound": {
-            "attack": "SGLMATTK.wav",
-            "defend": "SGLMDFND.wav",
-            "killed": "SGLMKILL.wav",
-            "move": "SGLMMOVE.wav",
-            "wince": "SGLMWNCE.wav"
-        }
-    }
+	"airMessenger" : {
+		"name" : {
+			"singular" : "Air Messenger",
+			"plural" : "Air Messengers"
+		},
+		"faction" : "neutral",
+		"level" : 5,
+		"cost" : {
+			"gold" : 750
+		},
+		"speed" : 6,
+		"hitPoints" : 70,
+		"attack" : 13,
+		"defense" : 12,
+		"damage" : {
+			"min" : 10,
+			"max" : 14
+		},
+		"fightValue" : 775,
+		"aiValue" : 775,
+		"advMapAmount" : {
+			"min" : 8,
+			"max" : 10
+		},
+		"growth" : 2,
+		"hasDoubleWeek" : false,
+		"abilities" : {
+			"airProtection" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
+				"addInfo" : {
+					"spell" : "protectAir"
+				},
+				"val" : 3
+			},
+			"fearless" : {
+				"type" : "FEARFUL",
+				"valueType" : "AT_MOST",
+				"val" : 0,
+				"description" : "{Fearless}\nImmune to Fear ability",
+				"icon" : "icons/e_fearl.png"
+			}
+		},
+		"graphics" : {
+			"animation" : "creatures/airMessenger/ZM166GD",
+			"map" : "creatures/airMessenger/zmm166d",
+			"iconSmall" : "creatures/airMessenger/CPrS166N",
+			"iconLarge" : "creatures/airMessenger/CPrL166M",
+			"mapAttackFromRight" : "avwattak/ZAvW166a",
+			"mapAttackFromLeft" : "avwattak/ZAvW166b",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.2,
+				"attack" : 1,
+				"idle" : 10
+			}
+		},
+		"sound" : {
+			"attack" : "SGLMATTK.wav",
+			"defend" : "SGLMDFND.wav",
+			"killed" : "SGLMKILL.wav",
+			"move" : "SGLMMOVE.wav",
+			"wince" : "SGLMWNCE.wav"
+		}
+	}
 }

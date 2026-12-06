@@ -1,26 +1,26 @@
 {
-    "aom-norse:aomNorRam": {
-        "abilities": {
-            "ewmhate_ballistaL2": {
-                "type": "HATE",
-                "val": 100,
-                "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
-            },
-            "ewmhate_ballistaL3": {
-                "type": "HATE",
-                "val": 100,
-                "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
-            },
-            "ewmhate_ballistaL4": {
-                "type": "HATE",
-                "val": 100,
-                "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
-            },
-            "ewmhate_ballistaL5": {
-                "type": "HATE",
-                "val": 100,
-                "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5"
-            }
-        }
-    }
+	"aom-norse:aomNorRam" : {
+		"abilities" : {
+			"ewmhate_ballistaL2" : {
+				"type" : "HATE",
+				"val" : 100,
+				"subtype" : "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2"
+			},
+			"ewmhate_ballistaL3" : {
+				"type" : "HATE",
+				"val" : 100,
+				"subtype" : "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3"
+			},
+			"ewmhate_ballistaL4" : {
+				"type" : "HATE",
+				"val" : 100,
+				"subtype" : "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4"
+			},
+			"ewmhate_ballistaL5" : {
+				"type" : "HATE",
+				"val" : 100,
+				"subtype" : "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5"
+			}
+		}
+	}
 }

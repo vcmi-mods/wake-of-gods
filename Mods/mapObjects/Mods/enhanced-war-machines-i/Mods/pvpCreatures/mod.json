@@ -1,17 +1,17 @@
 {
-    "name": "PvP Balance Creatures Compatibility",
-    "description": "Preserves PvP Ballista damage and creature cost. Does not change WoG upgrade fees.",
-    "version": "1.0.0",
-    "modType": "Compatibility",
-    "depends": [
-        "pvp-balance.creatures"
-    ],
-    "creatures": [
-        "config/compatibility.json"
-    ],
-    "polish": {
-        "name": "Zgodność z PvP Balance – jednostki",
-        "description": "Zachowuje cenę oraz podstawowe obrażenia balisty z PvP Balance. Nie zmienia cen ulepszeń WoG."
-    },
-    "author": "WoG port project"
+	"name" : "PvP Balance Creatures Compatibility",
+	"description" : "Preserves PvP Ballista damage and creature cost. Does not change WoG upgrade fees.",
+	"version" : "1.0.0",
+	"modType" : "Compatibility",
+	"depends" : [
+		"pvp-balance.creatures"
+	],
+	"creatures" : [
+		"config/compatibility.json"
+	],
+	"polish" : {
+		"name" : "Zgodność z PvP Balance – jednostki",
+		"description" : "Zachowuje cenę oraz podstawowe obrażenia balisty z PvP Balance. Nie zmienia cen ulepszeń WoG."
+	},
+	"author" : "WoG port project"
 }

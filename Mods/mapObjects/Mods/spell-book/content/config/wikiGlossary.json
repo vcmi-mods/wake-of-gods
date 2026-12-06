@@ -1,8 +1,8 @@
 {
-  "entries": {
-    "wog.wiki.spell-book": {
-      "name": "wog.wiki.spell-book.name",
-      "description": "wog.wiki.spell-book.description"
-    }
-  }
+	"entries" : {
+		"wog.wiki.spell-book" : {
+			"name" : "wog.wiki.spell-book.name",
+			"description" : "wog.wiki.spell-book.description"
+		}
+	}
 }

@@ -1,18 +1,18 @@
 {
-    "name": "An’s Expansion First Aid Tent",
-    "description": "First Aid Tent compatibility patch.",
-    "version": "1.0.0",
-    "author": "WoG port project",
-    "modType": "Compatibility",
-    "depends": [
-        "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent",
-        "an-expansion.war-machine"
-    ],
-    "artifacts": [
-        "config/artifacts.json"
-    ],
-    "polish": {
-        "name": "Namiot – An’s Expansion",
-        "description": "Moduł zgodności namiotu medyka."
-    }
+	"name" : "An’s Expansion First Aid Tent",
+	"description" : "First Aid Tent compatibility patch.",
+	"version" : "1.0.0",
+	"author" : "WoG port project",
+	"modType" : "Compatibility",
+	"depends" : [
+		"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent",
+		"an-expansion.war-machine"
+	],
+	"artifacts" : [
+		"config/artifacts.json"
+	],
+	"polish" : {
+		"name" : "Namiot – An’s Expansion",
+		"description" : "Moduł zgodności namiotu medyka."
+	}
 }

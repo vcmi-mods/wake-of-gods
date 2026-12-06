@@ -803,5 +803,17 @@
 	"mapObject.wake-of-gods.mapobjects.junkMerchant.junkMerchant.rewards.7": "{Лахмітник}\n\nПташка удачі! Ти що, забобонний? Та я жартую! Гарна... штучка. Дам за неї 1500 золотих.",
 	"mapObject.wake-of-gods.mapobjects.junkMerchant.junkMerchant.rewards.8": "{Лахмітник}\n\nХрест відваги! Родинна риса, еге ж? Ну, виглядає непогано. Можу розлучитися заради нього із... скажімо... 1500 золотих.",
 	"mapObject.wake-of-gods.mapobjects.junkMerchant.junkMerchant.rewards.9": "{Лахмітник}\n\nЗнак мужності! Ти що, врятував собаку з палаючого будинку? Мабуть, його можна переплавити... Дам 1500 золотих.",
-	"mapObject.wake-of-gods.mapobjects.junkMerchant.junkMerchant.visitedTooltip": "Відвідано"
+	"mapObject.wake-of-gods.mapobjects.junkMerchant.junkMerchant.visitedTooltip": "Відвідано",
+	"mod.mapobjects.almshouse.name": "Об’єкти мапи",
+	"mod.mapobjects.arcanetower.name": "Об’єкти мапи",
+	"mod.mapobjects.artificer.name": "Об’єкти мапи",
+	"mod.mapobjects.battleacademy.name": "Об’єкти мапи",
+	"mod.mapobjects.junkmerchant.name": "Об’єкти мапи",
+	"mod.mapobjects.magicmushrooms.name": "Об’єкти мапи",
+	"mod.mapobjects.mirrorofthehomeway.name": "Об’єкти мапи",
+	"mod.mapobjects.palaceofdreams.name": "Об’єкти мапи",
+	"mod.mapobjects.potionfountains.name": "Об’єкти мапи",
+	"mod.mapobjects.schoolofwizardry.name": "Об’єкти мапи",
+	"mod.mapobjects.sphinxes.name": "Об’єкти мапи",
+	"mod.mapobjects.warmachinesonmap.name": "Бойові машини на мапі"
 }

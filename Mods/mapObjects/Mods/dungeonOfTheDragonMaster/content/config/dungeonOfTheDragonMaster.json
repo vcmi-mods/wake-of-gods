@@ -1,216 +1,216 @@
 {
-  "core:dragonUtopia": {
-    "types": {
-      "dragonUtopia": {
-        "name": "Dungeon of the Dragon Master",
-        "onGuardedMessage": "{Dungeon of the Dragon Master}\n\nAeons ago this place was known as {Dragon Utopia}.\n\nBut once upon a time a powerful Wizard called {Nicodemus} slaughtered the Dragons guarding their treasures in order to use this well fortified building to store his own riches. But as guards he chose better ones than before...\n\nDo you wish to challenge Nicodemus' guardians?",
-        "onSelectMessage": "Having defeated Nicodemus' Dragons, you discover his treasures! Inside a little chest, you find three more artifacts.\n\nOn an ivory table at the end of the main hall, you discover Nicodemus' {Ancient} {Tome} {of} {Knowledge}!\n\nWill you sell it for gold (left icon) or read it for experience (right icon)? You keep the artifacts either way.",
-        "onVisitedMessage": "The dragons have fallen and the treasures of Nicodemus are gone.",
-        "selectMode": "selectPlayer",
-        "variables": {
-          "artifact": {
-            "relic1": {
-              "class": "RELIC"
-            },
-            "relic2": {
-              "class": "RELIC"
-            },
-            "relic3": {
-              "class": "RELIC"
-            },
-            "relic4": {
-              "class": "RELIC"
-            },
-            "relic5": {
-              "class": "RELIC"
-            },
-            "treasure1": {
-              "class": [
-                "MINOR",
-                "MAJOR"
-              ]
-            },
-            "treasure2": {
-              "class": [
-                "MINOR",
-                "MAJOR"
-              ]
-            },
-            "treasure3": {
-              "class": [
-                "MINOR",
-                "MAJOR"
-              ]
-            }
-          }
-        },
-        "rewards": [
-          {
-            "mapDice": 0,
-            "appearChance": {
-              "min": 0,
-              "max": 25
-            },
-            "guards": [
-              {
-                "amount": 3,
-                "type": "wake-of-gods.level8units:darknessDragon"
-              }
-            ],
-            "artifacts": [
-              "@relic1",
-              "@relic2",
-              "@treasure1",
-              "@treasure2",
-              "@treasure3"
-            ],
-            "resources": {
-              "gold": 20000
-            }
-          },
-          {
-            "mapDice": 0,
-            "appearChance": {
-              "min": 0,
-              "max": 25
-            },
-            "artifacts": [
-              "@relic1",
-              "@relic2",
-              "@treasure1",
-              "@treasure2",
-              "@treasure3"
-            ],
-            "heroExperience": 10000
-          },
-          {
-            "mapDice": 1,
-            "appearChance": {
-              "min": 25,
-              "max": 50
-            },
-            "guards": [
-              {
-                "amount": 6,
-                "type": "wake-of-gods.level8units:darknessDragon"
-              }
-            ],
-            "artifacts": [
-              "@relic1",
-              "@relic2",
-              "@relic3",
-              "@treasure1",
-              "@treasure2",
-              "@treasure3"
-            ],
-            "resources": {
-              "gold": 30000
-            }
-          },
-          {
-            "mapDice": 1,
-            "appearChance": {
-              "min": 25,
-              "max": 50
-            },
-            "artifacts": [
-              "@relic1",
-              "@relic2",
-              "@relic3",
-              "@treasure1",
-              "@treasure2",
-              "@treasure3"
-            ],
-            "heroExperience": 15000
-          },
-          {
-            "mapDice": 2,
-            "appearChance": {
-              "min": 50,
-              "max": 75
-            },
-            "guards": [
-              {
-                "amount": 9,
-                "type": "wake-of-gods.level8units:darknessDragon"
-              }
-            ],
-            "artifacts": [
-              "@relic1",
-              "@relic2",
-              "@relic3",
-              "@relic4",
-              "@treasure1",
-              "@treasure2",
-              "@treasure3"
-            ],
-            "resources": {
-              "gold": 40000
-            }
-          },
-          {
-            "mapDice": 2,
-            "appearChance": {
-              "min": 50,
-              "max": 75
-            },
-            "artifacts": [
-              "@relic1",
-              "@relic2",
-              "@relic3",
-              "@relic4",
-              "@treasure1",
-              "@treasure2",
-              "@treasure3"
-            ],
-            "heroExperience": 20000
-          },
-          {
-            "mapDice": 3,
-            "appearChance": {
-              "min": 75,
-              "max": 100
-            },
-            "guards": [
-              {
-                "amount": 12,
-                "type": "wake-of-gods.level8units:darknessDragon"
-              }
-            ],
-            "artifacts": [
-              "@relic1",
-              "@relic2",
-              "@relic3",
-              "@relic4",
-              "@relic5",
-              "@treasure1",
-              "@treasure2",
-              "@treasure3"
-            ],
-            "resources": {
-              "gold": 50000
-            }
-          },
-          {
-            "mapDice": 3,
-            "appearChance": {
-              "min": 75,
-              "max": 100
-            },
-            "artifacts": [
-              "@relic1",
-              "@relic2",
-              "@relic3",
-              "@relic4",
-              "@relic5",
-              "@treasure1",
-              "@treasure2",
-              "@treasure3"
-            ],
-            "heroExperience": 25000
-          }
-        ]
-      }
-    }
-  }
+	"core:dragonUtopia" : {
+		"types" : {
+			"dragonUtopia" : {
+				"name" : "Dungeon of the Dragon Master",
+				"onGuardedMessage" : "{Dungeon of the Dragon Master}\n\nAeons ago this place was known as {Dragon Utopia}.\n\nBut once upon a time a powerful Wizard called {Nicodemus} slaughtered the Dragons guarding their treasures in order to use this well fortified building to store his own riches. But as guards he chose better ones than before...\n\nDo you wish to challenge Nicodemus' guardians?",
+				"onSelectMessage" : "Having defeated Nicodemus' Dragons, you discover his treasures! Inside a little chest, you find three more artifacts.\n\nOn an ivory table at the end of the main hall, you discover Nicodemus' {Ancient} {Tome} {of} {Knowledge}!\n\nWill you sell it for gold (left icon) or read it for experience (right icon)? You keep the artifacts either way.",
+				"onVisitedMessage" : "The dragons have fallen and the treasures of Nicodemus are gone.",
+				"selectMode" : "selectPlayer",
+				"variables" : {
+					"artifact" : {
+						"relic1" : {
+							"class" : "RELIC"
+						},
+						"relic2" : {
+							"class" : "RELIC"
+						},
+						"relic3" : {
+							"class" : "RELIC"
+						},
+						"relic4" : {
+							"class" : "RELIC"
+						},
+						"relic5" : {
+							"class" : "RELIC"
+						},
+						"treasure1" : {
+							"class" : [
+								"MINOR",
+								"MAJOR"
+							]
+						},
+						"treasure2" : {
+							"class" : [
+								"MINOR",
+								"MAJOR"
+							]
+						},
+						"treasure3" : {
+							"class" : [
+								"MINOR",
+								"MAJOR"
+							]
+						}
+					}
+				},
+				"rewards" : [
+					{
+						"mapDice" : 0,
+						"appearChance" : {
+							"min" : 0,
+							"max" : 25
+						},
+						"guards" : [
+							{
+								"amount" : 3,
+								"type" : "wake-of-gods.level8units:darknessDragon"
+							}
+						],
+						"artifacts" : [
+							"@relic1",
+							"@relic2",
+							"@treasure1",
+							"@treasure2",
+							"@treasure3"
+						],
+						"resources" : {
+							"gold" : 20000
+						}
+					},
+					{
+						"mapDice" : 0,
+						"appearChance" : {
+							"min" : 0,
+							"max" : 25
+						},
+						"artifacts" : [
+							"@relic1",
+							"@relic2",
+							"@treasure1",
+							"@treasure2",
+							"@treasure3"
+						],
+						"heroExperience" : 10000
+					},
+					{
+						"mapDice" : 1,
+						"appearChance" : {
+							"min" : 25,
+							"max" : 50
+						},
+						"guards" : [
+							{
+								"amount" : 6,
+								"type" : "wake-of-gods.level8units:darknessDragon"
+							}
+						],
+						"artifacts" : [
+							"@relic1",
+							"@relic2",
+							"@relic3",
+							"@treasure1",
+							"@treasure2",
+							"@treasure3"
+						],
+						"resources" : {
+							"gold" : 30000
+						}
+					},
+					{
+						"mapDice" : 1,
+						"appearChance" : {
+							"min" : 25,
+							"max" : 50
+						},
+						"artifacts" : [
+							"@relic1",
+							"@relic2",
+							"@relic3",
+							"@treasure1",
+							"@treasure2",
+							"@treasure3"
+						],
+						"heroExperience" : 15000
+					},
+					{
+						"mapDice" : 2,
+						"appearChance" : {
+							"min" : 50,
+							"max" : 75
+						},
+						"guards" : [
+							{
+								"amount" : 9,
+								"type" : "wake-of-gods.level8units:darknessDragon"
+							}
+						],
+						"artifacts" : [
+							"@relic1",
+							"@relic2",
+							"@relic3",
+							"@relic4",
+							"@treasure1",
+							"@treasure2",
+							"@treasure3"
+						],
+						"resources" : {
+							"gold" : 40000
+						}
+					},
+					{
+						"mapDice" : 2,
+						"appearChance" : {
+							"min" : 50,
+							"max" : 75
+						},
+						"artifacts" : [
+							"@relic1",
+							"@relic2",
+							"@relic3",
+							"@relic4",
+							"@treasure1",
+							"@treasure2",
+							"@treasure3"
+						],
+						"heroExperience" : 20000
+					},
+					{
+						"mapDice" : 3,
+						"appearChance" : {
+							"min" : 75,
+							"max" : 100
+						},
+						"guards" : [
+							{
+								"amount" : 12,
+								"type" : "wake-of-gods.level8units:darknessDragon"
+							}
+						],
+						"artifacts" : [
+							"@relic1",
+							"@relic2",
+							"@relic3",
+							"@relic4",
+							"@relic5",
+							"@treasure1",
+							"@treasure2",
+							"@treasure3"
+						],
+						"resources" : {
+							"gold" : 50000
+						}
+					},
+					{
+						"mapDice" : 3,
+						"appearChance" : {
+							"min" : 75,
+							"max" : 100
+						},
+						"artifacts" : [
+							"@relic1",
+							"@relic2",
+							"@relic3",
+							"@relic4",
+							"@relic5",
+							"@treasure1",
+							"@treasure2",
+							"@treasure3"
+						],
+						"heroExperience" : 25000
+					}
+				]
+			}
+		}
+	}
 }

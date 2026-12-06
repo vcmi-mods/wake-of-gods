@@ -803,5 +803,17 @@
 	"mod.woggraphicfix.wf_messengersandemissaries.name": "Исправленные Вестники и Эмиссары",
 	"mod.woggraphicfix.wf_messengersandemissaries.description": "Новая графика для Мессенджеров и Эмиссаров.",
 	"mod.woggraphicfix.wf_stackartifacts.name": "Артефакты стека",
-	"mod.woggraphicfix.wf_stackartifacts.description": "Этот модуль включает функцию создания артефактов для стеков объектов от WoG"
+	"mod.woggraphicfix.wf_stackartifacts.description": "Этот модуль включает функцию создания артефактов для стеков объектов от WoG",
+	"mod.mapobjects.almshouse.name": "Объекты на карте",
+	"mod.mapobjects.arcanetower.name": "Объекты на карте",
+	"mod.mapobjects.artificer.name": "Объекты на карте",
+	"mod.mapobjects.battleacademy.name": "Объекты на карте",
+	"mod.mapobjects.junkmerchant.name": "Объекты на карте",
+	"mod.mapobjects.magicmushrooms.name": "Объекты на карте",
+	"mod.mapobjects.mirrorofthehomeway.name": "Объекты на карте",
+	"mod.mapobjects.palaceofdreams.name": "Объекты на карте",
+	"mod.mapobjects.potionfountains.name": "Объекты на карте",
+	"mod.mapobjects.schoolofwizardry.name": "Объекты на карте",
+	"mod.mapobjects.sphinxes.name": "Объекты на карте",
+	"mod.mapobjects.warmachinesonmap.name": "Боевые машины на карте"
 }

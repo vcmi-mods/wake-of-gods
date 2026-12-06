@@ -1,8 +1,8 @@
 {
-  "entries": {
-    "wog.wiki.messengers": {
-      "name": "wog.wiki.messengers.name",
-      "description": "wog.wiki.messengers.description"
-    }
-  }
+	"entries" : {
+		"wog.wiki.messengers" : {
+			"name" : "wog.wiki.messengers.name",
+			"description" : "wog.wiki.messengers.description"
+		}
+	}
 }

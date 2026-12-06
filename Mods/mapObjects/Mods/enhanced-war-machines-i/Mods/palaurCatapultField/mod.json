@@ -1,18 +1,18 @@
 {
-    "name": "Palaur – field Catapult",
-    "description": "Prevents cloning the temporary field catapult; siege machines unchanged.",
-    "version": "1.0.0",
-    "author": "WoG port project",
-    "modType": "Compatibility",
-    "depends": [
-        "wake-of-gods.mapobjects.enhanced-war-machines-i.catapultfield",
-        "exheroes"
-    ],
-    "spells": [
-        "config/spells.json"
-    ],
-    "polish": {
-        "name": "Palaur – katapulta polowa",
-        "description": "Blokuje klonowanie tymczasowej katapulty polowej, nie zmienia machin oblężniczych."
-    }
+	"name" : "Palaur – field Catapult",
+	"description" : "Prevents cloning the temporary field catapult; siege machines unchanged.",
+	"version" : "1.0.0",
+	"author" : "WoG port project",
+	"modType" : "Compatibility",
+	"depends" : [
+		"wake-of-gods.mapobjects.enhanced-war-machines-i.catapultfield",
+		"exheroes"
+	],
+	"spells" : [
+		"config/spells.json"
+	],
+	"polish" : {
+		"name" : "Palaur – katapulta polowa",
+		"description" : "Blokuje klonowanie tymczasowej katapulty polowej, nie zmienia machin oblężniczych."
+	}
 }

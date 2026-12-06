@@ -1,17 +1,17 @@
 {
-    "name": "H.P.P. Ammo Supply Compatibility",
-    "description": "H.P.P. Ammo Supply Compatibility for Ballista levels 1–5.",
-    "version": "1.0.0",
-    "author": "WoG port project",
-    "modType": "Compatibility",
-    "depends": [
-        "hirki-plus-patch.new ranged"
-    ],
-    "artifacts": [
-        "config/compatibility.json"
-    ],
-    "polish": {
-        "name": "Zgodność z H.P.P. – zaopatrzenie w amunicję",
-        "description": "Zgodność z H.P.P. – zaopatrzenie w amunicję – balisty poziomów 1–5."
-    }
+	"name" : "H.P.P. Ammo Supply Compatibility",
+	"description" : "H.P.P. Ammo Supply Compatibility for Ballista levels 1–5.",
+	"version" : "1.0.0",
+	"author" : "WoG port project",
+	"modType" : "Compatibility",
+	"depends" : [
+		"hirki-plus-patch.new ranged"
+	],
+	"artifacts" : [
+		"config/compatibility.json"
+	],
+	"polish" : {
+		"name" : "Zgodność z H.P.P. – zaopatrzenie w amunicję",
+		"description" : "Zgodność z H.P.P. – zaopatrzenie w amunicję – balisty poziomów 1–5."
+	}
 }

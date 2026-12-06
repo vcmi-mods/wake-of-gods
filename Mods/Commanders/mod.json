@@ -1,107 +1,107 @@
 {
-  "name": "Commanders",
-  "description": "This module enables commanders feature from WoG",
-  "modType": "Mechanics",
-  "author": "WoG Team",
-  "contact": "http://forum.vcmi.eu/index.php",
-  "version": "1.0",
-  "softDepends": [
-    "vcmi",
-    "wake-of-gods.artifacts"
-  ],
-  "chinese": {
-    "name": "指挥官",
-    "description": "这个模组启用WoG的指挥官功能",
-    "translations": [
-      "config/translations/chinese.json"
-    ]
-  },
-  "czech": {
-    "name": "Velitelé",
-    "description": "Tento modul aktivuje funkci velitelů",
-    "translations": [
-      "config/translations/czech.json"
-    ]
-  },
-  "creatures": [
-    "config/commanders/astralSpirit.json",
-    "config/commanders/brute.json",
-    "config/commanders/hierophant.json",
-    "config/commanders/ogreLeader.json",
-    "config/commanders/paladin.json",
-    "config/commanders/shaman.json",
-    "config/commanders/soulEater.json",
-    "config/commanders/succubus.json",
-    "config/commanders/templeGuardian.json",
-    "config/wiki.json"
-  ],
-  "objects": [
-    "config/commanderStones/stones.json"
-  ],
-  "heroClasses": [
-    "config/heroClasses_"
-  ],
-  "artifacts": [
-    "config/commanderArtifacts/axeOfSmashing.json",
-    "config/commanderArtifacts/bootsOfHaste.json",
-    "config/commanderArtifacts/bowOfSeeking.json",
-    "config/commanderArtifacts/dragonEyeRing.json",
-    "config/commanderArtifacts/hardenedShield.json",
-    "config/commanderArtifacts/helmOfImmortality.json",
-    "config/commanderArtifacts/mithrilMail.json",
-    "config/commanderArtifacts/pendantOfSorcery.json",
-    "config/commanderArtifacts/slavasRingOfPower.json",
-    "config/commanderArtifacts/swordOfSharpness.json"
-  ],
-  "settings": {
-    "modules": {
-      "commanders": true
-    }
-  },
-  "scripts": [
-    "config/commanderArtifacts/helmImmortality.json",
-    "config/commanders/combatAbilities.json"
-  ],
-  "translations": [
-    "config/translations/english.json"
-  ],
-  "polish": {
-    "name": "Dowódcy",
-    "description": "Ten moduł włącza funkcję dowódców z WoG",
-    "translations": [
-      "config/translations/polish.json"
-    ]
-  },
-  "portuguese": {
-    "name": "Comandantes",
-    "description": "Este módulo ativa a funcionalidade de comandantes do WoG",
-    "translations": [
-      "config/translations/portuguese.json"
-    ]
-  },
-  "russian": {
-    "name": "Командиры",
-    "description": "Этот сабмод позволяет использовать в бою Командиров",
-    "translations": [
-      "config/translations/russian.json"
-    ]
-  },
-  "japanese": {
-    "name": "指揮官",
-    "description": "このサブModを使用すると、戦闘中に指揮官を起用できるようになります",
-    "translations": [
-      "config/translations/japanese.json"
-    ]
-  },
-  "vietnamese": {
-    "name": "Chỉ huy",
-    "description": "Mô-đun này bật tính năng Chỉ huy của WoG.",
-    "translations": [
-      "config/translations/vietnamese.json"
-    ]
-  },
-  "ukrainian": {
-    "name": "Командири",
-    "description": "Цей модуль додає механіку Командирів із WoG."
-  }
+	"name" : "Commanders",
+	"description" : "This module enables commanders feature from WoG",
+	"modType" : "Mechanics",
+	"author" : "WoG Team",
+	"contact" : "http://forum.vcmi.eu/index.php",
+	"version" : "1.0",
+	"softDepends" : [
+		"vcmi",
+		"wake-of-gods.artifacts"
+	],
+	"chinese" : {
+		"name" : "指挥官",
+		"description" : "这个模组启用WoG的指挥官功能",
+		"translations" : [
+			"config/translations/chinese.json"
+		]
+	},
+	"czech" : {
+		"name" : "Velitelé",
+		"description" : "Tento modul aktivuje funkci velitelů",
+		"translations" : [
+			"config/translations/czech.json"
+		]
+	},
+	"creatures" : [
+		"config/commanders/astralSpirit.json",
+		"config/commanders/brute.json",
+		"config/commanders/hierophant.json",
+		"config/commanders/ogreLeader.json",
+		"config/commanders/paladin.json",
+		"config/commanders/shaman.json",
+		"config/commanders/soulEater.json",
+		"config/commanders/succubus.json",
+		"config/commanders/templeGuardian.json",
+		"config/wiki.json"
+	],
+	"objects" : [
+		"config/commanderStones/stones.json"
+	],
+	"heroClasses" : [
+		"config/heroClasses_"
+	],
+	"artifacts" : [
+		"config/commanderArtifacts/axeOfSmashing.json",
+		"config/commanderArtifacts/bootsOfHaste.json",
+		"config/commanderArtifacts/bowOfSeeking.json",
+		"config/commanderArtifacts/dragonEyeRing.json",
+		"config/commanderArtifacts/hardenedShield.json",
+		"config/commanderArtifacts/helmOfImmortality.json",
+		"config/commanderArtifacts/mithrilMail.json",
+		"config/commanderArtifacts/pendantOfSorcery.json",
+		"config/commanderArtifacts/slavasRingOfPower.json",
+		"config/commanderArtifacts/swordOfSharpness.json"
+	],
+	"settings" : {
+		"modules" : {
+			"commanders" : true
+		}
+	},
+	"scripts" : [
+		"config/commanderArtifacts/helmImmortality.json",
+		"config/commanders/combatAbilities.json"
+	],
+	"translations" : [
+		"config/translations/english.json"
+	],
+	"polish" : {
+		"name" : "Dowódcy",
+		"description" : "Ten moduł włącza funkcję dowódców z WoG",
+		"translations" : [
+			"config/translations/polish.json"
+		]
+	},
+	"portuguese" : {
+		"name" : "Comandantes",
+		"description" : "Este módulo ativa a funcionalidade de comandantes do WoG",
+		"translations" : [
+			"config/translations/portuguese.json"
+		]
+	},
+	"russian" : {
+		"name" : "Командиры",
+		"description" : "Этот сабмод позволяет использовать в бою Командиров",
+		"translations" : [
+			"config/translations/russian.json"
+		]
+	},
+	"japanese" : {
+		"name" : "指揮官",
+		"description" : "このサブModを使用すると、戦闘中に指揮官を起用できるようになります",
+		"translations" : [
+			"config/translations/japanese.json"
+		]
+	},
+	"vietnamese" : {
+		"name" : "Chỉ huy",
+		"description" : "Mô-đun này bật tính năng Chỉ huy của WoG.",
+		"translations" : [
+			"config/translations/vietnamese.json"
+		]
+	},
+	"ukrainian" : {
+		"name" : "Командири",
+		"description" : "Цей модуль додає механіку Командирів із WoG."
+	}
 }

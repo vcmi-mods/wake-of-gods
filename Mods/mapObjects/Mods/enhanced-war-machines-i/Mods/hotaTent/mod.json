@@ -1,21 +1,21 @@
 {
-    "name": "HotA First Aid Tent",
-    "description": "First Aid Tent compatibility patch.",
-    "version": "1.0.0",
-    "author": "WoG port project",
-    "modType": "Compatibility",
-    "depends": [
-        "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent",
-        "hota.gamebalance.skills.firstaid"
-    ],
-    "artifacts": [
-        "config/artifacts.json"
-    ],
-    "skills": [
-        "config/skills.json"
-    ],
-    "polish": {
-        "name": "Namiot – HotA",
-        "description": "Moduł zgodności namiotu medyka."
-    }
+	"name" : "HotA First Aid Tent",
+	"description" : "First Aid Tent compatibility patch.",
+	"version" : "1.0.0",
+	"author" : "WoG port project",
+	"modType" : "Compatibility",
+	"depends" : [
+		"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent",
+		"hota.gamebalance.skills.firstaid"
+	],
+	"artifacts" : [
+		"config/artifacts.json"
+	],
+	"skills" : [
+		"config/skills.json"
+	],
+	"polish" : {
+		"name" : "Namiot – HotA",
+		"description" : "Moduł zgodności namiotu medyka."
+	}
 }

@@ -1,8 +1,8 @@
 {
-  "entries": {
-    "wog.wiki.new-chest-i": {
-      "name": "wog.wiki.new-chest-i.name",
-      "description": "wog.wiki.new-chest-i.description"
-    }
-  }
+	"entries" : {
+		"wog.wiki.new-chest-i" : {
+			"name" : "wog.wiki.new-chest-i.name",
+			"description" : "wog.wiki.new-chest-i.description"
+		}
+	}
 }

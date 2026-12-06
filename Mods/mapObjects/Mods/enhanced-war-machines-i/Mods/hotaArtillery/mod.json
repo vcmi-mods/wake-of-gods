@@ -1,17 +1,17 @@
 {
-    "name": "HotA Artillery Compatibility",
-    "description": "Extends the existing Artillery damage-cap limiter to upgraded Ballistas; retains the active damage cap values.",
-    "version": "1.0.0",
-    "modType": "Compatibility",
-    "depends": [
-        "hota.gamebalance.skills.artillery"
-    ],
-    "skills": [
-        "config/compatibility.json"
-    ],
-    "polish": {
-        "name": "Zgodność z HotA – Artyleria",
-        "description": "Rozszerza istniejący limit otrzymywanych obrażeń na ulepszone balisty bez zmiany wartości limitu."
-    },
-    "author": "WoG port project"
+	"name" : "HotA Artillery Compatibility",
+	"description" : "Extends the existing Artillery damage-cap limiter to upgraded Ballistas; retains the active damage cap values.",
+	"version" : "1.0.0",
+	"modType" : "Compatibility",
+	"depends" : [
+		"hota.gamebalance.skills.artillery"
+	],
+	"skills" : [
+		"config/compatibility.json"
+	],
+	"polish" : {
+		"name" : "Zgodność z HotA – Artyleria",
+		"description" : "Rozszerza istniejący limit otrzymywanych obrażeń na ulepszone balisty bez zmiany wartości limitu."
+	},
+	"author" : "WoG port project"
 }

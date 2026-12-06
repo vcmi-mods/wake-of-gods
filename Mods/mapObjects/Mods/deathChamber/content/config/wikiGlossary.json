@@ -1,8 +1,8 @@
 {
-  "entries": {
-    "wog.wiki.deathchamber": {
-      "name": "wog.wiki.deathchamber.name",
-      "description": "wog.wiki.deathchamber.description"
-    }
-  }
+	"entries" : {
+		"wog.wiki.deathchamber" : {
+			"name" : "wog.wiki.deathchamber.name",
+			"description" : "wog.wiki.deathchamber.description"
+		}
+	}
 }

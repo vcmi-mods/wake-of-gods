@@ -1,17 +1,17 @@
 {
-    "name": "HotA Factory Ammo Cart",
-    "description": "Optional Ammo Cart compatibility patch.",
-    "version": "1.0.0",
-    "author": "WoG port project",
-    "modType": "Compatibility",
-    "depends": [
-        "hota.factory"
-    ],
-    "factions": [
-        "config/factions.json"
-    ],
-    "polish": {
-        "name": "Wóz – Fabryka HotA",
-        "description": "Opcjonalny moduł zgodności wozu z amunicją."
-    }
+	"name" : "HotA Factory Ammo Cart",
+	"description" : "Optional Ammo Cart compatibility patch.",
+	"version" : "1.0.0",
+	"author" : "WoG port project",
+	"modType" : "Compatibility",
+	"depends" : [
+		"hota.factory"
+	],
+	"factions" : [
+		"config/factions.json"
+	],
+	"polish" : {
+		"name" : "Wóz – Fabryka HotA",
+		"description" : "Opcjonalny moduł zgodności wozu z amunicją."
+	}
 }

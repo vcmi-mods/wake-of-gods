@@ -4,7 +4,7 @@
 			"selfBerserk" : {
 				"icon" : "bonuses/berserk3.png"
 			},
-			"lycanthropy": {
+			"lycanthropy" : {
 				"icon" : "bonuses/wolf.png"
 			}
 		}

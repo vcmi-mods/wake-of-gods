@@ -1,17 +1,17 @@
 {
-    "name": "Simple Game Balance Artillery Compatibility",
-    "description": "Preserves Simple Game Balance Artillery double-damage chance on upgraded Ballistas. Additional attacks already use the family limiter.",
-    "version": "1.0.0",
-    "modType": "Compatibility",
-    "depends": [
-        "ultimate-balance.skills-balance"
-    ],
-    "skills": [
-        "config/compatibility.json"
-    ],
-    "polish": {
-        "name": "Zgodność z Simple Game Balance – Artyleria",
-        "description": "Zachowuje szansę podwójnych obrażeń dla wszystkich poziomów balisty."
-    },
-    "author": "WoG port project"
+	"name" : "Simple Game Balance Artillery Compatibility",
+	"description" : "Preserves Simple Game Balance Artillery double-damage chance on upgraded Ballistas. Additional attacks already use the family limiter.",
+	"version" : "1.0.0",
+	"modType" : "Compatibility",
+	"depends" : [
+		"ultimate-balance.skills-balance"
+	],
+	"skills" : [
+		"config/compatibility.json"
+	],
+	"polish" : {
+		"name" : "Zgodność z Simple Game Balance – Artyleria",
+		"description" : "Zachowuje szansę podwójnych obrażeń dla wszystkich poziomów balisty."
+	},
+	"author" : "WoG port project"
 }

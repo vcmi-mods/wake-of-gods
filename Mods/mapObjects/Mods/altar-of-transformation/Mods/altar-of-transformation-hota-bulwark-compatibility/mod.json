@@ -1,18 +1,18 @@
 {
-  "name": "Altar of Transformation — HotA Bulwark Compatibility",
-  "description": "Source creatures only; no additional destination icons.",
-  "author": "VCMI / WoG adaptation",
-  "version": "0.4.1",
-  "modType": "Compatibility",
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "depends": [
-    "wake-of-gods.mapobjects.altar-of-transformation",
-    "wake-of-gods.creatures",
-    "hota.bulwark"
-  ],
-  "objects": [
-    "config/compatibility.json"
-  ]
+	"name" : "Altar of Transformation — HotA Bulwark Compatibility",
+	"description" : "Source creatures only; no additional destination icons.",
+	"author" : "VCMI / WoG adaptation",
+	"version" : "0.4.1",
+	"modType" : "Compatibility",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"depends" : [
+		"wake-of-gods.mapobjects.altar-of-transformation",
+		"wake-of-gods.creatures",
+		"hota.bulwark"
+	],
+	"objects" : [
+		"config/compatibility.json"
+	]
 }

@@ -1,19 +1,19 @@
 {
-  "name": "Berserker Flies",
-  "description": "Faithful port of WoG Script 46: Dragon Flies gain strike and return, block enemy retaliation and have a 25% chance to cast Berserk after attack.",
-  "version": "1.0.0",
-  "modType": "Mechanics",
-  "creatures": [
-    "config/flies.json"
-  ],
-  "translations": [
-    "config/english.json",
-    "config/translations/wikiEnglish.json"
-  ],
-  "polish": {
-    "translations": [
-      "config/polish.json"
-    ]
-  },
-  "author": "WoG original: Timothy Pulver; VCMI port"
+	"name" : "Berserker Flies",
+	"description" : "Faithful port of WoG Script 46: Dragon Flies gain strike and return, block enemy retaliation and have a 25% chance to cast Berserk after attack.",
+	"version" : "1.0.0",
+	"modType" : "Mechanics",
+	"creatures" : [
+		"config/flies.json"
+	],
+	"translations" : [
+		"config/english.json",
+		"config/translations/wikiEnglish.json"
+	],
+	"polish" : {
+		"translations" : [
+			"config/polish.json"
+		]
+	},
+	"author" : "WoG original: Timothy Pulver; VCMI port"
 }

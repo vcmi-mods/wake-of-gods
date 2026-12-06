@@ -1,17 +1,17 @@
 {
-    "name": "Ark-town – Ballista Compatibility",
-    "description": "Ark-town – Ballista Compatibility (levels 1–5).",
-    "version": "1.0.0",
-    "author": "WoG port project",
-    "modType": "Compatibility",
-    "depends": [
-        "ark-town"
-    ],
-    "polish": {
-        "name": "Zgodność z Ark-town – balista",
-        "description": "Zgodność z Ark-town – balista (poziomy 1–5)."
-    },
-    "factions": [
-        "config/compatibility.json"
-    ]
+	"name" : "Ark-town – Ballista Compatibility",
+	"description" : "Ark-town – Ballista Compatibility (levels 1–5).",
+	"version" : "1.0.0",
+	"author" : "WoG port project",
+	"modType" : "Compatibility",
+	"depends" : [
+		"ark-town"
+	],
+	"polish" : {
+		"name" : "Zgodność z Ark-town – balista",
+		"description" : "Zgodność z Ark-town – balista (poziomy 1–5)."
+	},
+	"factions" : [
+		"config/compatibility.json"
+	]
 }

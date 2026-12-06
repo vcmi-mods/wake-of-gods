@@ -1,49 +1,49 @@
 {
-  "name": "Alms House (Script 18)",
-  "description": "This module enables Alms House object.",
-  "modType": "Objects",
-  "author": "WoG Team",
-  "contact": "http://forum.vcmi.eu/index.php",
-  "version": "1.0.3",
-  "objects": [
-    "config/mapObjects/almsHouse.json"
-  ],
-  "chinese": {
-    "name": "地图物体",
-    "description": "这个模组启用新地图物体。"
-  },
-  "czech": {
-    "name": "Objekty na mapě",
-    "description": "Tento modul aktivuje nové objekty na mapě."
-  },
-  "polish": {
-    "name": "Dom jałmużny (Script 18)",
-    "description": "Dodaje dom jałmużny.",
-    "translations": [
-      "translations/polish.json"
-    ]
-  },
-  "portuguese": {
-    "name": "Objetos do Mapa",
-    "description": "Este módulo ativa novos objetos de mapa."
-  },
-  "russian": {
-    "name": "Объекты на карте",
-    "description": "Этот модуль позволяет создавать новые объекты на карте."
-  },
-  "ukrainian": {
-    "name": "Об’єкти мапи",
-    "description": "Цей модуль додає нові об’єкти мапи."
-  },
-  "vietnamese": {
-    "name": "Đối tượng bản đồ",
-    "description": "Mô-đun này bật các đối tượng mới trên bản đồ."
-  },
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "translations": [
-    "translations/english.json",
-    "config/translations/wikiEnglish.json"
-  ]
+	"name" : "Alms House (Script 18)",
+	"description" : "This module enables Alms House object.",
+	"modType" : "Objects",
+	"author" : "WoG Team",
+	"contact" : "http://forum.vcmi.eu/index.php",
+	"version" : "1.0.3",
+	"objects" : [
+		"config/mapObjects/almsHouse.json"
+	],
+	"chinese" : {
+		"name" : "地图物体",
+		"description" : "这个模组启用新地图物体。"
+	},
+	"czech" : {
+		"name" : "Objekty na mapě",
+		"description" : "Tento modul aktivuje nové objekty na mapě."
+	},
+	"polish" : {
+		"name" : "Dom jałmużny (Script 18)",
+		"description" : "Dodaje dom jałmużny.",
+		"translations" : [
+			"translations/polish.json"
+		]
+	},
+	"portuguese" : {
+		"name" : "Objetos do Mapa",
+		"description" : "Este módulo ativa novos objetos de mapa."
+	},
+	"russian" : {
+		"name" : "Объекты на карте",
+		"description" : "Этот модуль позволяет создавать новые объекты на карте."
+	},
+	"ukrainian" : {
+		"name" : "Об’єкти мапи",
+		"description" : "Цей модуль додає нові об’єкти мапи."
+	},
+	"vietnamese" : {
+		"name" : "Đối tượng bản đồ",
+		"description" : "Mô-đun này bật các đối tượng mới trên bản đồ."
+	},
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"translations" : [
+		"translations/english.json",
+		"config/translations/wikiEnglish.json"
+	]
 }

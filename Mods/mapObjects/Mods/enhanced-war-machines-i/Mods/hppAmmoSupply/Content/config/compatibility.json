@@ -1,15 +1,15 @@
 {
-    "hirki-plus-patch.new ranged:hirkyAmmoCartArtifact": {
-        "bonuses": {
-            "hirkyAmmoSupply_ballista": {
-                "limiters": [
-                    {
-                        "type": "CREATURE_TYPE_LIMITER",
-                        "creature": "core:ballista",
-                        "includeUpgrades": true
-                    }
-                ]
-            }
-        }
-    }
+	"hirki-plus-patch.new ranged:hirkyAmmoCartArtifact" : {
+		"bonuses" : {
+			"hirkyAmmoSupply_ballista" : {
+				"limiters" : [
+					{
+						"type" : "CREATURE_TYPE_LIMITER",
+						"creature" : "core:ballista",
+						"includeUpgrades" : true
+					}
+				]
+			}
+		}
+	}
 }

@@ -1,8 +1,8 @@
 {
-  "entries": {
-    "wog.wiki.palaceofdreams": {
-      "name": "wog.wiki.palaceofdreams.name",
-      "description": "wog.wiki.palaceofdreams.description"
-    }
-  }
+	"entries" : {
+		"wog.wiki.palaceofdreams" : {
+			"name" : "wog.wiki.palaceofdreams.name",
+			"description" : "wog.wiki.palaceofdreams.description"
+		}
+	}
 }

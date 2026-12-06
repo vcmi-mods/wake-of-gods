@@ -1,35 +1,35 @@
 {
-	"core:crypt": {
-		"types": {
-			"crypt": {
-				"templates": {
-					"swamp": {
-						"animation": "creatureBanks/AVXgysw0",
-						"visitableFrom": [
+	"core:crypt" : {
+		"types" : {
+			"crypt" : {
+				"templates" : {
+					"swamp" : {
+						"animation" : "creatureBanks/AVXgysw0",
+						"visitableFrom" : [
 							"---",
 							"-+-",
 							"+++"
 						],
-						"mask": [
+						"mask" : [
 							"VVV",
 							"BAB"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"swamp"
 						]
 					},
-					"lava": {
-						"animation": "creatureBanks/AVXgynl0",
-						"visitableFrom": [
+					"lava" : {
+						"animation" : "creatureBanks/AVXgynl0",
+						"visitableFrom" : [
 							"---",
 							"-+-",
 							"+++"
 						],
-						"mask": [
+						"mask" : [
 							"VVV",
 							"BAB"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"lava"
 						]
 					}

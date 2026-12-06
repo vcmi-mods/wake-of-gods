@@ -1,8 +1,8 @@
 {
-  "entries": {
-    "wog.wiki.level8": {
-      "name": "wog.wiki.level8.name",
-      "description": "wog.wiki.level8.description"
-    }
-  }
+	"entries" : {
+		"wog.wiki.level8" : {
+			"name" : "wog.wiki.level8.name",
+			"description" : "wog.wiki.level8.description"
+		}
+	}
 }

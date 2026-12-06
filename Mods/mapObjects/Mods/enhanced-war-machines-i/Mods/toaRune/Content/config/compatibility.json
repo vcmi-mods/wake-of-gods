@@ -1,54 +1,54 @@
 {
-    "tears-of-ashan:runeOfThunderclap": {
-        "levels": {
-            "base": {
-                "battleEffects": {
-                    "thunderBonus": {
-                        "bonus": {
-                            "ewmwarMachineBonus012": {
-                                "type": "BONUS_DAMAGE_CHANCE",
-                                "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2",
-                                "val": 100
-                            },
-                            "ewmwarMachineStrength012": {
-                                "type": "BONUS_DAMAGE_PERCENTAGE",
-                                "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2",
-                                "val": 100
-                            },
-                            "ewmwarMachineBonus013": {
-                                "type": "BONUS_DAMAGE_CHANCE",
-                                "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3",
-                                "val": 100
-                            },
-                            "ewmwarMachineStrength013": {
-                                "type": "BONUS_DAMAGE_PERCENTAGE",
-                                "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3",
-                                "val": 100
-                            },
-                            "ewmwarMachineBonus014": {
-                                "type": "BONUS_DAMAGE_CHANCE",
-                                "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4",
-                                "val": 100
-                            },
-                            "ewmwarMachineStrength014": {
-                                "type": "BONUS_DAMAGE_PERCENTAGE",
-                                "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4",
-                                "val": 100
-                            },
-                            "ewmwarMachineBonus015": {
-                                "type": "BONUS_DAMAGE_CHANCE",
-                                "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5",
-                                "val": 100
-                            },
-                            "ewmwarMachineStrength015": {
-                                "type": "BONUS_DAMAGE_PERCENTAGE",
-                                "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5",
-                                "val": 100
-                            }
-                        }
-                    }
-                }
-            }
-        }
-    }
+	"tears-of-ashan:runeOfThunderclap" : {
+		"levels" : {
+			"base" : {
+				"battleEffects" : {
+					"thunderBonus" : {
+						"bonus" : {
+							"ewmwarMachineBonus012" : {
+								"type" : "BONUS_DAMAGE_CHANCE",
+								"subtype" : "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2",
+								"val" : 100
+							},
+							"ewmwarMachineStrength012" : {
+								"type" : "BONUS_DAMAGE_PERCENTAGE",
+								"subtype" : "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2",
+								"val" : 100
+							},
+							"ewmwarMachineBonus013" : {
+								"type" : "BONUS_DAMAGE_CHANCE",
+								"subtype" : "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3",
+								"val" : 100
+							},
+							"ewmwarMachineStrength013" : {
+								"type" : "BONUS_DAMAGE_PERCENTAGE",
+								"subtype" : "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3",
+								"val" : 100
+							},
+							"ewmwarMachineBonus014" : {
+								"type" : "BONUS_DAMAGE_CHANCE",
+								"subtype" : "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4",
+								"val" : 100
+							},
+							"ewmwarMachineStrength014" : {
+								"type" : "BONUS_DAMAGE_PERCENTAGE",
+								"subtype" : "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4",
+								"val" : 100
+							},
+							"ewmwarMachineBonus015" : {
+								"type" : "BONUS_DAMAGE_CHANCE",
+								"subtype" : "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5",
+								"val" : 100
+							},
+							"ewmwarMachineStrength015" : {
+								"type" : "BONUS_DAMAGE_PERCENTAGE",
+								"subtype" : "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5",
+								"val" : 100
+							}
+						}
+					}
+				}
+			}
+		}
+	}
 }

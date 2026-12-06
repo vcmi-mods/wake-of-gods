@@ -1,17 +1,17 @@
 {
-    "name": "An’s Expansion – Warfare Compatibility",
-    "description": "An’s Expansion – Warfare Compatibility for Ballista levels 1–5.",
-    "version": "1.0.0",
-    "modType": "Compatibility",
-    "depends": [
-        "an-expansion.skills.warfare"
-    ],
-    "skills": [
-        "config/compatibility.json"
-    ],
-    "polish": {
-        "name": "Zgodność z An’s Expansion – Warfare",
-        "description": "Zgodność z An’s Expansion – Warfare – balisty poziomów 1–5."
-    },
-    "author": "WoG port project"
+	"name" : "An’s Expansion – Warfare Compatibility",
+	"description" : "An’s Expansion – Warfare Compatibility for Ballista levels 1–5.",
+	"version" : "1.0.0",
+	"modType" : "Compatibility",
+	"depends" : [
+		"an-expansion.skills.warfare"
+	],
+	"skills" : [
+		"config/compatibility.json"
+	],
+	"polish" : {
+		"name" : "Zgodność z An’s Expansion – Warfare",
+		"description" : "Zgodność z An’s Expansion – Warfare – balisty poziomów 1–5."
+	},
+	"author" : "WoG port project"
 }

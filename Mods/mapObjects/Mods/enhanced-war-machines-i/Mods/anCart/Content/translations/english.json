@@ -1,7 +1,0 @@
-{
-    "artifact.wake-of-gods.mapobjects.enhanced-war-machines-i.cartLevel2.description": "{Level 2 Ammo Cart}\n\nReplenishes ammunition after ranged attacks where supported. Has {210} Hit Points. Grants {6} extra spell points at battle start. Also preserves the level-scaled speed bonus and reduces allied spell cost by 1.",
-    "artifact.wake-of-gods.mapobjects.enhanced-war-machines-i.cartLevel3.description": "{Level 3 Ammo Cart}\n\nReplenishes ammunition after ranged attacks where supported. Has {220} Hit Points. Grants {9} extra spell points at battle start. Also preserves the level-scaled speed bonus and reduces allied spell cost by 1.",
-    "artifact.wake-of-gods.mapobjects.enhanced-war-machines-i.cartLevel4.description": "{Level 4 Ammo Cart}\n\nReplenishes ammunition after ranged attacks where supported. Has {230} Hit Points. Grants {12} extra spell points at battle start. Also preserves the level-scaled speed bonus and reduces allied spell cost by 1.",
-    "artifact.wake-of-gods.mapobjects.enhanced-war-machines-i.cartLevel5.description": "{Level 5 Ammo Cart}\n\nReplenishes ammunition after ranged attacks where supported. Has {240} Hit Points. Grants {15} extra spell points at battle start. Also preserves the level-scaled speed bonus and reduces allied spell cost by 1.",
-    "artifact.core.ammoCart.description": "{Ammo Cart}\n\nThe Ammo Cart ensures that your ranged troops do not run out of ammunition. Grants {3} extra spell points at battle start. Also preserves the level-scaled speed bonus and reduces allied spell cost by 1."
-}

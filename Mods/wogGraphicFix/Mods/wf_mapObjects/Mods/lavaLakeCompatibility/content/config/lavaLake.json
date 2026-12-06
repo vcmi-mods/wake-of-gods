@@ -1,7 +1,7 @@
 {
-	"wake-of-gods.woggraphicfix.wf_mapobjects:wgfWaterLakeOnLava": {
-		"templates": {
-			"insert@1": "zdec0013"
+	"wake-of-gods.woggraphicfix.wf_mapobjects:wgfWaterLakeOnLava" : {
+		"templates" : {
+			"insert@1" : "zdec0013"
 		}
 	}
 }

@@ -1,14 +1,14 @@
 {
-  "stackExperienceFear": {
-    "implements": "battleEvent",
-    "script": "combat/stackExperienceFear",
-    "patches": [],
-    "priority": 0,
-    "schema": {
-      "type": "object",
-      "properties": {},
-      "additionalProperties": false
-    },
-    "description": "{Fear} Living enemies may skip their turns."
-  }
+	"stackExperienceFear" : {
+		"implements" : "battleEvent",
+		"script" : "combat/stackExperienceFear",
+		"patches" : [],
+		"priority" : 0,
+		"schema" : {
+			"type" : "object",
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : "{Fear} Living enemies may skip their turns."
+	}
 }

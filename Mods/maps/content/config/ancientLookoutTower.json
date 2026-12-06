@@ -1,51 +1,51 @@
 {
-  "ancientLookoutTower": {
-    "name": "Ancient Lookout Tower",
-    "handler": "configurable",
-    "types": {
-      "ancientLookoutTower": {
-        "name": "Ancient Lookout Tower",
-        "description": "(Reveals the surrounding area)",
-        "aiValue": 750,
-        "templates": {
-          "ancientLookoutTower": {
-            "animation": "mapObjects/zobj007",
-            "mask": [
-              "VVVVVVVV",
-              "VVVVVVVV",
-              "VVVVVVVV",
-              "VVVVVVVV",
-              "VVVVVVVV",
-              "VVVVVVAV"
-            ],
-            "visitableFrom": [
-              "---",
-              "+-+",
-              "+++"
-            ]
-          }
-        },
-        "rmg": {
-          "value": 750,
-          "zoneLimit": 0,
-          "mapLimit": 0,
-          "rarity": 0
-        },
-        "visitMode": "unlimited",
-        "selectMode": "selectFirst",
-        "rewards": [
-          {
-            "message": "After climbing to the top of the tower, a marvelous view opened before you!",
-            "revealTiles": {
-              "radius": 15,
-              "surface": 1,
-              "subterra": 1,
-              "water": 1,
-              "rock": 1
-            }
-          }
-        ]
-      }
-    }
-  }
+	"ancientLookoutTower" : {
+		"name" : "Ancient Lookout Tower",
+		"handler" : "configurable",
+		"types" : {
+			"ancientLookoutTower" : {
+				"name" : "Ancient Lookout Tower",
+				"description" : "(Reveals the surrounding area)",
+				"aiValue" : 750,
+				"templates" : {
+					"ancientLookoutTower" : {
+						"animation" : "mapObjects/zobj007",
+						"mask" : [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVAV"
+						],
+						"visitableFrom" : [
+							"---",
+							"+-+",
+							"+++"
+						]
+					}
+				},
+				"rmg" : {
+					"value" : 750,
+					"zoneLimit" : 0,
+					"mapLimit" : 0,
+					"rarity" : 0
+				},
+				"visitMode" : "unlimited",
+				"selectMode" : "selectFirst",
+				"rewards" : [
+					{
+						"message" : "After climbing to the top of the tower, a marvelous view opened before you!",
+						"revealTiles" : {
+							"radius" : 15,
+							"surface" : 1,
+							"subterra" : 1,
+							"water" : 1,
+							"rock" : 1
+						}
+					}
+				]
+			}
+		}
+	}
 }

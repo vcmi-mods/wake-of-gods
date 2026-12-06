@@ -1,8 +1,8 @@
 {
-  "entries": {
-    "wog.wiki.enhanced-war-machines-i": {
-      "name": "wog.wiki.enhanced-war-machines-i.name",
-      "description": "wog.wiki.enhanced-war-machines-i.description"
-    }
-  }
+	"entries" : {
+		"wog.wiki.enhanced-war-machines-i" : {
+			"name" : "wog.wiki.enhanced-war-machines-i.name",
+			"description" : "wog.wiki.enhanced-war-machines-i.description"
+		}
+	}
 }

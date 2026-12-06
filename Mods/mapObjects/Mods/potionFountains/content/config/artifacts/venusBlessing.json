@@ -1,39 +1,39 @@
 {
-  "venusBlessing": {
-    "type": [
-      "HERO"
-    ],
-    "slot": "MISC",
-    "class": "SPECIAL",
-    "value": 5500,
-    "text": {
-      "name": "Venus's Blessing",
-      "description": "{Venus's Blessing}\n\nWith this potion equipped, you have maximum Morale and Luck.\n\nOne dose is used after each battle in which the flask is equipped. Keep it in your backpack to save doses. The empty flask vanishes. Return to its fountain to obtain a full flask of three doses.",
-      "event": ""
-    },
-    "graphics": {
-      "image": "artifacts/venusBlessing.png",
-      "scenarioBonus": "artifacts/null.png",
-      "map": "artifacts/null.def"
-    },
-    "charged": {
-      "usageType": "BATTLE",
-      "removeOnDepletion": true,
-      "startingCharges": 3
-    },
-    "bonuses": {
-      "luck": {
-        "type": "LUCK",
-        "val": 3,
-        "valueType": "AT_LEAST",
-        "stacking": "wogPotion.venusBlessing"
-      },
-      "morale": {
-        "type": "MORALE",
-        "val": 3,
-        "valueType": "AT_LEAST",
-        "stacking": "wogPotion.venusBlessing"
-      }
-    }
-  }
+	"venusBlessing" : {
+		"type" : [
+			"HERO"
+		],
+		"slot" : "MISC",
+		"class" : "SPECIAL",
+		"value" : 5500,
+		"text" : {
+			"name" : "Venus's Blessing",
+			"description" : "{Venus's Blessing}\n\nWith this potion equipped, you have maximum Morale and Luck.\n\nOne dose is used after each battle in which the flask is equipped. Keep it in your backpack to save doses. The empty flask vanishes. Return to its fountain to obtain a full flask of three doses.",
+			"event" : ""
+		},
+		"graphics" : {
+			"image" : "artifacts/venusBlessing.png",
+			"scenarioBonus" : "artifacts/null.png",
+			"map" : "artifacts/null.def"
+		},
+		"charged" : {
+			"usageType" : "BATTLE",
+			"removeOnDepletion" : true,
+			"startingCharges" : 3
+		},
+		"bonuses" : {
+			"luck" : {
+				"type" : "LUCK",
+				"val" : 3,
+				"valueType" : "AT_LEAST",
+				"stacking" : "wogPotion.venusBlessing"
+			},
+			"morale" : {
+				"type" : "MORALE",
+				"val" : 3,
+				"valueType" : "AT_LEAST",
+				"stacking" : "wogPotion.venusBlessing"
+			}
+		}
+	}
 }

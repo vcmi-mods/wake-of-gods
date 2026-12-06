@@ -1,137 +1,137 @@
 {
-  "wake-of-gods.mapobjects.battleacademy:battleAcademy": {
-    "types": {
-      "battleAcademy": {
-        "rewards": {
-          "appendItems": [
-            {
-              "appearChance": {
-                "dice": 15,
-                "min": 0,
-                "max": 20
-              },
-              "limiter": {
-                "resources": {
-                  "gold": 15000
-                }
-              },
-              "artifacts": [
-                "axeOfSmashing"
-              ],
-              "resources": {
-                "gold": -15000
-              },
-              "message": "{Battle Academy}\n\n\"So you want to buy an artifact, eh? I have one here, actually. It's called the %s, and it will be yours for the measly sum of 15,000 gold. Do you want it?\"",
-              "bonuses": [
-                {
-                  "type": "NONE",
-                  "duration": "ONE_DAY"
-                }
-              ]
-            },
-            {
-              "appearChance": {
-                "dice": 15,
-                "min": 20,
-                "max": 40
-              },
-              "limiter": {
-                "resources": {
-                  "gold": 15000
-                }
-              },
-              "artifacts": [
-                "mithrilMail"
-              ],
-              "resources": {
-                "gold": -15000
-              },
-              "message": "{Battle Academy}\n\n\"So you want to buy an artifact, eh? I have one here, actually. It's called the %s, and it will be yours for the measly sum of 15,000 gold. Do you want it?\"",
-              "bonuses": [
-                {
-                  "type": "NONE",
-                  "duration": "ONE_DAY"
-                }
-              ]
-            },
-            {
-              "appearChance": {
-                "dice": 15,
-                "min": 40,
-                "max": 60
-              },
-              "limiter": {
-                "resources": {
-                  "gold": 15000
-                }
-              },
-              "artifacts": [
-                "swordOfSharpness"
-              ],
-              "resources": {
-                "gold": -15000
-              },
-              "message": "{Battle Academy}\n\n\"So you want to buy an artifact, eh? I have one here, actually. It's called the %s, and it will be yours for the measly sum of 15,000 gold. Do you want it?\"",
-              "bonuses": [
-                {
-                  "type": "NONE",
-                  "duration": "ONE_DAY"
-                }
-              ]
-            },
-            {
-              "appearChance": {
-                "dice": 15,
-                "min": 60,
-                "max": 80
-              },
-              "limiter": {
-                "resources": {
-                  "gold": 15000
-                }
-              },
-              "artifacts": [
-                "bowOfSeeking"
-              ],
-              "resources": {
-                "gold": -15000
-              },
-              "message": "{Battle Academy}\n\n\"So you want to buy an artifact, eh? I have one here, actually. It's called the %s, and it will be yours for the measly sum of 15,000 gold. Do you want it?\"",
-              "bonuses": [
-                {
-                  "type": "NONE",
-                  "duration": "ONE_DAY"
-                }
-              ]
-            },
-            {
-              "appearChance": {
-                "dice": 15,
-                "min": 80,
-                "max": 100
-              },
-              "limiter": {
-                "resources": {
-                  "gold": 15000
-                }
-              },
-              "artifacts": [
-                "hardenedShield"
-              ],
-              "resources": {
-                "gold": -15000
-              },
-              "message": "{Battle Academy}\n\n\"So you want to buy an artifact, eh? I have one here, actually. It's called the %s, and it will be yours for the measly sum of 15,000 gold. Do you want it?\"",
-              "bonuses": [
-                {
-                  "type": "NONE",
-                  "duration": "ONE_DAY"
-                }
-              ]
-            }
-          ]
-        }
-      }
-    }
-  }
+	"wake-of-gods.mapobjects.battleacademy:battleAcademy" : {
+		"types" : {
+			"battleAcademy" : {
+				"rewards" : {
+					"appendItems" : [
+						{
+							"appearChance" : {
+								"dice" : 15,
+								"min" : 0,
+								"max" : 20
+							},
+							"limiter" : {
+								"resources" : {
+									"gold" : 15000
+								}
+							},
+							"artifacts" : [
+								"axeOfSmashing"
+							],
+							"resources" : {
+								"gold" : -15000
+							},
+							"message" : "{Battle Academy}\n\n\"So you want to buy an artifact, eh? I have one here, actually. It's called the %s, and it will be yours for the measly sum of 15,000 gold. Do you want it?\"",
+							"bonuses" : [
+								{
+									"type" : "NONE",
+									"duration" : "ONE_DAY"
+								}
+							]
+						},
+						{
+							"appearChance" : {
+								"dice" : 15,
+								"min" : 20,
+								"max" : 40
+							},
+							"limiter" : {
+								"resources" : {
+									"gold" : 15000
+								}
+							},
+							"artifacts" : [
+								"mithrilMail"
+							],
+							"resources" : {
+								"gold" : -15000
+							},
+							"message" : "{Battle Academy}\n\n\"So you want to buy an artifact, eh? I have one here, actually. It's called the %s, and it will be yours for the measly sum of 15,000 gold. Do you want it?\"",
+							"bonuses" : [
+								{
+									"type" : "NONE",
+									"duration" : "ONE_DAY"
+								}
+							]
+						},
+						{
+							"appearChance" : {
+								"dice" : 15,
+								"min" : 40,
+								"max" : 60
+							},
+							"limiter" : {
+								"resources" : {
+									"gold" : 15000
+								}
+							},
+							"artifacts" : [
+								"swordOfSharpness"
+							],
+							"resources" : {
+								"gold" : -15000
+							},
+							"message" : "{Battle Academy}\n\n\"So you want to buy an artifact, eh? I have one here, actually. It's called the %s, and it will be yours for the measly sum of 15,000 gold. Do you want it?\"",
+							"bonuses" : [
+								{
+									"type" : "NONE",
+									"duration" : "ONE_DAY"
+								}
+							]
+						},
+						{
+							"appearChance" : {
+								"dice" : 15,
+								"min" : 60,
+								"max" : 80
+							},
+							"limiter" : {
+								"resources" : {
+									"gold" : 15000
+								}
+							},
+							"artifacts" : [
+								"bowOfSeeking"
+							],
+							"resources" : {
+								"gold" : -15000
+							},
+							"message" : "{Battle Academy}\n\n\"So you want to buy an artifact, eh? I have one here, actually. It's called the %s, and it will be yours for the measly sum of 15,000 gold. Do you want it?\"",
+							"bonuses" : [
+								{
+									"type" : "NONE",
+									"duration" : "ONE_DAY"
+								}
+							]
+						},
+						{
+							"appearChance" : {
+								"dice" : 15,
+								"min" : 80,
+								"max" : 100
+							},
+							"limiter" : {
+								"resources" : {
+									"gold" : 15000
+								}
+							},
+							"artifacts" : [
+								"hardenedShield"
+							],
+							"resources" : {
+								"gold" : -15000
+							},
+							"message" : "{Battle Academy}\n\n\"So you want to buy an artifact, eh? I have one here, actually. It's called the %s, and it will be yours for the measly sum of 15,000 gold. Do you want it?\"",
+							"bonuses" : [
+								{
+									"type" : "NONE",
+									"duration" : "ONE_DAY"
+								}
+							]
+						}
+					]
+				}
+			}
+		}
+	}
 }

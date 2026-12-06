@@ -1,28 +1,28 @@
 {
-  "commanderBlock": {
-    "implements": "battleEvent",
-    "script": "combat/commanderBlock",
-    "priority": 500,
-    "patches": [],
-    "schema": {
-      "properties": {},
-      "additionalProperties": false
-    },
-    "description": "{Block}\nHas a ${val}% chance to completely block a physical attack."
-  },
-  "core:damageCalculator": {
-    "patches": {
-      "append": "damage/commanderBlockCap"
-    }
-  },
-  "core:timed": {
-    "patches": {
-      "append": "spells/commanderParalyze"
-    }
-  },
-  "core:deathStare": {
-    "patches": {
-      "append": "combat/commanderDeathStareFidelity"
-    }
-  }
+	"commanderBlock" : {
+		"implements" : "battleEvent",
+		"script" : "combat/commanderBlock",
+		"priority" : 500,
+		"patches" : [],
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : "{Block}\nHas a ${val}% chance to completely block a physical attack."
+	},
+	"core:damageCalculator" : {
+		"patches" : {
+			"append" : "damage/commanderBlockCap"
+		}
+	},
+	"core:timed" : {
+		"patches" : {
+			"append" : "spells/commanderParalyze"
+		}
+	},
+	"core:deathStare" : {
+		"patches" : {
+			"append" : "combat/commanderDeathStareFidelity"
+		}
+	}
 }

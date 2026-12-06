@@ -1,263 +1,263 @@
 {
-    "fieldCatapult1": {
-        "name": {
-            "singular": "Catapult",
-            "plural": "Catapults"
-        },
-        "special": true,
-        "excludeFromRandomization": true,
-        "level": 0,
-        "faction": "core:neutral",
-        "doubleWide": true,
-        "speed": 0,
-        "attack": 7,
-        "defense": 4,
-        "damage": {
-            "min": 2,
-            "max": 4
-        },
-        "fightValue": 200,
-        "aiValue": 200,
-        "growth": 0,
-        "cost": {
-            "gold": 0
-        },
-        "abilities": {
-            "siegeWeapon": {
-                "type": "SIEGE_WEAPON"
-            },
-            "ewmShotLimit": {
-                "type": "BATTLE_EVENT_TRIGGER",
-                "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i.catapultfield:fieldShotLimit",
-                "val": 2,
-                "hidden": true
-            },
-            "ewmSplash": {
-                "type": "SPELL_LIKE_ATTACK",
-                "subtype": "core:fireballAbility"
-            },
-            "ewmNoClone": {
-                "type": "SPELL_IMMUNITY",
-                "subtype": "core:clone"
-            }
-        },
-        "graphics": {
-            "animation": "SMCATA.DEF",
-            "missile": {
-                "projectile": "SMCATX.DEF",
-                "offset": {
-                    "upperX": 69,
-                    "upperY": -119,
-                    "middleX": 69,
-                    "middleY": -119,
-                    "lowerX": 69,
-                    "lowerY": -119
-                },
-                "frameAngles": [
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0
-                ],
-                "attackClimaxFrame": 4
-            },
-            "timeBetweenFidgets": 1,
-            "animationTime": {
-                "walk": 1,
-                "attack": 1,
-                "idle": 10
-            },
-            "iconSmall": "CPRSMALL.DEF:0:147",
-            "iconLarge": "TWCRPORT.DEF:0:147"
-        },
-        "sound": {
-            "killed": "CATAKILL.wav",
-            "shoot": "CATASHOT.wav",
-            "wince": "CATAWNCE.wav"
-        },
-        "hitPoints": 550,
-        "shots": 2
-    },
-    "fieldCatapult2": {
-        "name": {
-            "singular": "Catapult",
-            "plural": "Catapults"
-        },
-        "special": true,
-        "excludeFromRandomization": true,
-        "level": 0,
-        "faction": "core:neutral",
-        "doubleWide": true,
-        "speed": 0,
-        "attack": 7,
-        "defense": 4,
-        "damage": {
-            "min": 2,
-            "max": 4
-        },
-        "fightValue": 200,
-        "aiValue": 200,
-        "growth": 0,
-        "cost": {
-            "gold": 0
-        },
-        "abilities": {
-            "siegeWeapon": {
-                "type": "SIEGE_WEAPON"
-            },
-            "ewmShotLimit": {
-                "type": "BATTLE_EVENT_TRIGGER",
-                "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i.catapultfield:fieldShotLimit",
-                "val": 4,
-                "hidden": true
-            },
-            "ewmSplash": {
-                "type": "SPELL_LIKE_ATTACK",
-                "subtype": "core:fireballAbility"
-            },
-            "ewmNoClone": {
-                "type": "SPELL_IMMUNITY",
-                "subtype": "core:clone"
-            }
-        },
-        "graphics": {
-            "animation": "SMCATA.DEF",
-            "missile": {
-                "projectile": "SMCATX.DEF",
-                "offset": {
-                    "upperX": 69,
-                    "upperY": -119,
-                    "middleX": 69,
-                    "middleY": -119,
-                    "lowerX": 69,
-                    "lowerY": -119
-                },
-                "frameAngles": [
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0
-                ],
-                "attackClimaxFrame": 4
-            },
-            "timeBetweenFidgets": 1,
-            "animationTime": {
-                "walk": 1,
-                "attack": 1,
-                "idle": 10
-            },
-            "iconSmall": "CPRSMALL.DEF:0:147",
-            "iconLarge": "TWCRPORT.DEF:0:147"
-        },
-        "sound": {
-            "killed": "CATAKILL.wav",
-            "shoot": "CATASHOT.wav",
-            "wince": "CATAWNCE.wav"
-        },
-        "hitPoints": 700,
-        "shots": 4
-    },
-    "fieldCatapult3": {
-        "name": {
-            "singular": "Catapult",
-            "plural": "Catapults"
-        },
-        "special": true,
-        "excludeFromRandomization": true,
-        "level": 0,
-        "faction": "core:neutral",
-        "doubleWide": true,
-        "speed": 0,
-        "attack": 7,
-        "defense": 4,
-        "damage": {
-            "min": 2,
-            "max": 4
-        },
-        "fightValue": 200,
-        "aiValue": 200,
-        "growth": 0,
-        "cost": {
-            "gold": 0
-        },
-        "abilities": {
-            "siegeWeapon": {
-                "type": "SIEGE_WEAPON"
-            },
-            "ewmShotLimit": {
-                "type": "BATTLE_EVENT_TRIGGER",
-                "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i.catapultfield:fieldShotLimit",
-                "val": 8,
-                "hidden": true
-            },
-            "ewmSplash": {
-                "type": "SPELL_LIKE_ATTACK",
-                "subtype": "core:fireballAbility"
-            },
-            "ewmNoClone": {
-                "type": "SPELL_IMMUNITY",
-                "subtype": "core:clone"
-            }
-        },
-        "graphics": {
-            "animation": "SMCATA.DEF",
-            "missile": {
-                "projectile": "SMCATX.DEF",
-                "offset": {
-                    "upperX": 69,
-                    "upperY": -119,
-                    "middleX": 69,
-                    "middleY": -119,
-                    "lowerX": 69,
-                    "lowerY": -119
-                },
-                "frameAngles": [
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0
-                ],
-                "attackClimaxFrame": 4
-            },
-            "timeBetweenFidgets": 1,
-            "animationTime": {
-                "walk": 1,
-                "attack": 1,
-                "idle": 10
-            },
-            "iconSmall": "CPRSMALL.DEF:0:147",
-            "iconLarge": "TWCRPORT.DEF:0:147"
-        },
-        "sound": {
-            "killed": "CATAKILL.wav",
-            "shoot": "CATASHOT.wav",
-            "wince": "CATAWNCE.wav"
-        },
-        "hitPoints": 950,
-        "shots": 8
-    }
+	"fieldCatapult1" : {
+		"name" : {
+			"singular" : "Catapult",
+			"plural" : "Catapults"
+		},
+		"special" : true,
+		"excludeFromRandomization" : true,
+		"level" : 0,
+		"faction" : "core:neutral",
+		"doubleWide" : true,
+		"speed" : 0,
+		"attack" : 7,
+		"defense" : 4,
+		"damage" : {
+			"min" : 2,
+			"max" : 4
+		},
+		"fightValue" : 200,
+		"aiValue" : 200,
+		"growth" : 0,
+		"cost" : {
+			"gold" : 0
+		},
+		"abilities" : {
+			"siegeWeapon" : {
+				"type" : "SIEGE_WEAPON"
+			},
+			"ewmShotLimit" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "wake-of-gods.mapobjects.enhanced-war-machines-i.catapultfield:fieldShotLimit",
+				"val" : 2,
+				"hidden" : true
+			},
+			"ewmSplash" : {
+				"type" : "SPELL_LIKE_ATTACK",
+				"subtype" : "core:fireballAbility"
+			},
+			"ewmNoClone" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:clone"
+			}
+		},
+		"graphics" : {
+			"animation" : "SMCATA.DEF",
+			"missile" : {
+				"projectile" : "SMCATX.DEF",
+				"offset" : {
+					"upperX" : 69,
+					"upperY" : -119,
+					"middleX" : 69,
+					"middleY" : -119,
+					"lowerX" : 69,
+					"lowerY" : -119
+				},
+				"frameAngles" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0
+				],
+				"attackClimaxFrame" : 4
+			},
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1,
+				"attack" : 1,
+				"idle" : 10
+			},
+			"iconSmall" : "CPRSMALL.DEF:0:147",
+			"iconLarge" : "TWCRPORT.DEF:0:147"
+		},
+		"sound" : {
+			"killed" : "CATAKILL.wav",
+			"shoot" : "CATASHOT.wav",
+			"wince" : "CATAWNCE.wav"
+		},
+		"hitPoints" : 550,
+		"shots" : 2
+	},
+	"fieldCatapult2" : {
+		"name" : {
+			"singular" : "Catapult",
+			"plural" : "Catapults"
+		},
+		"special" : true,
+		"excludeFromRandomization" : true,
+		"level" : 0,
+		"faction" : "core:neutral",
+		"doubleWide" : true,
+		"speed" : 0,
+		"attack" : 7,
+		"defense" : 4,
+		"damage" : {
+			"min" : 2,
+			"max" : 4
+		},
+		"fightValue" : 200,
+		"aiValue" : 200,
+		"growth" : 0,
+		"cost" : {
+			"gold" : 0
+		},
+		"abilities" : {
+			"siegeWeapon" : {
+				"type" : "SIEGE_WEAPON"
+			},
+			"ewmShotLimit" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "wake-of-gods.mapobjects.enhanced-war-machines-i.catapultfield:fieldShotLimit",
+				"val" : 4,
+				"hidden" : true
+			},
+			"ewmSplash" : {
+				"type" : "SPELL_LIKE_ATTACK",
+				"subtype" : "core:fireballAbility"
+			},
+			"ewmNoClone" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:clone"
+			}
+		},
+		"graphics" : {
+			"animation" : "SMCATA.DEF",
+			"missile" : {
+				"projectile" : "SMCATX.DEF",
+				"offset" : {
+					"upperX" : 69,
+					"upperY" : -119,
+					"middleX" : 69,
+					"middleY" : -119,
+					"lowerX" : 69,
+					"lowerY" : -119
+				},
+				"frameAngles" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0
+				],
+				"attackClimaxFrame" : 4
+			},
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1,
+				"attack" : 1,
+				"idle" : 10
+			},
+			"iconSmall" : "CPRSMALL.DEF:0:147",
+			"iconLarge" : "TWCRPORT.DEF:0:147"
+		},
+		"sound" : {
+			"killed" : "CATAKILL.wav",
+			"shoot" : "CATASHOT.wav",
+			"wince" : "CATAWNCE.wav"
+		},
+		"hitPoints" : 700,
+		"shots" : 4
+	},
+	"fieldCatapult3" : {
+		"name" : {
+			"singular" : "Catapult",
+			"plural" : "Catapults"
+		},
+		"special" : true,
+		"excludeFromRandomization" : true,
+		"level" : 0,
+		"faction" : "core:neutral",
+		"doubleWide" : true,
+		"speed" : 0,
+		"attack" : 7,
+		"defense" : 4,
+		"damage" : {
+			"min" : 2,
+			"max" : 4
+		},
+		"fightValue" : 200,
+		"aiValue" : 200,
+		"growth" : 0,
+		"cost" : {
+			"gold" : 0
+		},
+		"abilities" : {
+			"siegeWeapon" : {
+				"type" : "SIEGE_WEAPON"
+			},
+			"ewmShotLimit" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "wake-of-gods.mapobjects.enhanced-war-machines-i.catapultfield:fieldShotLimit",
+				"val" : 8,
+				"hidden" : true
+			},
+			"ewmSplash" : {
+				"type" : "SPELL_LIKE_ATTACK",
+				"subtype" : "core:fireballAbility"
+			},
+			"ewmNoClone" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:clone"
+			}
+		},
+		"graphics" : {
+			"animation" : "SMCATA.DEF",
+			"missile" : {
+				"projectile" : "SMCATX.DEF",
+				"offset" : {
+					"upperX" : 69,
+					"upperY" : -119,
+					"middleX" : 69,
+					"middleY" : -119,
+					"lowerX" : 69,
+					"lowerY" : -119
+				},
+				"frameAngles" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0
+				],
+				"attackClimaxFrame" : 4
+			},
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1,
+				"attack" : 1,
+				"idle" : 10
+			},
+			"iconSmall" : "CPRSMALL.DEF:0:147",
+			"iconLarge" : "TWCRPORT.DEF:0:147"
+		},
+		"sound" : {
+			"killed" : "CATAKILL.wav",
+			"shoot" : "CATASHOT.wav",
+			"wince" : "CATAWNCE.wav"
+		},
+		"hitPoints" : 950,
+		"shots" : 8
+	}
 }

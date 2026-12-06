@@ -1,82 +1,82 @@
 {
-    "tentLevel2": {
-        "type": [
-            "HERO"
-        ],
-        "class": "SPECIAL",
-        "slot": "MACH3",
-        "value": 750,
-        "warMachine": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2",
-        "graphics": {
-            "image": "ewm/tentLevel2Artifact.png",
-            "scenarioBonus": "ewm/tentLevel2Artifact.png",
-            "map": "ewm/map/tent"
-        },
-        "text": {
-            "name": "Level 2 First Aid Tent",
-            "description": "{Level 2 First Aid Tent}\n\nThe First Aid Tent provides healing to your troops during each round of combat. It has {175} hit points. With First Aid, it can also restore fallen creatures in eligible stacks.",
-            "event": "You receive a Level 2 First Aid Tent."
-        },
-        "bonuses": {}
-    },
-    "tentLevel3": {
-        "type": [
-            "HERO"
-        ],
-        "class": "SPECIAL",
-        "slot": "MACH3",
-        "value": 750,
-        "warMachine": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3",
-        "graphics": {
-            "image": "ewm/tentLevel3Artifact.png",
-            "scenarioBonus": "ewm/tentLevel3Artifact.png",
-            "map": "ewm/map/tent"
-        },
-        "text": {
-            "name": "Level 3 First Aid Tent",
-            "description": "{Level 3 First Aid Tent}\n\nThe First Aid Tent provides healing to your troops during each round of combat. It has {200} hit points. With First Aid, it can also restore fallen creatures in eligible stacks.",
-            "event": "You receive a Level 3 First Aid Tent."
-        },
-        "bonuses": {}
-    },
-    "tentLevel4": {
-        "type": [
-            "HERO"
-        ],
-        "class": "SPECIAL",
-        "slot": "MACH3",
-        "value": 750,
-        "warMachine": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4",
-        "graphics": {
-            "image": "ewm/tentLevel4Artifact.png",
-            "scenarioBonus": "ewm/tentLevel4Artifact.png",
-            "map": "ewm/map/tent"
-        },
-        "text": {
-            "name": "Level 4 First Aid Tent",
-            "description": "{Level 4 First Aid Tent}\n\nThe First Aid Tent provides healing to your troops during each round of combat. It has {225} hit points. With First Aid, it can also restore fallen creatures in eligible stacks.",
-            "event": "You receive a Level 4 First Aid Tent."
-        },
-        "bonuses": {}
-    },
-    "tentLevel5": {
-        "type": [
-            "HERO"
-        ],
-        "class": "SPECIAL",
-        "slot": "MACH3",
-        "value": 750,
-        "warMachine": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel5",
-        "graphics": {
-            "image": "ewm/tentLevel5Artifact.png",
-            "scenarioBonus": "ewm/tentLevel5Artifact.png",
-            "map": "ewm/map/tent"
-        },
-        "text": {
-            "name": "Level 5 First Aid Tent",
-            "description": "{Level 5 First Aid Tent}\n\nThe First Aid Tent provides healing to your troops during each round of combat. It has {250} hit points. With First Aid, it can also restore fallen creatures in eligible stacks.",
-            "event": "You receive a Level 5 First Aid Tent."
-        },
-        "bonuses": {}
-    }
+	"tentLevel2" : {
+		"type" : [
+			"HERO"
+		],
+		"class" : "SPECIAL",
+		"slot" : "MACH3",
+		"value" : 750,
+		"warMachine" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2",
+		"graphics" : {
+			"image" : "ewm/tentLevel2Artifact.png",
+			"scenarioBonus" : "ewm/tentLevel2Artifact.png",
+			"map" : "ewm/map/tent"
+		},
+		"text" : {
+			"name" : "Level 2 First Aid Tent",
+			"description" : "{Level 2 First Aid Tent}\n\nThe First Aid Tent provides healing to your troops during each round of combat. It has {175} hit points. With First Aid, it can also restore fallen creatures in eligible stacks.",
+			"event" : "You receive a Level 2 First Aid Tent."
+		},
+		"bonuses" : {}
+	},
+	"tentLevel3" : {
+		"type" : [
+			"HERO"
+		],
+		"class" : "SPECIAL",
+		"slot" : "MACH3",
+		"value" : 750,
+		"warMachine" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3",
+		"graphics" : {
+			"image" : "ewm/tentLevel3Artifact.png",
+			"scenarioBonus" : "ewm/tentLevel3Artifact.png",
+			"map" : "ewm/map/tent"
+		},
+		"text" : {
+			"name" : "Level 3 First Aid Tent",
+			"description" : "{Level 3 First Aid Tent}\n\nThe First Aid Tent provides healing to your troops during each round of combat. It has {200} hit points. With First Aid, it can also restore fallen creatures in eligible stacks.",
+			"event" : "You receive a Level 3 First Aid Tent."
+		},
+		"bonuses" : {}
+	},
+	"tentLevel4" : {
+		"type" : [
+			"HERO"
+		],
+		"class" : "SPECIAL",
+		"slot" : "MACH3",
+		"value" : 750,
+		"warMachine" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4",
+		"graphics" : {
+			"image" : "ewm/tentLevel4Artifact.png",
+			"scenarioBonus" : "ewm/tentLevel4Artifact.png",
+			"map" : "ewm/map/tent"
+		},
+		"text" : {
+			"name" : "Level 4 First Aid Tent",
+			"description" : "{Level 4 First Aid Tent}\n\nThe First Aid Tent provides healing to your troops during each round of combat. It has {225} hit points. With First Aid, it can also restore fallen creatures in eligible stacks.",
+			"event" : "You receive a Level 4 First Aid Tent."
+		},
+		"bonuses" : {}
+	},
+	"tentLevel5" : {
+		"type" : [
+			"HERO"
+		],
+		"class" : "SPECIAL",
+		"slot" : "MACH3",
+		"value" : 750,
+		"warMachine" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel5",
+		"graphics" : {
+			"image" : "ewm/tentLevel5Artifact.png",
+			"scenarioBonus" : "ewm/tentLevel5Artifact.png",
+			"map" : "ewm/map/tent"
+		},
+		"text" : {
+			"name" : "Level 5 First Aid Tent",
+			"description" : "{Level 5 First Aid Tent}\n\nThe First Aid Tent provides healing to your troops during each round of combat. It has {250} hit points. With First Aid, it can also restore fallen creatures in eligible stacks.",
+			"event" : "You receive a Level 5 First Aid Tent."
+		},
+		"bonuses" : {}
+	}
 }

@@ -1,13 +1,13 @@
 {
-    "emissaryRetreat": {
-        "implements": "battleEvent",
-        "script": "combat/emissaryRetreat",
-        "patches": [],
-        "priority": 0,
-        "schema": {
-            "properties": {},
-            "additionalProperties": false
-        },
-        "description": ""
-    }
+	"emissaryRetreat" : {
+		"implements" : "battleEvent",
+		"script" : "combat/emissaryRetreat",
+		"patches" : [],
+		"priority" : 0,
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : ""
+	}
 }

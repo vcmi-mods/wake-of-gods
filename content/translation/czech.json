@@ -763,5 +763,17 @@
 	"mod.woggraphicfix.wf_stackartifacts.name": "Artefakty pro jednotky",
 	"mod.woggraphicfix.wf_stackartifacts.description": "Tento modul aktivuje artefakty pro jednotky.",
 	"mod.woggraphicfix.wf_stackartifacts.warlordsbanner.name": "Rozšíření válečných praporů",
-	"mod.woggraphicfix.wf_stackartifacts.warlordsbanner.description": "Tato modifikace přidává unikátní grafiku pro každý z 9 typů válečných praporů."
+	"mod.woggraphicfix.wf_stackartifacts.warlordsbanner.description": "Tato modifikace přidává unikátní grafiku pro každý z 9 typů válečných praporů.",
+	"mod.mapobjects.almshouse.name": "Objekty na mapě",
+	"mod.mapobjects.arcanetower.name": "Objekty na mapě",
+	"mod.mapobjects.artificer.name": "Objekty na mapě",
+	"mod.mapobjects.battleacademy.name": "Objekty na mapě",
+	"mod.mapobjects.junkmerchant.name": "Objekty na mapě",
+	"mod.mapobjects.magicmushrooms.name": "Objekty na mapě",
+	"mod.mapobjects.mirrorofthehomeway.name": "Objekty na mapě",
+	"mod.mapobjects.palaceofdreams.name": "Objekty na mapě",
+	"mod.mapobjects.potionfountains.name": "Objekty na mapě",
+	"mod.mapobjects.schoolofwizardry.name": "Objekty na mapě",
+	"mod.mapobjects.sphinxes.name": "Objekty na mapě",
+	"mod.mapobjects.warmachinesonmap.name": "Válečné stroje na mapě"
 }

@@ -1,26 +1,26 @@
 {
-    "name": "An’s Expansion Ammo Cart",
-    "description": "Optional Ammo Cart compatibility patch.",
-    "version": "1.0.0",
-    "author": "WoG port project",
-    "modType": "Compatibility",
-    "depends": [
-        "an-expansion.war-machine"
-    ],
-    "artifacts": [
-        "config/artifacts.json"
-    ],
-    "creatures": [
-        "config/creatures.json"
-    ],
-    "translations": [
-        "translations/english.json"
-    ],
-    "polish": {
-        "translations": [
-            "translations/polish.json"
-        ],
-        "name": "Wóz – An’s Expansion",
-        "description": "Opcjonalny moduł zgodności wozu z amunicją."
-    }
+	"name" : "An’s Expansion Ammo Cart",
+	"description" : "Optional Ammo Cart compatibility patch.",
+	"version" : "1.0.0",
+	"author" : "WoG port project",
+	"modType" : "Compatibility",
+	"depends" : [
+		"an-expansion.war-machine"
+	],
+	"artifacts" : [
+		"config/artifacts.json"
+	],
+	"creatures" : [
+		"config/creatures.json"
+	],
+	"translations" : [
+		"translations/english.json"
+	],
+	"polish" : {
+		"translations" : [
+			"translations/polish.json"
+		],
+		"name" : "Wóz – An’s Expansion",
+		"description" : "Opcjonalny moduł zgodności wozu z amunicją."
+	}
 }

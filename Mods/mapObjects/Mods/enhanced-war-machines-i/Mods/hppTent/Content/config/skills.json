@@ -1,64 +1,64 @@
 {
-    "core:firstAid": {
-        "base": {
-            "effects": {
-                "damageCap": {
-                    "limiters": [
-                        "anyOf",
-                        {
-                            "type": "CREATURE_TYPE_LIMITER",
-                            "creature": "core:firstAidTent"
-                        },
-                        {
-                            "type": "CREATURE_TYPE_LIMITER",
-                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
-                        },
-                        {
-                            "type": "CREATURE_TYPE_LIMITER",
-                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
-                        },
-                        {
-                            "type": "CREATURE_TYPE_LIMITER",
-                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
-                        },
-                        {
-                            "type": "CREATURE_TYPE_LIMITER",
-                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel5"
-                        }
-                    ],
-                    "valueType": "AT_MOST"
-                }
-            }
-        },
-        "expert": {
-            "effects": {
-                "damageCapAmmoCart": {
-                    "valueType": "AT_MOST",
-                    "limiters": [
-                        "anyOf",
-                        {
-                            "type": "CREATURE_TYPE_LIMITER",
-                            "creature": "core:ammoCart"
-                        },
-                        {
-                            "type": "CREATURE_TYPE_LIMITER",
-                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel2"
-                        },
-                        {
-                            "type": "CREATURE_TYPE_LIMITER",
-                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel3"
-                        },
-                        {
-                            "type": "CREATURE_TYPE_LIMITER",
-                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel4"
-                        },
-                        {
-                            "type": "CREATURE_TYPE_LIMITER",
-                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel5"
-                        }
-                    ]
-                }
-            }
-        }
-    }
+	"core:firstAid" : {
+		"base" : {
+			"effects" : {
+				"damageCap" : {
+					"limiters" : [
+						"anyOf",
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:firstAidTent"
+						},
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+						},
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+						},
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+						},
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel5"
+						}
+					],
+					"valueType" : "AT_MOST"
+				}
+			}
+		},
+		"expert" : {
+			"effects" : {
+				"damageCapAmmoCart" : {
+					"valueType" : "AT_MOST",
+					"limiters" : [
+						"anyOf",
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:ammoCart"
+						},
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel2"
+						},
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel3"
+						},
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel4"
+						},
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel5"
+						}
+					]
+				}
+			}
+		}
+	}
 }

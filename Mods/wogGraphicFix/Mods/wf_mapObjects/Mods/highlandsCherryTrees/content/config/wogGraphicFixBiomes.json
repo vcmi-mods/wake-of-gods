@@ -1,10 +1,10 @@
 {
-	"wgfCherryTrees": {
-		"biome": {
-			"terrain": "hota.highlandsterrain:highlands",
-			"objectType": "tree"
+	"wgfCherryTrees" : {
+		"biome" : {
+			"terrain" : "hota.highlandsterrain:highlands",
+			"objectType" : "tree"
 		},
-		"templates": [
+		"templates" : [
 			"WFcher01",
 			"WFcher02",
 			"WFcher03",
@@ -19,12 +19,12 @@
 			"WFcher12"
 		]
 	},
-	"wgfCherryTreesWhiteGreen": {
-		"biome": {
-			"terrain": "hota.highlandsterrain:highlands",
-			"objectType": "tree"
+	"wgfCherryTreesWhiteGreen" : {
+		"biome" : {
+			"terrain" : "hota.highlandsterrain:highlands",
+			"objectType" : "tree"
 		},
-		"templates": [
+		"templates" : [
 			"WFchew01",
 			"WFchew02",
 			"WFchew03",

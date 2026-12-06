@@ -1,76 +1,76 @@
 {
-  "name": "Maps",
-  "description": "Original WoG maps and campaigns, including six restored scenarios for VCMI. Dragon Revenge is a test candidate with documented differences from ERM.",
-  "modType": "Maps",
-  "author": "Ivan",
-  "contact": "https://forum.vcmi.eu/",
-  "version": "1.5",
-  "keepDisabled": true,
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "depends": [
-    "wake-of-gods.mapsupport",
-    "wake-of-gods.creatures",
-    "wake-of-gods.mapdecorations",
-    "market-of-time"
-  ],
-  "chinese": {
-    "name": "地图",
-    "description": "WoG 原版地图和战役，包括为 VCMI 修复的场景。依赖 ERM 的旧场景可能仍无法游玩。"
-  },
-  "czech": {
-    "name": "Mapy",
-    "description": "Původní mapy a kampaně WoG včetně scénářů obnovených pro VCMI. Starší scénáře závislé na ERM mohou být stále nehratelné."
-  },
-  "portuguese": {
-    "name": "Mapas",
-    "description": "Mapas e campanhas originais de WoG, incluindo cenários restaurados para VCMI. Cenários antigos dependentes de ERM ainda podem não ser jogáveis."
-  },
-  "japanese": {
-    "translations": [
-      "translation/japanese.json"
-    ]
-  },
-  "russian": {
-    "translations": [
-      "translation/russian.json"
-    ],
-    "name": "Карты",
-    "description": "Оригинальные карты и кампании WoG, включая сценарии, восстановленные для VCMI. Старые сценарии, зависящие от ERM, могут оставаться неиграбельными."
-  },
-  "vietnamese": {
-    "translations": [
-      "translation/vietnamese.json"
-    ],
-    "name": "Bản đồ",
-    "description": "Bản đồ và chiến dịch WoG gốc, bao gồm các kịch bản được phục hồi cho VCMI. Các kịch bản cũ phụ thuộc vào ERM có thể vẫn chưa chơi được."
-  },
-  "polish": {
-    "translations": [
-      "translation/polish.json"
-    ],
-    "name": "Mapy",
-    "description": "Oryginalne mapy i kampanie WoG, w tym scenariusze odrestaurowane dla VCMI. Starsze scenariusze zależne od ERM mogą nadal być niegrywalne."
-  },
-  "ukrainian": {
-    "name": "Мапи",
-    "description": "Оригінальні мапи й кампанії WoG, зокрема сценарії, відновлені для VCMI. Старі сценарії, залежні від ERM, можуть залишатися непридатними для гри."
-  },
-  "objects": [
-    "config/sacredBlacksmith.json",
-    "config/ringPowerVioxTrigger.json",
-    "config/gorynychLair.json",
-    "config/dragonDwellings.json",
-    "config/ancientLookoutTower.json"
-  ],
-  "spells": [
-    "config/ringPowerOfVioxSpell.json"
-  ],
-  "creatures": [
-    "config/dragonCreatures.json"
-  ],
-  "factions": [
-    "config/dragoniaExperiment.json"
-  ]
+	"name" : "Maps",
+	"description" : "Original WoG maps and campaigns, including six restored scenarios for VCMI. Dragon Revenge is a test candidate with documented differences from ERM.",
+	"modType" : "Maps",
+	"author" : "Ivan",
+	"contact" : "https://forum.vcmi.eu/",
+	"version" : "1.5",
+	"keepDisabled" : true,
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"depends" : [
+		"wake-of-gods.mapsupport",
+		"wake-of-gods.creatures",
+		"wake-of-gods.mapdecorations",
+		"market-of-time"
+	],
+	"chinese" : {
+		"name" : "地图",
+		"description" : "WoG 原版地图和战役，包括为 VCMI 修复的场景。依赖 ERM 的旧场景可能仍无法游玩。"
+	},
+	"czech" : {
+		"name" : "Mapy",
+		"description" : "Původní mapy a kampaně WoG včetně scénářů obnovených pro VCMI. Starší scénáře závislé na ERM mohou být stále nehratelné."
+	},
+	"portuguese" : {
+		"name" : "Mapas",
+		"description" : "Mapas e campanhas originais de WoG, incluindo cenários restaurados para VCMI. Cenários antigos dependentes de ERM ainda podem não ser jogáveis."
+	},
+	"japanese" : {
+		"translations" : [
+			"translation/japanese.json"
+		]
+	},
+	"russian" : {
+		"translations" : [
+			"translation/russian.json"
+		],
+		"name" : "Карты",
+		"description" : "Оригинальные карты и кампании WoG, включая сценарии, восстановленные для VCMI. Старые сценарии, зависящие от ERM, могут оставаться неиграбельными."
+	},
+	"vietnamese" : {
+		"translations" : [
+			"translation/vietnamese.json"
+		],
+		"name" : "Bản đồ",
+		"description" : "Bản đồ và chiến dịch WoG gốc, bao gồm các kịch bản được phục hồi cho VCMI. Các kịch bản cũ phụ thuộc vào ERM có thể vẫn chưa chơi được."
+	},
+	"polish" : {
+		"translations" : [
+			"translation/polish.json"
+		],
+		"name" : "Mapy",
+		"description" : "Oryginalne mapy i kampanie WoG, w tym scenariusze odrestaurowane dla VCMI. Starsze scenariusze zależne od ERM mogą nadal być niegrywalne."
+	},
+	"ukrainian" : {
+		"name" : "Мапи",
+		"description" : "Оригінальні мапи й кампанії WoG, зокрема сценарії, відновлені для VCMI. Старі сценарії, залежні від ERM, можуть залишатися непридатними для гри."
+	},
+	"objects" : [
+		"config/sacredBlacksmith.json",
+		"config/ringPowerVioxTrigger.json",
+		"config/gorynychLair.json",
+		"config/dragonDwellings.json",
+		"config/ancientLookoutTower.json"
+	],
+	"spells" : [
+		"config/ringPowerOfVioxSpell.json"
+	],
+	"creatures" : [
+		"config/dragonCreatures.json"
+	],
+	"factions" : [
+		"config/dragoniaExperiment.json"
+	]
 }

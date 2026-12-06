@@ -1,20 +1,20 @@
 {
-    "name": "HPP Factory Ammo Cart",
-    "description": "Optional Ammo Cart compatibility patch.",
-    "version": "1.0.0",
-    "author": "WoG port project",
-    "modType": "Compatibility",
-    "depends": [
-        "wake-of-gods.mapobjects.enhanced-war-machines-i.cartfactory",
-        "wake-of-gods.mapobjects.enhanced-war-machines-i.hppcart",
-        "hota.factory",
-        "hirki-plus-patch.new ranged"
-    ],
-    "factions": [
-        "config/factions.json"
-    ],
-    "polish": {
-        "name": "Wóz HPP – Fabryka",
-        "description": "Opcjonalny moduł zgodności wozu z amunicją."
-    }
+	"name" : "HPP Factory Ammo Cart",
+	"description" : "Optional Ammo Cart compatibility patch.",
+	"version" : "1.0.0",
+	"author" : "WoG port project",
+	"modType" : "Compatibility",
+	"depends" : [
+		"wake-of-gods.mapobjects.enhanced-war-machines-i.cartfactory",
+		"wake-of-gods.mapobjects.enhanced-war-machines-i.hppcart",
+		"hota.factory",
+		"hirki-plus-patch.new ranged"
+	],
+	"factions" : [
+		"config/factions.json"
+	],
+	"polish" : {
+		"name" : "Wóz HPP – Fabryka",
+		"description" : "Opcjonalny moduł zgodności wozu z amunicją."
+	}
 }

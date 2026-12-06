@@ -803,5 +803,17 @@
 	"mod.mithril.terracemine.name": "阶地地形的秘银矿",
 	"mod.mithril.terracemine.description": "启用阶地地形后，本模组会为该地形添加秘银矿的图像资源。",
 	"mod.mithril.wastelandmine.name": "荒地地形的秘银矿",
-	"mod.mithril.wastelandmine.description": "启用深渊号角的荒地地形后，本模组会为该地形添加秘银矿的图像资源。"
+	"mod.mithril.wastelandmine.description": "启用深渊号角的荒地地形后，本模组会为该地形添加秘银矿的图像资源。",
+	"mod.mapobjects.almshouse.name": "地图物体",
+	"mod.mapobjects.arcanetower.name": "地图物体",
+	"mod.mapobjects.artificer.name": "地图物体",
+	"mod.mapobjects.battleacademy.name": "地图物体",
+	"mod.mapobjects.junkmerchant.name": "地图物体",
+	"mod.mapobjects.magicmushrooms.name": "地图物体",
+	"mod.mapobjects.mirrorofthehomeway.name": "地图物体",
+	"mod.mapobjects.palaceofdreams.name": "地图物体",
+	"mod.mapobjects.potionfountains.name": "地图物体",
+	"mod.mapobjects.schoolofwizardry.name": "地图物体",
+	"mod.mapobjects.sphinxes.name": "地图物体",
+	"mod.mapobjects.warmachinesonmap.name": "地图上的战争机器"
 }

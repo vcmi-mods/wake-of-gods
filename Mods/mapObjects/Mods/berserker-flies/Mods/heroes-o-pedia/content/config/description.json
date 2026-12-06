@@ -1,5 +1,5 @@
 {
-  "core:fireDragonFly": {
-    "description": "These giant flying insects strike with their tail stingers and return to their starting position after attacking. Their attacks prevent enemy retaliation, dispel beneficial spells and inflict Weakness.\r\n\r\n{gold|Special Ability : Flying. Dispels beneficial spells. Weakness. No enemy retaliation. Strike and return. Berserk (25%).}\r\nAfter an attack, there is a 25% chance to cast Berserk on the surviving target, provided it is susceptible to the spell."
-  }
+	"core:fireDragonFly" : {
+		"description" : "These giant flying insects strike with their tail stingers and return to their starting position after attacking. Their attacks prevent enemy retaliation, dispel beneficial spells and inflict Weakness.\r\n\r\n{gold|Special Ability : Flying. Dispels beneficial spells. Weakness. No enemy retaliation. Strike and return. Berserk (25%).}\r\nAfter an attack, there is a 25% chance to cast Berserk on the surviving target, provided it is susceptible to the spell."
+	}
 }

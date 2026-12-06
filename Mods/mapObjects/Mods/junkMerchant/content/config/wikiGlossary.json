@@ -1,8 +1,8 @@
 {
-  "entries": {
-    "wog.wiki.junkmerchant": {
-      "name": "wog.wiki.junkmerchant.name",
-      "description": "wog.wiki.junkmerchant.description"
-    }
-  }
+	"entries" : {
+		"wog.wiki.junkmerchant" : {
+			"name" : "wog.wiki.junkmerchant.name",
+			"description" : "wog.wiki.junkmerchant.description"
+		}
+	}
 }

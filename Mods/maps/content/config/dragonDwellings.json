@@ -1,38 +1,38 @@
 {
-  "core:creatureGeneratorCommon": {
-    "types": {
-      "dracoLostFriary": {
-        "name": "Lost Friary",
-        "creatures": [
-          [
-            "wake-of-gods.maps:dracoWarZealot"
-          ]
-        ],
-        "guards": true,
-        "sounds": {
-          "ambient": [
-            "dwellings/LOOPWZEL"
-          ]
-        },
-        "templates": {
-          "default": {
-            "animation": "dwellings/zavg169",
-            "mask": [
-              "VVVV",
-              "VVVV",
-              "VVVV",
-              "VBAV"
-            ]
-          }
-        },
-        "kingdomOverviewImage": "dwellings/flagports/dwell169.def",
-        "rmg": {
-          "value": 2147483647,
-          "zoneLimit": 0,
-          "mapLimit": 0,
-          "rarity": 0
-        }
-      }
-    }
-  }
+	"core:creatureGeneratorCommon" : {
+		"types" : {
+			"dracoLostFriary" : {
+				"name" : "Lost Friary",
+				"creatures" : [
+					[
+						"wake-of-gods.maps:dracoWarZealot"
+					]
+				],
+				"guards" : true,
+				"sounds" : {
+					"ambient" : [
+						"dwellings/LOOPWZEL"
+					]
+				},
+				"templates" : {
+					"default" : {
+						"animation" : "dwellings/zavg169",
+						"mask" : [
+							"VVVV",
+							"VVVV",
+							"VVVV",
+							"VBAV"
+						]
+					}
+				},
+				"kingdomOverviewImage" : "dwellings/flagports/dwell169.def",
+				"rmg" : {
+					"value" : 2147483647,
+					"zoneLimit" : 0,
+					"mapLimit" : 0,
+					"rarity" : 0
+				}
+			}
+		}
+	}
 }

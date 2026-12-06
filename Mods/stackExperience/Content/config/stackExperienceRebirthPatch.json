@@ -1,7 +1,7 @@
 {
-  "core:rebirth": {
-    "patches": {
-      "append": "combat/stackExperienceRebirth"
-    }
-  }
+	"core:rebirth" : {
+		"patches" : {
+			"append" : "combat/stackExperienceRebirth"
+		}
+	}
 }

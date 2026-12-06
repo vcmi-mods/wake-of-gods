@@ -1,78 +1,78 @@
 {
-    "ballistaLevel2": {
-        "type": [
-            "HERO"
-        ],
-        "slot": "MACH1",
-        "class": "SPECIAL",
-        "value": 3500,
-        "warMachine": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2",
-        "graphics": {
-            "image": "ewm/ballistaLevel2Artifact.png",
-            "scenarioBonus": "ewm/ballistaLevel2Artifact.png",
-            "map": "ewm/map/ballista"
-        },
-        "text": {
-            "name": "Level 2 Ballista",
-            "description": "{Level 2 Ballista}\n\nUse this war machine to target your enemy's troops in combat.\nDoes {120}% damage (before the additional Artillery contribution) and has {300} Hit Points.",
-            "event": "You acquire a Level 2 Ballista."
-        }
-    },
-    "ballistaLevel3": {
-        "type": [
-            "HERO"
-        ],
-        "slot": "MACH1",
-        "class": "SPECIAL",
-        "value": 5000,
-        "warMachine": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3",
-        "graphics": {
-            "image": "ewm/ballistaLevel3Artifact.png",
-            "scenarioBonus": "ewm/ballistaLevel3Artifact.png",
-            "map": "ewm/map/ballista"
-        },
-        "text": {
-            "name": "Level 3 Ballista",
-            "description": "{Level 3 Ballista}\n\nUse this war machine to target your enemy's troops in combat.\nDoes {140}% damage (before the additional Artillery contribution) and has {350} Hit Points.",
-            "event": "You acquire a Level 3 Ballista."
-        }
-    },
-    "ballistaLevel4": {
-        "type": [
-            "HERO"
-        ],
-        "slot": "MACH1",
-        "class": "SPECIAL",
-        "value": 7000,
-        "warMachine": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4",
-        "graphics": {
-            "image": "ewm/ballistaLevel4Artifact.png",
-            "scenarioBonus": "ewm/ballistaLevel4Artifact.png",
-            "map": "ewm/map/ballista"
-        },
-        "text": {
-            "name": "Level 4 Ballista",
-            "description": "{Level 4 Ballista}\n\nUse this war machine to target your enemy's troops in combat.\nDoes {160}% damage (before the additional Artillery contribution) and has {400} Hit Points.",
-            "event": "You acquire a Level 4 Ballista."
-        }
-    },
-    "ballistaLevel5": {
-        "type": [
-            "HERO"
-        ],
-        "slot": "MACH1",
-        "class": "SPECIAL",
-        "value": 9500,
-        "warMachine": "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5",
-        "graphics": {
-            "image": "ewm/ballistaLevel5Artifact.png",
-            "scenarioBonus": "ewm/ballistaLevel5Artifact.png",
-            "map": "ewm/map/ballista"
-        },
-        "text": {
-            "name": "Level 5 Ballista",
-            "description": "{Level 5 Ballista}\n\nUse this war machine to target your enemy's troops in combat.\nDoes {180}% damage (before the additional Artillery contribution) and has {450} Hit Points.",
-            "event": "You acquire a Level 5 Ballista."
-        }
-    }
+	"ballistaLevel2" : {
+		"type" : [
+			"HERO"
+		],
+		"slot" : "MACH1",
+		"class" : "SPECIAL",
+		"value" : 3500,
+		"warMachine" : "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2",
+		"graphics" : {
+			"image" : "ewm/ballistaLevel2Artifact.png",
+			"scenarioBonus" : "ewm/ballistaLevel2Artifact.png",
+			"map" : "ewm/map/ballista"
+		},
+		"text" : {
+			"name" : "Level 2 Ballista",
+			"description" : "{Level 2 Ballista}\n\nUse this war machine to target your enemy's troops in combat.\nDoes {120}% damage (before the additional Artillery contribution) and has {300} Hit Points.",
+			"event" : "You acquire a Level 2 Ballista."
+		}
+	},
+	"ballistaLevel3" : {
+		"type" : [
+			"HERO"
+		],
+		"slot" : "MACH1",
+		"class" : "SPECIAL",
+		"value" : 5000,
+		"warMachine" : "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3",
+		"graphics" : {
+			"image" : "ewm/ballistaLevel3Artifact.png",
+			"scenarioBonus" : "ewm/ballistaLevel3Artifact.png",
+			"map" : "ewm/map/ballista"
+		},
+		"text" : {
+			"name" : "Level 3 Ballista",
+			"description" : "{Level 3 Ballista}\n\nUse this war machine to target your enemy's troops in combat.\nDoes {140}% damage (before the additional Artillery contribution) and has {350} Hit Points.",
+			"event" : "You acquire a Level 3 Ballista."
+		}
+	},
+	"ballistaLevel4" : {
+		"type" : [
+			"HERO"
+		],
+		"slot" : "MACH1",
+		"class" : "SPECIAL",
+		"value" : 7000,
+		"warMachine" : "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4",
+		"graphics" : {
+			"image" : "ewm/ballistaLevel4Artifact.png",
+			"scenarioBonus" : "ewm/ballistaLevel4Artifact.png",
+			"map" : "ewm/map/ballista"
+		},
+		"text" : {
+			"name" : "Level 4 Ballista",
+			"description" : "{Level 4 Ballista}\n\nUse this war machine to target your enemy's troops in combat.\nDoes {160}% damage (before the additional Artillery contribution) and has {400} Hit Points.",
+			"event" : "You acquire a Level 4 Ballista."
+		}
+	},
+	"ballistaLevel5" : {
+		"type" : [
+			"HERO"
+		],
+		"slot" : "MACH1",
+		"class" : "SPECIAL",
+		"value" : 9500,
+		"warMachine" : "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5",
+		"graphics" : {
+			"image" : "ewm/ballistaLevel5Artifact.png",
+			"scenarioBonus" : "ewm/ballistaLevel5Artifact.png",
+			"map" : "ewm/map/ballista"
+		},
+		"text" : {
+			"name" : "Level 5 Ballista",
+			"description" : "{Level 5 Ballista}\n\nUse this war machine to target your enemy's troops in combat.\nDoes {180}% damage (before the additional Artillery contribution) and has {450} Hit Points.",
+			"event" : "You acquire a Level 5 Ballista."
+		}
+	}
 }

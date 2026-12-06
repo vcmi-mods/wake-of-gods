@@ -1,54 +1,54 @@
 {
-    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2": {
-        "abilities": {
-            "addDamage": {
-                "type": "CREATURE_DAMAGE",
-                "subtype": "creatureDamageBoth",
-                "updater": {
-                    "type": "GROWS_WITH_LEVEL",
-                    "valPer20": 10,
-                    "stepSize": 2
-                }
-            }
-        }
-    },
-    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3": {
-        "abilities": {
-            "addDamage": {
-                "type": "CREATURE_DAMAGE",
-                "subtype": "creatureDamageBoth",
-                "updater": {
-                    "type": "GROWS_WITH_LEVEL",
-                    "valPer20": 10,
-                    "stepSize": 2
-                }
-            }
-        }
-    },
-    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4": {
-        "abilities": {
-            "addDamage": {
-                "type": "CREATURE_DAMAGE",
-                "subtype": "creatureDamageBoth",
-                "updater": {
-                    "type": "GROWS_WITH_LEVEL",
-                    "valPer20": 10,
-                    "stepSize": 2
-                }
-            }
-        }
-    },
-    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5": {
-        "abilities": {
-            "addDamage": {
-                "type": "CREATURE_DAMAGE",
-                "subtype": "creatureDamageBoth",
-                "updater": {
-                    "type": "GROWS_WITH_LEVEL",
-                    "valPer20": 10,
-                    "stepSize": 2
-                }
-            }
-        }
-    }
+	"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2" : {
+		"abilities" : {
+			"addDamage" : {
+				"type" : "CREATURE_DAMAGE",
+				"subtype" : "creatureDamageBoth",
+				"updater" : {
+					"type" : "GROWS_WITH_LEVEL",
+					"valPer20" : 10,
+					"stepSize" : 2
+				}
+			}
+		}
+	},
+	"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3" : {
+		"abilities" : {
+			"addDamage" : {
+				"type" : "CREATURE_DAMAGE",
+				"subtype" : "creatureDamageBoth",
+				"updater" : {
+					"type" : "GROWS_WITH_LEVEL",
+					"valPer20" : 10,
+					"stepSize" : 2
+				}
+			}
+		}
+	},
+	"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4" : {
+		"abilities" : {
+			"addDamage" : {
+				"type" : "CREATURE_DAMAGE",
+				"subtype" : "creatureDamageBoth",
+				"updater" : {
+					"type" : "GROWS_WITH_LEVEL",
+					"valPer20" : 10,
+					"stepSize" : 2
+				}
+			}
+		}
+	},
+	"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5" : {
+		"abilities" : {
+			"addDamage" : {
+				"type" : "CREATURE_DAMAGE",
+				"subtype" : "creatureDamageBoth",
+				"updater" : {
+					"type" : "GROWS_WITH_LEVEL",
+					"valPer20" : 10,
+					"stepSize" : 2
+				}
+			}
+		}
+	}
 }

@@ -1,48 +1,48 @@
 {
-  "entries": {
-    "wog.wiki.overview": {
-      "name": "wog.wiki.overview.name",
-      "description": "wog.wiki.overview.description"
-    },
-    "wog.wiki.rank.castle": {
-      "name": "wog.wiki.rank.castle.name",
-      "description": "wog.wiki.rank.castle.description"
-    },
-    "wog.wiki.rank.conflux": {
-      "name": "wog.wiki.rank.conflux.name",
-      "description": "wog.wiki.rank.conflux.description"
-    },
-    "wog.wiki.rank.dungeon": {
-      "name": "wog.wiki.rank.dungeon.name",
-      "description": "wog.wiki.rank.dungeon.description"
-    },
-    "wog.wiki.rank.fortress": {
-      "name": "wog.wiki.rank.fortress.name",
-      "description": "wog.wiki.rank.fortress.description"
-    },
-    "wog.wiki.rank.inferno": {
-      "name": "wog.wiki.rank.inferno.name",
-      "description": "wog.wiki.rank.inferno.description"
-    },
-    "wog.wiki.rank.necropolis": {
-      "name": "wog.wiki.rank.necropolis.name",
-      "description": "wog.wiki.rank.necropolis.description"
-    },
-    "wog.wiki.rank.neutral": {
-      "name": "wog.wiki.rank.neutral.name",
-      "description": "wog.wiki.rank.neutral.description"
-    },
-    "wog.wiki.rank.rampart": {
-      "name": "wog.wiki.rank.rampart.name",
-      "description": "wog.wiki.rank.rampart.description"
-    },
-    "wog.wiki.rank.stronghold": {
-      "name": "wog.wiki.rank.stronghold.name",
-      "description": "wog.wiki.rank.stronghold.description"
-    },
-    "wog.wiki.rank.tower": {
-      "name": "wog.wiki.rank.tower.name",
-      "description": "wog.wiki.rank.tower.description"
-    }
-  }
+	"entries" : {
+		"wog.wiki.overview" : {
+			"name" : "wog.wiki.overview.name",
+			"description" : "wog.wiki.overview.description"
+		},
+		"wog.wiki.rank.castle" : {
+			"name" : "wog.wiki.rank.castle.name",
+			"description" : "wog.wiki.rank.castle.description"
+		},
+		"wog.wiki.rank.conflux" : {
+			"name" : "wog.wiki.rank.conflux.name",
+			"description" : "wog.wiki.rank.conflux.description"
+		},
+		"wog.wiki.rank.dungeon" : {
+			"name" : "wog.wiki.rank.dungeon.name",
+			"description" : "wog.wiki.rank.dungeon.description"
+		},
+		"wog.wiki.rank.fortress" : {
+			"name" : "wog.wiki.rank.fortress.name",
+			"description" : "wog.wiki.rank.fortress.description"
+		},
+		"wog.wiki.rank.inferno" : {
+			"name" : "wog.wiki.rank.inferno.name",
+			"description" : "wog.wiki.rank.inferno.description"
+		},
+		"wog.wiki.rank.necropolis" : {
+			"name" : "wog.wiki.rank.necropolis.name",
+			"description" : "wog.wiki.rank.necropolis.description"
+		},
+		"wog.wiki.rank.neutral" : {
+			"name" : "wog.wiki.rank.neutral.name",
+			"description" : "wog.wiki.rank.neutral.description"
+		},
+		"wog.wiki.rank.rampart" : {
+			"name" : "wog.wiki.rank.rampart.name",
+			"description" : "wog.wiki.rank.rampart.description"
+		},
+		"wog.wiki.rank.stronghold" : {
+			"name" : "wog.wiki.rank.stronghold.name",
+			"description" : "wog.wiki.rank.stronghold.description"
+		},
+		"wog.wiki.rank.tower" : {
+			"name" : "wog.wiki.rank.tower.name",
+			"description" : "wog.wiki.rank.tower.description"
+		}
+	}
 }

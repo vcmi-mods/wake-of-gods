@@ -1,52 +1,52 @@
 {
-    "gateKey": {
-        "type": [
-            "HERO"
-        ],
-        "slot": "SHOULDERS",
-        "class": "RELIC",
-        "value": 15000,
-        "bonuses": {
-            "inferno": {
-                "type": "SPELL_LIKE_ATTACK",
-                "subtype": "inferno",
-                "limiters": [
-                    {
-                        "type": "CREATURE_TYPE_LIMITER",
-                        "creature": "arrowTower",
-                        "includeUpgrades": false
-                    }
-                ]
-            },
-            "berserk": {
-                "type": "SPELL_AFTER_ATTACK",
-                "subtype": "berserk",
-                "val": 100,
-                "addInfo": [
-                    3,
-                    1
-                ],
-                "propagator": "BATTLE_WIDE",
-                "propagationUpdater": "BONUS_OWNER_UPDATER",
-                "limiters": [
-                    "OPPOSITE_SIDE",
-                    {
-                        "type": "CREATURE_TYPE_LIMITER",
-                        "creature": "arrowTower",
-                        "includeUpgrades": false
-                    }
-                ]
-            }
-        },
-        "graphics": {
-            "image": "artifacts/HrArt160",
-            "scenarioBonus": "artifacts/HrArt160L",
-            "map": "artifacts/zart160.def"
-        },
-        "text": {
-            "name": "Gate Key",
-            "description": "{Gate Key}\r\n\r\nWith this incredible relic, you'll be able to enchant your castle and boost arrow towers with Inferno and Berserk spell. Range of casting Berserk is 3 hexes wide!",
-            "event": "You pick up the Gate Key. With this incredible relic, you'll be able to enchant your castle and boost tower arrows with berserk spell."
-        }
-    }
+	"gateKey" : {
+		"type" : [
+			"HERO"
+		],
+		"slot" : "SHOULDERS",
+		"class" : "RELIC",
+		"value" : 15000,
+		"bonuses" : {
+			"inferno" : {
+				"type" : "SPELL_LIKE_ATTACK",
+				"subtype" : "inferno",
+				"limiters" : [
+					{
+						"type" : "CREATURE_TYPE_LIMITER",
+						"creature" : "arrowTower",
+						"includeUpgrades" : false
+					}
+				]
+			},
+			"berserk" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "berserk",
+				"val" : 100,
+				"addInfo" : [
+					3,
+					1
+				],
+				"propagator" : "BATTLE_WIDE",
+				"propagationUpdater" : "BONUS_OWNER_UPDATER",
+				"limiters" : [
+					"OPPOSITE_SIDE",
+					{
+						"type" : "CREATURE_TYPE_LIMITER",
+						"creature" : "arrowTower",
+						"includeUpgrades" : false
+					}
+				]
+			}
+		},
+		"graphics" : {
+			"image" : "artifacts/HrArt160",
+			"scenarioBonus" : "artifacts/HrArt160L",
+			"map" : "artifacts/zart160.def"
+		},
+		"text" : {
+			"name" : "Gate Key",
+			"description" : "{Gate Key}\r\n\r\nWith this incredible relic, you'll be able to enchant your castle and boost arrow towers with Inferno and Berserk spell. Range of casting Berserk is 3 hexes wide!",
+			"event" : "You pick up the Gate Key. With this incredible relic, you'll be able to enchant your castle and boost tower arrows with berserk spell."
+		}
+	}
 }

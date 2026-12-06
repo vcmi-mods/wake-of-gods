@@ -1,78 +1,78 @@
 {
-    "core:artillery": {
-        "base": {
-            "effects": {
-                "damageCap": {
-                    "limiters": [
-                        {
-                            "type": "CREATURE_TYPE_LIMITER",
-                            "creature": "core:ballista",
-                            "includeUpgrades": true
-                        }
-                    ],
-                    "valueType": "AT_MOST"
-                },
-                "damageCapCannon": {
-                    "valueType": "AT_MOST"
-                }
-            }
-        },
-        "basic": {
-            "effects": {
-                "marker_ballista": {
-                    "limiters": [
-                        {
-                            "type": "CREATURE_TYPE_LIMITER",
-                            "creature": "core:ballista",
-                            "includeUpgrades": true
-                        }
-                    ]
-                },
-                "damageCapAmmoCartBallistaPath": {
-                    "valueType": "AT_MOST"
-                },
-                "damageCapAmmoCartCannonPath": {
-                    "valueType": "AT_MOST"
-                }
-            }
-        },
-        "advanced": {
-            "effects": {
-                "marker_ballista": {
-                    "limiters": [
-                        {
-                            "type": "CREATURE_TYPE_LIMITER",
-                            "creature": "core:ballista",
-                            "includeUpgrades": true
-                        }
-                    ]
-                },
-                "damageCapAmmoCartBallistaPath": {
-                    "valueType": "AT_MOST"
-                },
-                "damageCapAmmoCartCannonPath": {
-                    "valueType": "AT_MOST"
-                }
-            }
-        },
-        "expert": {
-            "effects": {
-                "marker_ballista": {
-                    "limiters": [
-                        {
-                            "type": "CREATURE_TYPE_LIMITER",
-                            "creature": "core:ballista",
-                            "includeUpgrades": true
-                        }
-                    ]
-                },
-                "damageCapAmmoCartBallistaPath": {
-                    "valueType": "AT_MOST"
-                },
-                "damageCapAmmoCartCannonPath": {
-                    "valueType": "AT_MOST"
-                }
-            }
-        }
-    }
+	"core:artillery" : {
+		"base" : {
+			"effects" : {
+				"damageCap" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:ballista",
+							"includeUpgrades" : true
+						}
+					],
+					"valueType" : "AT_MOST"
+				},
+				"damageCapCannon" : {
+					"valueType" : "AT_MOST"
+				}
+			}
+		},
+		"basic" : {
+			"effects" : {
+				"marker_ballista" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:ballista",
+							"includeUpgrades" : true
+						}
+					]
+				},
+				"damageCapAmmoCartBallistaPath" : {
+					"valueType" : "AT_MOST"
+				},
+				"damageCapAmmoCartCannonPath" : {
+					"valueType" : "AT_MOST"
+				}
+			}
+		},
+		"advanced" : {
+			"effects" : {
+				"marker_ballista" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:ballista",
+							"includeUpgrades" : true
+						}
+					]
+				},
+				"damageCapAmmoCartBallistaPath" : {
+					"valueType" : "AT_MOST"
+				},
+				"damageCapAmmoCartCannonPath" : {
+					"valueType" : "AT_MOST"
+				}
+			}
+		},
+		"expert" : {
+			"effects" : {
+				"marker_ballista" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:ballista",
+							"includeUpgrades" : true
+						}
+					]
+				},
+				"damageCapAmmoCartBallistaPath" : {
+					"valueType" : "AT_MOST"
+				},
+				"damageCapAmmoCartCannonPath" : {
+					"valueType" : "AT_MOST"
+				}
+			}
+		}
+	}
 }

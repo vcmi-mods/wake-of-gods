@@ -1,690 +1,690 @@
 {
-  "dracoGrandElf": {
-    "level": 3,
-    "faction": "rampart",
-    "shots": 99,
-    "abilities": {
-      "shooter": {
-        "type": "SHOOTER"
-      },
-      "doubleShot": {
-        "type": "ADDITIONAL_ATTACK",
-        "val": 1,
-        "description": "@creatures.core.marksman.bonus.extraAttack",
-        "effectRange": "ONLY_DISTANCE_FIGHT"
-      }
-    },
-    "graphics": {
-      "mapAttackFromRight": "AvWattak.def:0:38",
-      "mapAttackFromLeft": "AvWattak.def:0:39",
-      "animation": "CGRELF.DEF",
-      "missile": {
-        "projectile": "PELFX.DEF",
-        "offset": {
-          "upperX": 32,
-          "upperY": -77,
-          "middleX": 40,
-          "middleY": -61,
-          "lowerX": 18,
-          "lowerY": -55
-        },
-        "frameAngles": [
-          90.0,
-          72.0,
-          45.0,
-          27.0,
-          0.0,
-          -27.0,
-          -45.0,
-          -72.0,
-          -90.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "attackClimaxFrame": 11
-      },
-      "map": "AVWelfx0.def",
-      "iconSmall": "CPRSMALL.def:0:21",
-      "iconLarge": "TWCRPORT.def:0:21",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.02,
-        "attack": 1.0,
-        "idle": 10
-      }
-    },
-    "sound": {
-      "attack": "GELFATTK.wav",
-      "defend": "GELFDFND.wav",
-      "killed": "GELFKILL.wav",
-      "move": "GELFMOVE.wav",
-      "shoot": "GELFSHOT.wav",
-      "wince": "GELFWNCE.wav"
-    },
-    "name": {
-      "singular": "Grand Elf",
-      "plural": "Grand Elves"
-    },
-    "cost": {
-      "gold": 225
-    },
-    "fightValue": 195,
-    "aiValue": 331,
-    "growth": 7,
-    "horde": 0,
-    "advMapAmount": {
-      "min": 12,
-      "max": 20
-    },
-    "hitPoints": 300,
-    "attack": 50,
-    "defense": 25,
-    "speed": 19,
-    "damage": {
-      "min": 80,
-      "max": 100
-    },
-    "special": true,
-    "excludeFromRandomization": true
-  },
-  "dracoArchMage": {
-    "level": 4,
-    "faction": "tower",
-    "shots": 99,
-    "abilities": {
-      "shooter": {
-        "type": "SHOOTER"
-      },
-      "noMeleePenalty": {
-        "type": "NO_MELEE_PENALTY"
-      },
-      "noWallPenalty": {
-        "type": "NO_WALL_PENALTY"
-      },
-      "reduceSpellCost": {
-        "type": "CHANGES_SPELL_COST_FOR_ALLY",
-        "val": 2
-      }
-    },
-    "graphics": {
-      "mapAttackFromRight": "AvWattak.def:0:70",
-      "mapAttackFromLeft": "AvWattak.def:0:71",
-      "animation": "CAMAGE.DEF",
-      "missile": {
-        "attackClimaxFrame": 8,
-        "ray": [
-          {
-            "start": [
-              160,
-              192,
-              0,
-              255
-            ],
-            "end": [
-              160,
-              192,
-              0,
-              64
-            ]
-          },
-          {
-            "start": [
-              128,
-              224,
-              128,
-              255
-            ],
-            "end": [
-              128,
-              224,
-              128,
-              128
-            ]
-          },
-          {
-            "start": [
-              32,
-              176,
-              32,
-              255
-            ],
-            "end": [
-              32,
-              176,
-              32,
-              255
-            ]
-          },
-          {
-            "start": [
-              128,
-              224,
-              128,
-              255
-            ],
-            "end": [
-              128,
-              224,
-              128,
-              128
-            ]
-          },
-          {
-            "start": [
-              160,
-              192,
-              0,
-              255
-            ],
-            "end": [
-              160,
-              192,
-              0,
-              64
-            ]
-          }
-        ],
-        "offset": {
-          "upperX": 28,
-          "upperY": -107,
-          "middleX": 43,
-          "middleY": -99,
-          "lowerX": 18,
-          "lowerY": -92
-        },
-        "frameAngles": [
-          90.0,
-          72.0,
-          45.0,
-          27.0,
-          0.0,
-          -27.0,
-          -45.0,
-          -72.0,
-          -90.0,
-          0.0,
-          0.0,
-          0.0
-        ]
-      },
-      "map": "AVWmagx0.def",
-      "iconSmall": "CPRSMALL.def:0:37",
-      "iconLarge": "TWCRPORT.def:0:37",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0,
-        "idle": 10
-      }
-    },
-    "sound": {
-      "attack": "AMAGATTK.wav",
-      "defend": "AMAGDFND.wav",
-      "killed": "AMAGKILL.wav",
-      "move": "AMAGMOVE.wav",
-      "shoot": "AMAGSHOT.wav",
-      "wince": "AMAGWNCE.wav"
-    },
-    "name": {
-      "singular": "Arch Mage",
-      "plural": "Arch Magi"
-    },
-    "cost": {
-      "gold": 450
-    },
-    "fightValue": 467,
-    "aiValue": 680,
-    "growth": 4,
-    "horde": 0,
-    "advMapAmount": {
-      "min": 10,
-      "max": 16
-    },
-    "hitPoints": 700,
-    "attack": 60,
-    "defense": 20,
-    "speed": 4,
-    "damage": {
-      "min": 100,
-      "max": 200
-    },
-    "special": true,
-    "excludeFromRandomization": true
-  },
-  "dracoEnchanter": {
-    "level": 6,
-    "faction": "neutral",
-    "excludeFromRandomization": true,
-    "shots": 99,
-    "abilities": {
-      "shooter": {
-        "type": "SHOOTER"
-      },
-      "noMeleePenalty": {
-        "type": "NO_MELEE_PENALTY"
-      },
-      "noWallPenalty": {
-        "type": "NO_WALL_PENALTY"
-      },
-      "casts": {
-        "type": "CASTS",
-        "val": 5
-      },
-      "castsHaste": {
-        "type": "ENCHANTER",
-        "subtype": "haste",
-        "val": 3,
-        "addInfo": {
-          "cooldown": 3,
-          "weight": 15
-        }
-      },
-      "castsSlow": {
-        "type": "ENCHANTER",
-        "subtype": "slow",
-        "val": 3,
-        "addInfo": {
-          "cooldown": 3,
-          "weight": 10
-        }
-      },
-      "castsStoneSkin": {
-        "type": "ENCHANTER",
-        "subtype": "stoneSkin",
-        "val": 3,
-        "addInfo": {
-          "cooldown": 3,
-          "weight": 15
-        }
-      },
-      "castsBless": {
-        "type": "ENCHANTER",
-        "subtype": "bless",
-        "val": 3,
-        "addInfo": {
-          "cooldown": 3,
-          "weight": 15
-        }
-      },
-      "castsWeakness": {
-        "type": "ENCHANTER",
-        "subtype": "weakness",
-        "val": 3,
-        "addInfo": {
-          "cooldown": 3,
-          "weight": 4
-        }
-      },
-      "castsAirShield": {
-        "type": "ENCHANTER",
-        "subtype": "airShield",
-        "val": 3,
-        "addInfo": {
-          "cooldown": 3,
-          "weight": 10
-        }
-      },
-      "castsBloodlust": {
-        "type": "ENCHANTER",
-        "subtype": "bloodlust",
-        "val": 3,
-        "addInfo": {
-          "cooldown": 3,
-          "weight": 5
-        }
-      },
-      "castsCure": {
-        "type": "ENCHANTER",
-        "subtype": "cure",
-        "val": 3,
-        "addInfo": {
-          "cooldown": 3,
-          "weight": 10
-        }
-      }
-    },
-    "graphics": {
-      "mapAttackFromRight": "AvWattak.def:0:272",
-      "mapAttackFromLeft": "AvWattak.def:0:273",
-      "animation": "Cench.DEF",
-      "missile": {
-        "projectile": "CPRZEAX.DEF",
-        "offset": {
-          "upperX": 37,
-          "upperY": -98,
-          "middleX": 62,
-          "middleY": -53,
-          "lowerX": 28,
-          "lowerY": 3
-        },
-        "frameAngles": [
-          90.0,
-          72.0,
-          45.0,
-          27.0,
-          0.0,
-          -27.0,
-          -45.0,
-          -72.0,
-          -90.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "attackClimaxFrame": 6
-      },
-      "map": "AVWench.def",
-      "iconSmall": "CPRSMALL.def:0:138",
-      "iconLarge": "TWCRPORT.def:0:138",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0,
-        "idle": 10
-      }
-    },
-    "sound": {
-      "attack": "ENCHATTK.wav",
-      "defend": "ENCHDFND.wav",
-      "killed": "ENCHKILL.wav",
-      "move": "ENCHMOVE.wav",
-      "shoot": "ENCHSHOT.wav",
-      "wince": "ENCHWNCE.wav"
-    },
-    "name": {
-      "singular": "Enchanter",
-      "plural": "Enchanters"
-    },
-    "cost": {
-      "gold": 750
-    },
-    "fightValue": 805,
-    "aiValue": 1210,
-    "growth": 2,
-    "horde": 0,
-    "advMapAmount": {
-      "min": 5,
-      "max": 12
-    },
-    "hitPoints": 600,
-    "attack": 100,
-    "defense": 50,
-    "speed": 12,
-    "damage": {
-      "min": 150,
-      "max": 150
-    },
-    "special": true
-  },
-  "dracoGoldDragon": {
-    "level": 7,
-    "faction": "rampart",
-    "doubleWide": true,
-    "abilities": {
-      "dragon": {
-        "type": "DRAGON_NATURE"
-      },
-      "dragonSkeleton": {
-        "type": "SKELETON_TRANSFORMER_TARGET",
-        "subtype": "boneDragon"
-      },
-      "canFly": {
-        "type": "FLYING"
-      },
-      "twoHexAttackBreath": {
-        "type": "TWO_HEX_ATTACK_BREATH"
-      },
-      "spellImmunity": {
-        "type": "LEVEL_SPELL_IMMUNITY",
-        "val": 4
-      },
-      "KING_1": {
-        "type": "KING",
-        "val": 0
-      }
-    },
-    "graphics": {
-      "mapAttackFromRight": "AvWattak.def:0:54",
-      "mapAttackFromLeft": "AvWattak.def:0:55",
-      "animation": "CDDRAG.DEF",
-      "map": "AVWdrax0.def",
-      "iconSmall": "CPRSMALL.def:0:29",
-      "iconLarge": "TWCRPORT.def:0:29",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.6,
-        "attack": 1.0,
-        "idle": 10
-      }
-    },
-    "sound": {
-      "attack": "GODRATTK.wav",
-      "defend": "GODRDFND.wav",
-      "killed": "GODRKILL.wav",
-      "move": "GODRMOVE.wav",
-      "wince": "GODRWNCE.wav"
-    },
-    "name": {
-      "singular": "Gold Dragon",
-      "plural": "Gold Dragons"
-    },
-    "cost": {
-      "crystal": 2,
-      "gold": 4000
-    },
-    "fightValue": 6220,
-    "aiValue": 8613,
-    "growth": 1,
-    "horde": 0,
-    "advMapAmount": {
-      "min": 3,
-      "max": 8
-    },
-    "hitPoints": 3000,
-    "attack": 50,
-    "defense": 50,
-    "speed": 16,
-    "shots": 0,
-    "damage": {
-      "min": 80,
-      "max": 100
-    },
-    "special": true,
-    "excludeFromRandomization": true
-  },
-  "dracoWarZealot": {
-    "name": {
-      "singular": "War Zealot",
-      "plural": "War Zealots"
-    },
-    "faction": "neutral",
-    "level": 10,
-    "cost": {
-      "gold": 1000,
-      "gems": 30
-    },
-    "speed": 8,
-    "hitPoints": 400,
-    "shots": 24,
-    "attack": 40,
-    "defense": 40,
-    "damage": {
-      "min": 33,
-      "max": 33
-    },
-    "fightValue": 700,
-    "aiValue": 1000,
-    "advMapAmount": {
-      "min": 6,
-      "max": 10
-    },
-    "growth": 2,
-    "hasDoubleWeek": false,
-    "abilities": {
-      "canShoot": {
-        "type": "SHOOTER"
-      },
-      "noMeleePenalty": {
-        "type": "NO_MELEE_PENALTY"
-      },
-      "spellMagicMirror": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "enchanted",
-        "addInfo": {
-          "spell": "magicMirror"
-        },
-        "val": 3
-      },
-      "fearless": {
-        "type": "FEARFUL",
-        "valueType": "INDEPENDENT_MIN",
-        "val": 0,
-        "description": "{Fearless}\nImmune to Fear ability",
-        "icon": "icons/e_fearl.png"
-      },
-      "mindImmunity": {
-        "type": "MIND_IMMUNITY"
-      },
-      "fireImmunity": {
-        "type": "SPELL_SCHOOL_IMMUNITY",
-        "subtype": "fire"
-      },
-      "doubleShot": {
-        "type": "ADDITIONAL_ATTACK",
-        "val": 1,
-        "effectRange": "ONLY_DISTANCE_FIGHT"
-      }
-    },
-    "graphics": {
-      "animation": "creatures/warZealot/ZM169ZL",
-      "map": "creatures/warZealot/zmm169z",
-      "iconSmall": "creatures/warZealot/CPrS169N",
-      "iconLarge": "creatures/warZealot/CPrL169M",
-      "mapAttackFromRight": "avwattak/ZAvW169a",
-      "mapAttackFromLeft": "avwattak/ZAvW169b",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 1,
-        "attack": 1,
-        "idle": 10
-      },
-      "missile": {
-        "projectile": "CPRZEAX.DEF",
-        "attackClimaxFrame": 6,
-        "offset": {
-          "upperX": 37,
-          "upperY": -98,
-          "middleX": 62,
-          "middleY": -53,
-          "lowerX": 28,
-          "lowerY": 3
-        },
-        "frameAngles": [
-          90,
-          72,
-          45,
-          27,
-          0,
-          -27,
-          -45,
-          -72,
-          -90,
-          0,
-          0,
-          0
-        ]
-      }
-    },
-    "sound": {
-      "attack": "ZELTATTK.wav",
-      "defend": "ZELTDFND.wav",
-      "killed": "ZELTKILL.wav",
-      "move": "ZELTMOVE.wav",
-      "shoot": "ZELTSHOT.wav",
-      "wince": "ZELTWNCE.wav"
-    },
-    "horde": 0,
-    "special": true,
-    "excludeFromRandomization": true
-  },
-  "dracoGreenDragon": {
-    "level": 7,
-    "faction": "rampart",
-    "doubleWide": true,
-    "abilities": {
-      "dragon": {
-        "type": "DRAGON_NATURE"
-      },
-      "dragonSkeleton": {
-        "type": "SKELETON_TRANSFORMER_TARGET",
-        "subtype": "boneDragon"
-      },
-      "canFly": {
-        "type": "FLYING"
-      },
-      "twoHexAttackBreath": {
-        "type": "TWO_HEX_ATTACK_BREATH"
-      },
-      "spellImmunity": {
-        "type": "LEVEL_SPELL_IMMUNITY",
-        "val": 3
-      },
-      "KING_1": {
-        "type": "KING",
-        "val": 0
-      }
-    },
-    "upgrades": [
-      "wake-of-gods.maps:dracoGoldDragon"
-    ],
-    "graphics": {
-      "mapAttackFromRight": "AvWattak.def:0:52",
-      "mapAttackFromLeft": "AvWattak.def:0:53",
-      "animation": "CGDRAG.DEF",
-      "map": "AVWdrag0.def",
-      "iconSmall": "CPRSMALL.def:0:28",
-      "iconLarge": "TWCRPORT.def:0:28",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.6,
-        "attack": 1.0,
-        "idle": 10
-      }
-    },
-    "sound": {
-      "attack": "GRDRATTK.wav",
-      "defend": "GRDRDFND.wav",
-      "killed": "GRDRKILL.wav",
-      "move": "GRDRMOVE.wav",
-      "wince": "GRDRWNCE.wav"
-    },
-    "name": {
-      "singular": "Green Dragon",
-      "plural": "Green Dragons"
-    },
-    "cost": {
-      "crystal": 1,
-      "gold": 2400
-    },
-    "fightValue": 3654,
-    "aiValue": 4872,
-    "growth": 1,
-    "horde": 0,
-    "hitPoints": 180,
-    "speed": 10,
-    "attack": 18,
-    "defense": 18,
-    "damage": {
-      "min": 40,
-      "max": 50
-    },
-    "shots": 0,
-    "advMapAmount": {
-      "min": 4,
-      "max": 10
-    },
-    "special": true,
-    "excludeFromRandomization": true
-  }
+	"dracoGrandElf" : {
+		"level" : 3,
+		"faction" : "rampart",
+		"shots" : 99,
+		"abilities" : {
+			"shooter" : {
+				"type" : "SHOOTER"
+			},
+			"doubleShot" : {
+				"type" : "ADDITIONAL_ATTACK",
+				"val" : 1,
+				"description" : "@creatures.core.marksman.bonus.extraAttack",
+				"effectRange" : "ONLY_DISTANCE_FIGHT"
+			}
+		},
+		"graphics" : {
+			"mapAttackFromRight" : "AvWattak.def:0:38",
+			"mapAttackFromLeft" : "AvWattak.def:0:39",
+			"animation" : "CGRELF.DEF",
+			"missile" : {
+				"projectile" : "PELFX.DEF",
+				"offset" : {
+					"upperX" : 32,
+					"upperY" : -77,
+					"middleX" : 40,
+					"middleY" : -61,
+					"lowerX" : 18,
+					"lowerY" : -55
+				},
+				"frameAngles" : [
+					90.0,
+					72.0,
+					45.0,
+					27.0,
+					0.0,
+					-27.0,
+					-45.0,
+					-72.0,
+					-90.0,
+					0.0,
+					0.0,
+					0.0
+				],
+				"attackClimaxFrame" : 11
+			},
+			"map" : "AVWelfx0.def",
+			"iconSmall" : "CPRSMALL.def:0:21",
+			"iconLarge" : "TWCRPORT.def:0:21",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.02,
+				"attack" : 1.0,
+				"idle" : 10
+			}
+		},
+		"sound" : {
+			"attack" : "GELFATTK.wav",
+			"defend" : "GELFDFND.wav",
+			"killed" : "GELFKILL.wav",
+			"move" : "GELFMOVE.wav",
+			"shoot" : "GELFSHOT.wav",
+			"wince" : "GELFWNCE.wav"
+		},
+		"name" : {
+			"singular" : "Grand Elf",
+			"plural" : "Grand Elves"
+		},
+		"cost" : {
+			"gold" : 225
+		},
+		"fightValue" : 195,
+		"aiValue" : 331,
+		"growth" : 7,
+		"horde" : 0,
+		"advMapAmount" : {
+			"min" : 12,
+			"max" : 20
+		},
+		"hitPoints" : 300,
+		"attack" : 50,
+		"defense" : 25,
+		"speed" : 19,
+		"damage" : {
+			"min" : 80,
+			"max" : 100
+		},
+		"special" : true,
+		"excludeFromRandomization" : true
+	},
+	"dracoArchMage" : {
+		"level" : 4,
+		"faction" : "tower",
+		"shots" : 99,
+		"abilities" : {
+			"shooter" : {
+				"type" : "SHOOTER"
+			},
+			"noMeleePenalty" : {
+				"type" : "NO_MELEE_PENALTY"
+			},
+			"noWallPenalty" : {
+				"type" : "NO_WALL_PENALTY"
+			},
+			"reduceSpellCost" : {
+				"type" : "CHANGES_SPELL_COST_FOR_ALLY",
+				"val" : 2
+			}
+		},
+		"graphics" : {
+			"mapAttackFromRight" : "AvWattak.def:0:70",
+			"mapAttackFromLeft" : "AvWattak.def:0:71",
+			"animation" : "CAMAGE.DEF",
+			"missile" : {
+				"attackClimaxFrame" : 8,
+				"ray" : [
+					{
+						"start" : [
+							160,
+							192,
+							0,
+							255
+						],
+						"end" : [
+							160,
+							192,
+							0,
+							64
+						]
+					},
+					{
+						"start" : [
+							128,
+							224,
+							128,
+							255
+						],
+						"end" : [
+							128,
+							224,
+							128,
+							128
+						]
+					},
+					{
+						"start" : [
+							32,
+							176,
+							32,
+							255
+						],
+						"end" : [
+							32,
+							176,
+							32,
+							255
+						]
+					},
+					{
+						"start" : [
+							128,
+							224,
+							128,
+							255
+						],
+						"end" : [
+							128,
+							224,
+							128,
+							128
+						]
+					},
+					{
+						"start" : [
+							160,
+							192,
+							0,
+							255
+						],
+						"end" : [
+							160,
+							192,
+							0,
+							64
+						]
+					}
+				],
+				"offset" : {
+					"upperX" : 28,
+					"upperY" : -107,
+					"middleX" : 43,
+					"middleY" : -99,
+					"lowerX" : 18,
+					"lowerY" : -92
+				},
+				"frameAngles" : [
+					90.0,
+					72.0,
+					45.0,
+					27.0,
+					0.0,
+					-27.0,
+					-45.0,
+					-72.0,
+					-90.0,
+					0.0,
+					0.0,
+					0.0
+				]
+			},
+			"map" : "AVWmagx0.def",
+			"iconSmall" : "CPRSMALL.def:0:37",
+			"iconLarge" : "TWCRPORT.def:0:37",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0,
+				"idle" : 10
+			}
+		},
+		"sound" : {
+			"attack" : "AMAGATTK.wav",
+			"defend" : "AMAGDFND.wav",
+			"killed" : "AMAGKILL.wav",
+			"move" : "AMAGMOVE.wav",
+			"shoot" : "AMAGSHOT.wav",
+			"wince" : "AMAGWNCE.wav"
+		},
+		"name" : {
+			"singular" : "Arch Mage",
+			"plural" : "Arch Magi"
+		},
+		"cost" : {
+			"gold" : 450
+		},
+		"fightValue" : 467,
+		"aiValue" : 680,
+		"growth" : 4,
+		"horde" : 0,
+		"advMapAmount" : {
+			"min" : 10,
+			"max" : 16
+		},
+		"hitPoints" : 700,
+		"attack" : 60,
+		"defense" : 20,
+		"speed" : 4,
+		"damage" : {
+			"min" : 100,
+			"max" : 200
+		},
+		"special" : true,
+		"excludeFromRandomization" : true
+	},
+	"dracoEnchanter" : {
+		"level" : 6,
+		"faction" : "neutral",
+		"excludeFromRandomization" : true,
+		"shots" : 99,
+		"abilities" : {
+			"shooter" : {
+				"type" : "SHOOTER"
+			},
+			"noMeleePenalty" : {
+				"type" : "NO_MELEE_PENALTY"
+			},
+			"noWallPenalty" : {
+				"type" : "NO_WALL_PENALTY"
+			},
+			"casts" : {
+				"type" : "CASTS",
+				"val" : 5
+			},
+			"castsHaste" : {
+				"type" : "ENCHANTER",
+				"subtype" : "haste",
+				"val" : 3,
+				"addInfo" : {
+					"cooldown" : 3,
+					"weight" : 15
+				}
+			},
+			"castsSlow" : {
+				"type" : "ENCHANTER",
+				"subtype" : "slow",
+				"val" : 3,
+				"addInfo" : {
+					"cooldown" : 3,
+					"weight" : 10
+				}
+			},
+			"castsStoneSkin" : {
+				"type" : "ENCHANTER",
+				"subtype" : "stoneSkin",
+				"val" : 3,
+				"addInfo" : {
+					"cooldown" : 3,
+					"weight" : 15
+				}
+			},
+			"castsBless" : {
+				"type" : "ENCHANTER",
+				"subtype" : "bless",
+				"val" : 3,
+				"addInfo" : {
+					"cooldown" : 3,
+					"weight" : 15
+				}
+			},
+			"castsWeakness" : {
+				"type" : "ENCHANTER",
+				"subtype" : "weakness",
+				"val" : 3,
+				"addInfo" : {
+					"cooldown" : 3,
+					"weight" : 4
+				}
+			},
+			"castsAirShield" : {
+				"type" : "ENCHANTER",
+				"subtype" : "airShield",
+				"val" : 3,
+				"addInfo" : {
+					"cooldown" : 3,
+					"weight" : 10
+				}
+			},
+			"castsBloodlust" : {
+				"type" : "ENCHANTER",
+				"subtype" : "bloodlust",
+				"val" : 3,
+				"addInfo" : {
+					"cooldown" : 3,
+					"weight" : 5
+				}
+			},
+			"castsCure" : {
+				"type" : "ENCHANTER",
+				"subtype" : "cure",
+				"val" : 3,
+				"addInfo" : {
+					"cooldown" : 3,
+					"weight" : 10
+				}
+			}
+		},
+		"graphics" : {
+			"mapAttackFromRight" : "AvWattak.def:0:272",
+			"mapAttackFromLeft" : "AvWattak.def:0:273",
+			"animation" : "Cench.DEF",
+			"missile" : {
+				"projectile" : "CPRZEAX.DEF",
+				"offset" : {
+					"upperX" : 37,
+					"upperY" : -98,
+					"middleX" : 62,
+					"middleY" : -53,
+					"lowerX" : 28,
+					"lowerY" : 3
+				},
+				"frameAngles" : [
+					90.0,
+					72.0,
+					45.0,
+					27.0,
+					0.0,
+					-27.0,
+					-45.0,
+					-72.0,
+					-90.0,
+					0.0,
+					0.0,
+					0.0
+				],
+				"attackClimaxFrame" : 6
+			},
+			"map" : "AVWench.def",
+			"iconSmall" : "CPRSMALL.def:0:138",
+			"iconLarge" : "TWCRPORT.def:0:138",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0,
+				"idle" : 10
+			}
+		},
+		"sound" : {
+			"attack" : "ENCHATTK.wav",
+			"defend" : "ENCHDFND.wav",
+			"killed" : "ENCHKILL.wav",
+			"move" : "ENCHMOVE.wav",
+			"shoot" : "ENCHSHOT.wav",
+			"wince" : "ENCHWNCE.wav"
+		},
+		"name" : {
+			"singular" : "Enchanter",
+			"plural" : "Enchanters"
+		},
+		"cost" : {
+			"gold" : 750
+		},
+		"fightValue" : 805,
+		"aiValue" : 1210,
+		"growth" : 2,
+		"horde" : 0,
+		"advMapAmount" : {
+			"min" : 5,
+			"max" : 12
+		},
+		"hitPoints" : 600,
+		"attack" : 100,
+		"defense" : 50,
+		"speed" : 12,
+		"damage" : {
+			"min" : 150,
+			"max" : 150
+		},
+		"special" : true
+	},
+	"dracoGoldDragon" : {
+		"level" : 7,
+		"faction" : "rampart",
+		"doubleWide" : true,
+		"abilities" : {
+			"dragon" : {
+				"type" : "DRAGON_NATURE"
+			},
+			"dragonSkeleton" : {
+				"type" : "SKELETON_TRANSFORMER_TARGET",
+				"subtype" : "boneDragon"
+			},
+			"canFly" : {
+				"type" : "FLYING"
+			},
+			"twoHexAttackBreath" : {
+				"type" : "TWO_HEX_ATTACK_BREATH"
+			},
+			"spellImmunity" : {
+				"type" : "LEVEL_SPELL_IMMUNITY",
+				"val" : 4
+			},
+			"KING_1" : {
+				"type" : "KING",
+				"val" : 0
+			}
+		},
+		"graphics" : {
+			"mapAttackFromRight" : "AvWattak.def:0:54",
+			"mapAttackFromLeft" : "AvWattak.def:0:55",
+			"animation" : "CDDRAG.DEF",
+			"map" : "AVWdrax0.def",
+			"iconSmall" : "CPRSMALL.def:0:29",
+			"iconLarge" : "TWCRPORT.def:0:29",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.6,
+				"attack" : 1.0,
+				"idle" : 10
+			}
+		},
+		"sound" : {
+			"attack" : "GODRATTK.wav",
+			"defend" : "GODRDFND.wav",
+			"killed" : "GODRKILL.wav",
+			"move" : "GODRMOVE.wav",
+			"wince" : "GODRWNCE.wav"
+		},
+		"name" : {
+			"singular" : "Gold Dragon",
+			"plural" : "Gold Dragons"
+		},
+		"cost" : {
+			"crystal" : 2,
+			"gold" : 4000
+		},
+		"fightValue" : 6220,
+		"aiValue" : 8613,
+		"growth" : 1,
+		"horde" : 0,
+		"advMapAmount" : {
+			"min" : 3,
+			"max" : 8
+		},
+		"hitPoints" : 3000,
+		"attack" : 50,
+		"defense" : 50,
+		"speed" : 16,
+		"shots" : 0,
+		"damage" : {
+			"min" : 80,
+			"max" : 100
+		},
+		"special" : true,
+		"excludeFromRandomization" : true
+	},
+	"dracoWarZealot" : {
+		"name" : {
+			"singular" : "War Zealot",
+			"plural" : "War Zealots"
+		},
+		"faction" : "neutral",
+		"level" : 10,
+		"cost" : {
+			"gold" : 1000,
+			"gems" : 30
+		},
+		"speed" : 8,
+		"hitPoints" : 400,
+		"shots" : 24,
+		"attack" : 40,
+		"defense" : 40,
+		"damage" : {
+			"min" : 33,
+			"max" : 33
+		},
+		"fightValue" : 700,
+		"aiValue" : 1000,
+		"advMapAmount" : {
+			"min" : 6,
+			"max" : 10
+		},
+		"growth" : 2,
+		"hasDoubleWeek" : false,
+		"abilities" : {
+			"canShoot" : {
+				"type" : "SHOOTER"
+			},
+			"noMeleePenalty" : {
+				"type" : "NO_MELEE_PENALTY"
+			},
+			"spellMagicMirror" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
+				"addInfo" : {
+					"spell" : "magicMirror"
+				},
+				"val" : 3
+			},
+			"fearless" : {
+				"type" : "FEARFUL",
+				"valueType" : "INDEPENDENT_MIN",
+				"val" : 0,
+				"description" : "{Fearless}\nImmune to Fear ability",
+				"icon" : "icons/e_fearl.png"
+			},
+			"mindImmunity" : {
+				"type" : "MIND_IMMUNITY"
+			},
+			"fireImmunity" : {
+				"type" : "SPELL_SCHOOL_IMMUNITY",
+				"subtype" : "fire"
+			},
+			"doubleShot" : {
+				"type" : "ADDITIONAL_ATTACK",
+				"val" : 1,
+				"effectRange" : "ONLY_DISTANCE_FIGHT"
+			}
+		},
+		"graphics" : {
+			"animation" : "creatures/warZealot/ZM169ZL",
+			"map" : "creatures/warZealot/zmm169z",
+			"iconSmall" : "creatures/warZealot/CPrS169N",
+			"iconLarge" : "creatures/warZealot/CPrL169M",
+			"mapAttackFromRight" : "avwattak/ZAvW169a",
+			"mapAttackFromLeft" : "avwattak/ZAvW169b",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1,
+				"attack" : 1,
+				"idle" : 10
+			},
+			"missile" : {
+				"projectile" : "CPRZEAX.DEF",
+				"attackClimaxFrame" : 6,
+				"offset" : {
+					"upperX" : 37,
+					"upperY" : -98,
+					"middleX" : 62,
+					"middleY" : -53,
+					"lowerX" : 28,
+					"lowerY" : 3
+				},
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
+			}
+		},
+		"sound" : {
+			"attack" : "ZELTATTK.wav",
+			"defend" : "ZELTDFND.wav",
+			"killed" : "ZELTKILL.wav",
+			"move" : "ZELTMOVE.wav",
+			"shoot" : "ZELTSHOT.wav",
+			"wince" : "ZELTWNCE.wav"
+		},
+		"horde" : 0,
+		"special" : true,
+		"excludeFromRandomization" : true
+	},
+	"dracoGreenDragon" : {
+		"level" : 7,
+		"faction" : "rampart",
+		"doubleWide" : true,
+		"abilities" : {
+			"dragon" : {
+				"type" : "DRAGON_NATURE"
+			},
+			"dragonSkeleton" : {
+				"type" : "SKELETON_TRANSFORMER_TARGET",
+				"subtype" : "boneDragon"
+			},
+			"canFly" : {
+				"type" : "FLYING"
+			},
+			"twoHexAttackBreath" : {
+				"type" : "TWO_HEX_ATTACK_BREATH"
+			},
+			"spellImmunity" : {
+				"type" : "LEVEL_SPELL_IMMUNITY",
+				"val" : 3
+			},
+			"KING_1" : {
+				"type" : "KING",
+				"val" : 0
+			}
+		},
+		"upgrades" : [
+			"wake-of-gods.maps:dracoGoldDragon"
+		],
+		"graphics" : {
+			"mapAttackFromRight" : "AvWattak.def:0:52",
+			"mapAttackFromLeft" : "AvWattak.def:0:53",
+			"animation" : "CGDRAG.DEF",
+			"map" : "AVWdrag0.def",
+			"iconSmall" : "CPRSMALL.def:0:28",
+			"iconLarge" : "TWCRPORT.def:0:28",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.6,
+				"attack" : 1.0,
+				"idle" : 10
+			}
+		},
+		"sound" : {
+			"attack" : "GRDRATTK.wav",
+			"defend" : "GRDRDFND.wav",
+			"killed" : "GRDRKILL.wav",
+			"move" : "GRDRMOVE.wav",
+			"wince" : "GRDRWNCE.wav"
+		},
+		"name" : {
+			"singular" : "Green Dragon",
+			"plural" : "Green Dragons"
+		},
+		"cost" : {
+			"crystal" : 1,
+			"gold" : 2400
+		},
+		"fightValue" : 3654,
+		"aiValue" : 4872,
+		"growth" : 1,
+		"horde" : 0,
+		"hitPoints" : 180,
+		"speed" : 10,
+		"attack" : 18,
+		"defense" : 18,
+		"damage" : {
+			"min" : 40,
+			"max" : 50
+		},
+		"shots" : 0,
+		"advMapAmount" : {
+			"min" : 4,
+			"max" : 10
+		},
+		"special" : true,
+		"excludeFromRandomization" : true
+	}
 }

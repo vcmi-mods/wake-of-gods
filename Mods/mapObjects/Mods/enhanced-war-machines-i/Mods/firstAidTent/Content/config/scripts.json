@@ -1,41 +1,41 @@
 {
-    "tentHeal": {
-        "implements": "spellEffect",
-        "script": "spells/tentHeal",
-        "patches": [],
-        "schema": {
-            "properties": {
-                "type": {},
-                "optional": {},
-                "indirect": {},
-                "minValue": {},
-                "healLevel": {},
-                "healPower": {},
-                "minFullUnits": {}
-            },
-            "additionalProperties": false
-        }
-    },
-    "tentAuto": {
-        "implements": "battleEvent",
-        "script": "combat/tentAuto",
-        "patches": [],
-        "priority": 0,
-        "schema": {
-            "properties": {},
-            "additionalProperties": false
-        },
-        "description": ""
-    },
-    "tentMastery": {
-        "implements": "battleEvent",
-        "script": "combat/tentMastery",
-        "patches": [],
-        "priority": 0,
-        "schema": {
-            "properties": {},
-            "additionalProperties": false
-        },
-        "description": ""
-    }
+	"tentHeal" : {
+		"implements" : "spellEffect",
+		"script" : "spells/tentHeal",
+		"patches" : [],
+		"schema" : {
+			"properties" : {
+				"type" : {},
+				"optional" : {},
+				"indirect" : {},
+				"minValue" : {},
+				"healLevel" : {},
+				"healPower" : {},
+				"minFullUnits" : {}
+			},
+			"additionalProperties" : false
+		}
+	},
+	"tentAuto" : {
+		"implements" : "battleEvent",
+		"script" : "combat/tentAuto",
+		"patches" : [],
+		"priority" : 0,
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : ""
+	},
+	"tentMastery" : {
+		"implements" : "battleEvent",
+		"script" : "combat/tentMastery",
+		"patches" : [],
+		"priority" : 0,
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : ""
+	}
 }

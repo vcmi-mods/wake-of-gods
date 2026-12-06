@@ -1,20 +1,20 @@
 {
-    "name": "An’s Expansion – War Machine 2 Compatibility",
-    "description": "An’s Expansion – War Machine 2 Compatibility for Ballista levels 1–5.",
-    "version": "1.0.0",
-    "modType": "Compatibility",
-    "depends": [
-        "an-expansion.war-machine.war-machine-2"
-    ],
-    "creatures": [
-        "config/compatibility.json"
-    ],
-    "polish": {
-        "name": "Zgodność z An’s Expansion – War Machine 2",
-        "description": "Zgodność z An’s Expansion – War Machine 2 – balisty poziomów 1–5."
-    },
-    "softDepends": [
-        "wake-of-gods.mapobjects.enhanced-war-machines-i.anwarmachine"
-    ],
-    "author": "WoG port project"
+	"name" : "An’s Expansion – War Machine 2 Compatibility",
+	"description" : "An’s Expansion – War Machine 2 Compatibility for Ballista levels 1–5.",
+	"version" : "1.0.0",
+	"modType" : "Compatibility",
+	"depends" : [
+		"an-expansion.war-machine.war-machine-2"
+	],
+	"creatures" : [
+		"config/compatibility.json"
+	],
+	"polish" : {
+		"name" : "Zgodność z An’s Expansion – War Machine 2",
+		"description" : "Zgodność z An’s Expansion – War Machine 2 – balisty poziomów 1–5."
+	},
+	"softDepends" : [
+		"wake-of-gods.mapobjects.enhanced-war-machines-i.anwarmachine"
+	],
+	"author" : "WoG port project"
 }

@@ -1,17 +1,17 @@
 {
-    "name": "The Great Expansion Compatibility",
-    "description": "Extends Welding Mask additional attack to the entire Ballista family.",
-    "version": "1.0.0",
-    "modType": "Compatibility",
-    "depends": [
-        "the-great-expansion"
-    ],
-    "artifacts": [
-        "config/compatibility.json"
-    ],
-    "polish": {
-        "name": "Zgodność z The Great Expansion",
-        "description": "Rozszerza dodatkowy ostrzał z Welding Mask na wszystkie poziomy balisty."
-    },
-    "author": "WoG port project"
+	"name" : "The Great Expansion Compatibility",
+	"description" : "Extends Welding Mask additional attack to the entire Ballista family.",
+	"version" : "1.0.0",
+	"modType" : "Compatibility",
+	"depends" : [
+		"the-great-expansion"
+	],
+	"artifacts" : [
+		"config/compatibility.json"
+	],
+	"polish" : {
+		"name" : "Zgodność z The Great Expansion",
+		"description" : "Rozszerza dodatkowy ostrzał z Welding Mask na wszystkie poziomy balisty."
+	},
+	"author" : "WoG port project"
 }

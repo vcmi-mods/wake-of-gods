@@ -1,100 +1,100 @@
 {
-    "core:ballistics": {
-        "base": {
-            "effects": {
-                "ewmCartCap2": {
-                    "type": "DAMAGE_RECEIVED_CAP",
-                    "propagator": "ARMY",
-                    "limiters": [
-                        {
-                            "type": "CREATURE_TYPE_LIMITER",
-                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel2"
-                        }
-                    ],
-                    "valueType": "AT_MOST"
-                },
-                "ewmCartCap3": {
-                    "type": "DAMAGE_RECEIVED_CAP",
-                    "propagator": "ARMY",
-                    "limiters": [
-                        {
-                            "type": "CREATURE_TYPE_LIMITER",
-                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel3"
-                        }
-                    ],
-                    "valueType": "AT_MOST"
-                },
-                "ewmCartCap4": {
-                    "type": "DAMAGE_RECEIVED_CAP",
-                    "propagator": "ARMY",
-                    "limiters": [
-                        {
-                            "type": "CREATURE_TYPE_LIMITER",
-                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel4"
-                        }
-                    ],
-                    "valueType": "AT_MOST"
-                },
-                "ewmCartCap5": {
-                    "type": "DAMAGE_RECEIVED_CAP",
-                    "propagator": "ARMY",
-                    "limiters": [
-                        {
-                            "type": "CREATURE_TYPE_LIMITER",
-                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel5"
-                        }
-                    ],
-                    "valueType": "AT_MOST"
-                }
-            }
-        },
-        "basic": {
-            "effects": {
-                "ewmCartCap2": {
-                    "val": 40
-                },
-                "ewmCartCap3": {
-                    "val": 40
-                },
-                "ewmCartCap4": {
-                    "val": 40
-                },
-                "ewmCartCap5": {
-                    "val": 40
-                }
-            }
-        },
-        "advanced": {
-            "effects": {
-                "ewmCartCap2": {
-                    "val": 40
-                },
-                "ewmCartCap3": {
-                    "val": 40
-                },
-                "ewmCartCap4": {
-                    "val": 40
-                },
-                "ewmCartCap5": {
-                    "val": 40
-                }
-            }
-        },
-        "expert": {
-            "effects": {
-                "ewmCartCap2": {
-                    "val": 40
-                },
-                "ewmCartCap3": {
-                    "val": 40
-                },
-                "ewmCartCap4": {
-                    "val": 40
-                },
-                "ewmCartCap5": {
-                    "val": 40
-                }
-            }
-        }
-    }
+	"core:ballistics" : {
+		"base" : {
+			"effects" : {
+				"ewmCartCap2" : {
+					"type" : "DAMAGE_RECEIVED_CAP",
+					"propagator" : "ARMY",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel2"
+						}
+					],
+					"valueType" : "AT_MOST"
+				},
+				"ewmCartCap3" : {
+					"type" : "DAMAGE_RECEIVED_CAP",
+					"propagator" : "ARMY",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel3"
+						}
+					],
+					"valueType" : "AT_MOST"
+				},
+				"ewmCartCap4" : {
+					"type" : "DAMAGE_RECEIVED_CAP",
+					"propagator" : "ARMY",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel4"
+						}
+					],
+					"valueType" : "AT_MOST"
+				},
+				"ewmCartCap5" : {
+					"type" : "DAMAGE_RECEIVED_CAP",
+					"propagator" : "ARMY",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel5"
+						}
+					],
+					"valueType" : "AT_MOST"
+				}
+			}
+		},
+		"basic" : {
+			"effects" : {
+				"ewmCartCap2" : {
+					"val" : 40
+				},
+				"ewmCartCap3" : {
+					"val" : 40
+				},
+				"ewmCartCap4" : {
+					"val" : 40
+				},
+				"ewmCartCap5" : {
+					"val" : 40
+				}
+			}
+		},
+		"advanced" : {
+			"effects" : {
+				"ewmCartCap2" : {
+					"val" : 40
+				},
+				"ewmCartCap3" : {
+					"val" : 40
+				},
+				"ewmCartCap4" : {
+					"val" : 40
+				},
+				"ewmCartCap5" : {
+					"val" : 40
+				}
+			}
+		},
+		"expert" : {
+			"effects" : {
+				"ewmCartCap2" : {
+					"val" : 40
+				},
+				"ewmCartCap3" : {
+					"val" : 40
+				},
+				"ewmCartCap4" : {
+					"val" : 40
+				},
+				"ewmCartCap5" : {
+					"val" : 40
+				}
+			}
+		}
+	}
 }

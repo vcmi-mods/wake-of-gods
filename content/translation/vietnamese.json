@@ -749,5 +749,17 @@
 	"mapObject.wake-of-gods.mapobjects.junkMerchant.junkMerchant.onVisited": "Thông báo khi đã ghé thăm",
 	"mapObject.wake-of-gods.mapobjects.junkMerchant.junkMerchant.name": "Thương Nhân Phế Phẩm",
 	"mapObject.wake-of-gods.mapobjects.junkMerchant.junkMerchant.onEmpty": "{Thương nhân Phế phẩm}\n\nNếu ngươi không còn món đồ nào khác tháo ra đưa cho ta xem thì hôm nay chắc ta không làm ăn được rồi. Không sao đâu, lúc nào quay lại cũng được!",
-	"mapObject.wake-of-gods.mapobjects.junkMerchant.junkMerchant.onSelect": "{Thương nhân Phế phẩm}\n\ntrao đổi 32 loại báu vật, chủ yếu là các món đồ có chỉ số thấp, cùng các cuộn sớ phép."
+	"mapObject.wake-of-gods.mapobjects.junkMerchant.junkMerchant.onSelect": "{Thương nhân Phế phẩm}\n\ntrao đổi 32 loại báu vật, chủ yếu là các món đồ có chỉ số thấp, cùng các cuộn sớ phép.",
+	"mod.mapobjects.almshouse.name": "Đối tượng bản đồ",
+	"mod.mapobjects.arcanetower.name": "Đối tượng bản đồ",
+	"mod.mapobjects.artificer.name": "Đối tượng bản đồ",
+	"mod.mapobjects.battleacademy.name": "Đối tượng bản đồ",
+	"mod.mapobjects.junkmerchant.name": "Đối tượng bản đồ",
+	"mod.mapobjects.magicmushrooms.name": "Đối tượng bản đồ",
+	"mod.mapobjects.mirrorofthehomeway.name": "Đối tượng bản đồ",
+	"mod.mapobjects.palaceofdreams.name": "Đối tượng bản đồ",
+	"mod.mapobjects.potionfountains.name": "Đối tượng bản đồ",
+	"mod.mapobjects.schoolofwizardry.name": "Đối tượng bản đồ",
+	"mod.mapobjects.sphinxes.name": "Đối tượng bản đồ",
+	"mod.mapobjects.warmachinesonmap.name": "Cỗ máy chiến đấu trên bản đồ"
 }

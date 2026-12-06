@@ -1,71 +1,71 @@
 {
-  "name": "8th level units",
-  "description": "Adds level 8 units for WoG.\r\nhttp://www.heroesofmightandmagic.com/wakeofgods/8lvl.shtml",
-  "modType": "Creatures",
-  "author": "WoG Team",
-  "contact": "http://forum.vcmi.eu/index.php",
-  "version": "1.0",
-  "chinese": {
-    "name": "8级生物",
-    "description": "添加WoG的8级生物。\r\nhttp://www.heroesofmightandmagic.com/wakeofgods/8lvl.shtml"
-  },
-  "czech": {
-    "name": "Jednotky 8. úrovně",
-    "description": "Přidává jednotky 8. úrovně.\r\nhttp://www.heroesofmightandmagic.com/wakeofgods/8lvl.shtml"
-  },
-  "creatures": [
-    "config/creatures/supremeArchangel.json",
-    "config/creatures/diamondDragon.json",
-    "config/creatures/lordOfThunder.json",
-    "config/creatures/hellBaron.json",
-    "config/creatures/bloodDragon.json",
-    "config/creatures/darknessDragon.json",
-    "config/creatures/ghostBehemoth.json",
-    "config/creatures/hellHydra.json",
-    "config/creatures/sacredPhoenix.json",
-    "config/level8CreaturesStackExp.json",
-    "config/wiki.json"
-  ],
-  "artifacts": [
-    "config/artifacts/magicWand.json"
-  ],
-  "objects": [
-    "config/level8Dwellings.json"
-  ],
-  "polish": {
-    "name": "Jednostki 8-go poziomu",
-    "description": "Dodaje jednostki 8-go poziomu z WoG.\r\nhttp://www.heroesofmightandmagic.com/wakeofgods/8lvl.shtml",
-    "translations": [
-      "config/translations/polish.json"
-    ]
-  },
-  "portuguese": {
-    "name": "Unidades de 8º Nível",
-    "description": "Adiciona unidades de nível 8 para o WoG.\r\nhttp://www.heroesofmightandmagic.com/wakeofgods/8lvl.shtml"
-  },
-  "russian": {
-    "name": "юниты 8‑го уровня",
-    "description": "Добавляет юнитов 8‑го уровня для WoG.\nhttp://www.heroesofmightandmagic.com/wakeofgods/8lvl.shtml"
-  },
-  "ukrainian": {
-    "name": "Істоти 8-го рівня",
-    "description": "Додає істот 8-го рівня з WoG.\nhttp://www.heroesofmightandmagic.com/wakeofgods/8lvl.shtml"
-  },
-  "vietnamese": {
-    "name": "Đơn vị quân cấp 8",
-    "description": "Thêm các đơn vị quân cấp 8 cho WoG.\r\nhttp://www.heroesofmightandmagic.com/wakeofgods/8lvl.shtml"
-  },
-  "scripts": [
-    "config/stackExperienceAging.json",
-    "config/stackExperienceDeflect.json",
-    "config/stackExperienceFear.json"
-  ],
-  "english": {
-    "translations": [
-      "config/translations/english.json"
-    ]
-  },
-  "translations": [
-    "config/translations/wikiEnglish.json"
-  ]
+	"name" : "8th level units",
+	"description" : "Adds level 8 units for WoG.\r\nhttp://www.heroesofmightandmagic.com/wakeofgods/8lvl.shtml",
+	"modType" : "Creatures",
+	"author" : "WoG Team",
+	"contact" : "http://forum.vcmi.eu/index.php",
+	"version" : "1.0",
+	"chinese" : {
+		"name" : "8级生物",
+		"description" : "添加WoG的8级生物。\r\nhttp://www.heroesofmightandmagic.com/wakeofgods/8lvl.shtml"
+	},
+	"czech" : {
+		"name" : "Jednotky 8. úrovně",
+		"description" : "Přidává jednotky 8. úrovně.\r\nhttp://www.heroesofmightandmagic.com/wakeofgods/8lvl.shtml"
+	},
+	"creatures" : [
+		"config/creatures/supremeArchangel.json",
+		"config/creatures/diamondDragon.json",
+		"config/creatures/lordOfThunder.json",
+		"config/creatures/hellBaron.json",
+		"config/creatures/bloodDragon.json",
+		"config/creatures/darknessDragon.json",
+		"config/creatures/ghostBehemoth.json",
+		"config/creatures/hellHydra.json",
+		"config/creatures/sacredPhoenix.json",
+		"config/level8CreaturesStackExp.json",
+		"config/wiki.json"
+	],
+	"artifacts" : [
+		"config/artifacts/magicWand.json"
+	],
+	"objects" : [
+		"config/level8Dwellings.json"
+	],
+	"polish" : {
+		"name" : "Jednostki 8-go poziomu",
+		"description" : "Dodaje jednostki 8-go poziomu z WoG.\r\nhttp://www.heroesofmightandmagic.com/wakeofgods/8lvl.shtml",
+		"translations" : [
+			"config/translations/polish.json"
+		]
+	},
+	"portuguese" : {
+		"name" : "Unidades de 8º Nível",
+		"description" : "Adiciona unidades de nível 8 para o WoG.\r\nhttp://www.heroesofmightandmagic.com/wakeofgods/8lvl.shtml"
+	},
+	"russian" : {
+		"name" : "юниты 8‑го уровня",
+		"description" : "Добавляет юнитов 8‑го уровня для WoG.\nhttp://www.heroesofmightandmagic.com/wakeofgods/8lvl.shtml"
+	},
+	"ukrainian" : {
+		"name" : "Істоти 8-го рівня",
+		"description" : "Додає істот 8-го рівня з WoG.\nhttp://www.heroesofmightandmagic.com/wakeofgods/8lvl.shtml"
+	},
+	"vietnamese" : {
+		"name" : "Đơn vị quân cấp 8",
+		"description" : "Thêm các đơn vị quân cấp 8 cho WoG.\r\nhttp://www.heroesofmightandmagic.com/wakeofgods/8lvl.shtml"
+	},
+	"scripts" : [
+		"config/stackExperienceAging.json",
+		"config/stackExperienceDeflect.json",
+		"config/stackExperienceFear.json"
+	],
+	"english" : {
+		"translations" : [
+			"config/translations/english.json"
+		]
+	},
+	"translations" : [
+		"config/translations/wikiEnglish.json"
+	]
 }

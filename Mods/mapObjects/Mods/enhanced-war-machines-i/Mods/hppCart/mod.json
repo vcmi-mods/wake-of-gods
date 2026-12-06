@@ -1,33 +1,33 @@
 {
-    "name": "HPP Ammo Cart progression",
-    "description": "Optional Ammo Cart compatibility patch.",
-    "version": "1.0.0",
-    "author": "WoG port project",
-    "modType": "Compatibility",
-    "depends": [
-        "hirki-plus-patch.new ranged",
-        "hota.factory",
-        "hota.cove",
-        "hota.bulwark",
-        "hota.cannon"
-    ],
-    "artifacts": [
-        "config/artifact.json"
-    ],
-    "creatures": [
-        "config/cart.json"
-    ],
-    "factions": [
-        "config/town.json"
-    ],
-    "translations": [
-        "translations/english.json"
-    ],
-    "polish": {
-        "name": "Rozwój wozu HPP",
-        "translations": [
-            "translations/polish.json"
-        ],
-        "description": "Opcjonalny moduł zgodności wozu z amunicją."
-    }
+	"name" : "HPP Ammo Cart progression",
+	"description" : "Optional Ammo Cart compatibility patch.",
+	"version" : "1.0.0",
+	"author" : "WoG port project",
+	"modType" : "Compatibility",
+	"depends" : [
+		"hirki-plus-patch.new ranged",
+		"hota.factory",
+		"hota.cove",
+		"hota.bulwark",
+		"hota.cannon"
+	],
+	"artifacts" : [
+		"config/artifact.json"
+	],
+	"creatures" : [
+		"config/cart.json"
+	],
+	"factions" : [
+		"config/town.json"
+	],
+	"translations" : [
+		"translations/english.json"
+	],
+	"polish" : {
+		"name" : "Rozwój wozu HPP",
+		"translations" : [
+			"translations/polish.json"
+		],
+		"description" : "Opcjonalny moduł zgodności wozu z amunicją."
+	}
 }

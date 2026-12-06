@@ -1,8 +1,8 @@
 {
-  "entries": {
-    "wog.wiki.warmachinesonmap": {
-      "name": "wog.wiki.warmachinesonmap.name",
-      "description": "wog.wiki.warmachinesonmap.description"
-    }
-  }
+	"entries" : {
+		"wog.wiki.warmachinesonmap" : {
+			"name" : "wog.wiki.warmachinesonmap.name",
+			"description" : "wog.wiki.warmachinesonmap.description"
+		}
+	}
 }

@@ -1,17 +1,17 @@
 {
-    "core:artillery": {
-        "expert": {
-            "effects": {
-                "noDistancePenaltyBallista": {
-                    "limiters": [
-                        {
-                            "type": "CREATURE_TYPE_LIMITER",
-                            "creature": "ballista",
-                            "includeUpgrades": true
-                        }
-                    ]
-                }
-            }
-        }
-    }
+	"core:artillery" : {
+		"expert" : {
+			"effects" : {
+				"noDistancePenaltyBallista" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "ballista",
+							"includeUpgrades" : true
+						}
+					]
+				}
+			}
+		}
+	}
 }

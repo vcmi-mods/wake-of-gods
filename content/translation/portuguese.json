@@ -515,5 +515,17 @@
 	"mod.woggraphicfix.name": "Correção Gráfica WoG",
 	"mod.woggraphicfix.description": "Novos gráficos para os objetos de mapa do SoD/WoG.",
 	"mod.woggraphicfix.wf_heroes3datapatch.name": "Patch de Dados do Heroes III",
-	"mod.woggraphicfix.wf_heroes3datapatch.description": "Correções e melhorias nos gráficos e sons para alguns recursos do jogo SoD."
+	"mod.woggraphicfix.wf_heroes3datapatch.description": "Correções e melhorias nos gráficos e sons para alguns recursos do jogo SoD.",
+	"mod.mapobjects.almshouse.name": "Objetos do Mapa",
+	"mod.mapobjects.arcanetower.name": "Objetos do Mapa",
+	"mod.mapobjects.artificer.name": "Objetos do Mapa",
+	"mod.mapobjects.battleacademy.name": "Objetos do Mapa",
+	"mod.mapobjects.junkmerchant.name": "Objetos do Mapa",
+	"mod.mapobjects.magicmushrooms.name": "Objetos do Mapa",
+	"mod.mapobjects.mirrorofthehomeway.name": "Objetos do Mapa",
+	"mod.mapobjects.palaceofdreams.name": "Objetos do Mapa",
+	"mod.mapobjects.potionfountains.name": "Objetos do Mapa",
+	"mod.mapobjects.schoolofwizardry.name": "Objetos do Mapa",
+	"mod.mapobjects.sphinxes.name": "Objetos do Mapa",
+	"mod.mapobjects.warmachinesonmap.name": "Máquinas de Guerra no Mapa"
 }

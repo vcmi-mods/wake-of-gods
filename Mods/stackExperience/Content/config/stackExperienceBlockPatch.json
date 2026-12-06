@@ -1,7 +1,7 @@
 {
-  "core:damageCalculator": {
-    "patches": {
-      "append": "damage/stackExperienceBlockCap"
-    }
-  }
+	"core:damageCalculator" : {
+		"patches" : {
+			"append" : "damage/stackExperienceBlockCap"
+		}
+	}
 }

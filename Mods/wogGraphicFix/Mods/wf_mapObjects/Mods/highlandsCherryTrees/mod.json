@@ -1,20 +1,20 @@
 {
-	"name": "Highlands Cherry Trees",
-	"description": "Adds cherry tree decorations exclusively to the HotA Highlands terrain.",
-	"author": "Grossmaster",
-	"modType": "Compatibility",
-	"version": "1.0",
-	"depends": [
+	"name" : "Highlands Cherry Trees",
+	"description" : "Adds cherry tree decorations exclusively to the HotA Highlands terrain.",
+	"author" : "Grossmaster",
+	"modType" : "Compatibility",
+	"version" : "1.0",
+	"depends" : [
 		"hota.highlandsterrain"
 	],
-	"objects": [
+	"objects" : [
 		"config/wgfCherryTrees"
 	],
-	"biomes": [
+	"biomes" : [
 		"config/wogGraphicFixBiomes"
 	],
-	"polish": {
-		"name": "Drzewa czereśniowe na Wyżynach",
-		"description": "Dodaje drzewa czereśniowe wyłącznie na terenie Wyżyn z moda HotA."
+	"polish" : {
+		"name" : "Drzewa czereśniowe na Wyżynach",
+		"description" : "Dodaje drzewa czereśniowe wyłącznie na terenie Wyżyn z moda HotA."
 	}
 }

@@ -1,7 +1,7 @@
 {
-  "core:summonGuardians": {
-    "patches": {
-      "append": "combat/stackExperienceGuardBonus"
-    }
-  }
+	"core:summonGuardians" : {
+		"patches" : {
+			"append" : "combat/stackExperienceGuardBonus"
+		}
+	}
 }

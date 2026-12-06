@@ -1,74 +1,74 @@
 {
-    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2": {
-        "shots": 16,
-        "abilities": {
-            "ammoCartBallistaPathMarker": {
-                "type": "MAGIC_SCHOOL_SKILL",
-                "subtype": "spellSchool.water",
-                "valueType": "BASE_NUMBER",
-                "val": 1,
-                "propagator": "HERO",
-                "limiters": [
-                    {
-                        "type": "CREATURE_TYPE_LIMITER",
-                        "creature": "creature.ammoCart"
-                    }
-                ]
-            }
-        }
-    },
-    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3": {
-        "shots": 16,
-        "abilities": {
-            "ammoCartBallistaPathMarker": {
-                "type": "MAGIC_SCHOOL_SKILL",
-                "subtype": "spellSchool.water",
-                "valueType": "BASE_NUMBER",
-                "val": 1,
-                "propagator": "HERO",
-                "limiters": [
-                    {
-                        "type": "CREATURE_TYPE_LIMITER",
-                        "creature": "creature.ammoCart"
-                    }
-                ]
-            }
-        }
-    },
-    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4": {
-        "shots": 16,
-        "abilities": {
-            "ammoCartBallistaPathMarker": {
-                "type": "MAGIC_SCHOOL_SKILL",
-                "subtype": "spellSchool.water",
-                "valueType": "BASE_NUMBER",
-                "val": 1,
-                "propagator": "HERO",
-                "limiters": [
-                    {
-                        "type": "CREATURE_TYPE_LIMITER",
-                        "creature": "creature.ammoCart"
-                    }
-                ]
-            }
-        }
-    },
-    "wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5": {
-        "shots": 16,
-        "abilities": {
-            "ammoCartBallistaPathMarker": {
-                "type": "MAGIC_SCHOOL_SKILL",
-                "subtype": "spellSchool.water",
-                "valueType": "BASE_NUMBER",
-                "val": 1,
-                "propagator": "HERO",
-                "limiters": [
-                    {
-                        "type": "CREATURE_TYPE_LIMITER",
-                        "creature": "creature.ammoCart"
-                    }
-                ]
-            }
-        }
-    }
+	"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2" : {
+		"shots" : 16,
+		"abilities" : {
+			"ammoCartBallistaPathMarker" : {
+				"type" : "MAGIC_SCHOOL_SKILL",
+				"subtype" : "spellSchool.water",
+				"valueType" : "BASE_NUMBER",
+				"val" : 1,
+				"propagator" : "HERO",
+				"limiters" : [
+					{
+						"type" : "CREATURE_TYPE_LIMITER",
+						"creature" : "creature.ammoCart"
+					}
+				]
+			}
+		}
+	},
+	"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3" : {
+		"shots" : 16,
+		"abilities" : {
+			"ammoCartBallistaPathMarker" : {
+				"type" : "MAGIC_SCHOOL_SKILL",
+				"subtype" : "spellSchool.water",
+				"valueType" : "BASE_NUMBER",
+				"val" : 1,
+				"propagator" : "HERO",
+				"limiters" : [
+					{
+						"type" : "CREATURE_TYPE_LIMITER",
+						"creature" : "creature.ammoCart"
+					}
+				]
+			}
+		}
+	},
+	"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4" : {
+		"shots" : 16,
+		"abilities" : {
+			"ammoCartBallistaPathMarker" : {
+				"type" : "MAGIC_SCHOOL_SKILL",
+				"subtype" : "spellSchool.water",
+				"valueType" : "BASE_NUMBER",
+				"val" : 1,
+				"propagator" : "HERO",
+				"limiters" : [
+					{
+						"type" : "CREATURE_TYPE_LIMITER",
+						"creature" : "creature.ammoCart"
+					}
+				]
+			}
+		}
+	},
+	"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5" : {
+		"shots" : 16,
+		"abilities" : {
+			"ammoCartBallistaPathMarker" : {
+				"type" : "MAGIC_SCHOOL_SKILL",
+				"subtype" : "spellSchool.water",
+				"valueType" : "BASE_NUMBER",
+				"val" : 1,
+				"propagator" : "HERO",
+				"limiters" : [
+					{
+						"type" : "CREATURE_TYPE_LIMITER",
+						"creature" : "creature.ammoCart"
+					}
+				]
+			}
+		}
+	}
 }

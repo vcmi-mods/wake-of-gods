@@ -1,1540 +1,1540 @@
 {
-  "dragoniaRampart": {
-    "nativeTerrain": [
-      "grass"
-    ],
-    "alignment": "good",
-    "creatureBackground": {
-      "120px": "TPCASRAM",
-      "130px": "CRBKGRAM"
-    },
-    "boat": "boatCastle",
-    "puzzleMap": {
-      "prefix": "PUZRAM",
-      "pieces": [
-        {
-          "x": 7,
-          "y": 8,
-          "index": 2
-        },
-        {
-          "x": 7,
-          "y": 101,
-          "index": 13
-        },
-        {
-          "x": 7,
-          "y": 195,
-          "index": 20
-        },
-        {
-          "x": 7,
-          "y": 310,
-          "index": 6
-        },
-        {
-          "x": 7,
-          "y": 378,
-          "index": 22
-        },
-        {
-          "x": 7,
-          "y": 449,
-          "index": 21
-        },
-        {
-          "x": 61,
-          "y": 8,
-          "index": 19
-        },
-        {
-          "x": 97,
-          "y": 42,
-          "index": 8
-        },
-        {
-          "x": 98,
-          "y": 201,
-          "index": 24
-        },
-        {
-          "x": 108,
-          "y": 308,
-          "index": 36
-        },
-        {
-          "x": 115,
-          "y": 461,
-          "index": 1
-        },
-        {
-          "x": 129,
-          "y": 366,
-          "index": 7
-        },
-        {
-          "x": 134,
-          "y": 8,
-          "index": 4
-        },
-        {
-          "x": 157,
-          "y": 188,
-          "index": 25
-        },
-        {
-          "x": 160,
-          "y": 309,
-          "index": 39
-        },
-        {
-          "x": 162,
-          "y": 441,
-          "index": 11
-        },
-        {
-          "x": 164,
-          "y": 126,
-          "index": 28
-        },
-        {
-          "x": 174,
-          "y": 390,
-          "index": 33
-        },
-        {
-          "x": 178,
-          "y": 188,
-          "index": 46
-        },
-        {
-          "x": 187,
-          "y": 258,
-          "index": 41
-        },
-        {
-          "x": 190,
-          "y": 24,
-          "index": 38
-        },
-        {
-          "x": 215,
-          "y": 272,
-          "index": 45
-        },
-        {
-          "x": 255,
-          "y": 443,
-          "index": 9
-        },
-        {
-          "x": 265,
-          "y": 323,
-          "index": 40
-        },
-        {
-          "x": 277,
-          "y": 45,
-          "index": 47
-        },
-        {
-          "x": 278,
-          "y": 383,
-          "index": 27
-        },
-        {
-          "x": 292,
-          "y": 196,
-          "index": 43
-        },
-        {
-          "x": 294,
-          "y": 266,
-          "index": 48
-        },
-        {
-          "x": 310,
-          "y": 8,
-          "index": 17
-        },
-        {
-          "x": 330,
-          "y": 493,
-          "index": 16
-        },
-        {
-          "x": 339,
-          "y": 8,
-          "index": 12
-        },
-        {
-          "x": 339,
-          "y": 167,
-          "index": 29
-        },
-        {
-          "x": 344,
-          "y": 108,
-          "index": 35
-        },
-        {
-          "x": 361,
-          "y": 239,
-          "index": 31
-        },
-        {
-          "x": 363,
-          "y": 385,
-          "index": 44
-        },
-        {
-          "x": 398,
-          "y": 310,
-          "index": 42
-        },
-        {
-          "x": 400,
-          "y": 130,
-          "index": 23
-        },
-        {
-          "x": 404,
-          "y": 436,
-          "index": 32
-        },
-        {
-          "x": 421,
-          "y": 127,
-          "index": 26
-        },
-        {
-          "x": 429,
-          "y": 8,
-          "index": 37
-        },
-        {
-          "x": 430,
-          "y": 106,
-          "index": 30
-        },
-        {
-          "x": 462,
-          "y": 393,
-          "index": 14
-        },
-        {
-          "x": 469,
-          "y": 270,
-          "index": 10
-        },
-        {
-          "x": 486,
-          "y": 8,
-          "index": 3
-        },
-        {
-          "x": 499,
-          "y": 481,
-          "index": 15
-        },
-        {
-          "x": 511,
-          "y": 255,
-          "index": 34
-        },
-        {
-          "x": 516,
-          "y": 48,
-          "index": 18
-        },
-        {
-          "x": 525,
-          "y": 169,
-          "index": 5
-        }
-      ]
-    },
-    "town": {
-      "mapObject": {
-        "templates": {
-          "castle": {
-            "animation": "AVCramx0.def"
-          },
-          "citadel": {
-            "animation": "AVCramx0.def"
-          },
-          "fort": {
-            "animation": "AVCramx0.def"
-          },
-          "village": {
-            "animation": "AVCRAMP0.DEF"
-          },
-          "capitol": {
-            "animation": "AVCRAMZ0.DEF"
-          }
-        },
-        "rmg": {
-          "value": 0,
-          "zoneLimit": 0,
-          "mapLimit": 0,
-          "rarity": 0
-        }
-      },
-      "structures": {
-        "extraAnimation": {
-          "animation": "TBRMEXT2.def",
-          "x": 327,
-          "y": 236,
-          "z": 1
-        },
-        "mageGuild1": {
-          "animation": "TBRMMAGE.def",
-          "x": 454,
-          "y": 200,
-          "z": -1,
-          "campaignBonus": "BoRMag1.pcx",
-          "border": "TORMAG1.bmp",
-          "area": "TZRMAG1.bmp"
-        },
-        "mageGuild2": {
-          "animation": "TBRMMAG2.def",
-          "x": 438,
-          "y": 178,
-          "z": -1,
-          "campaignBonus": "BoRMag2.pcx",
-          "border": "TORMAG2.bmp",
-          "area": "TZRMAG2.bmp"
-        },
-        "mageGuild3": {
-          "animation": "TBRMMAG3.def",
-          "x": 418,
-          "y": 153,
-          "z": -1,
-          "campaignBonus": "BoRMag3.pcx",
-          "border": "TORMAG3.bmp",
-          "area": "TZRMAG3.bmp"
-        },
-        "mageGuild4": {
-          "animation": "TBRMMAG4.def",
-          "x": 406,
-          "y": 129,
-          "z": -1,
-          "campaignBonus": "BoRMag4.pcx",
-          "border": "TORMAG4.bmp",
-          "area": "TZRMAG4.bmp"
-        },
-        "mageGuild5": {
-          "animation": "TBRMMAG5.def",
-          "x": 384,
-          "y": 104,
-          "z": -1,
-          "campaignBonus": "BoRMag5.pcx",
-          "border": "TORMAG5.bmp",
-          "area": "TZRMAG5.bmp"
-        },
-        "tavern": {
-          "animation": "TBRMTVRN.def",
-          "x": 181,
-          "y": 229,
-          "z": 1,
-          "campaignBonus": "BoRTav.pcx",
-          "border": "TORTAV.bmp",
-          "area": "TZRTAV.bmp"
-        },
-        "fort": {
-          "animation": "TBRMCSTL.def",
-          "x": 63,
-          "y": 25,
-          "z": -4,
-          "campaignBonus": "BoRCas1.pcx",
-          "border": "TORCAS1.bmp",
-          "area": "TZRCAS1.bmp"
-        },
-        "citadel": {
-          "animation": "TBRMCAS2.def",
-          "x": 79,
-          "y": 18,
-          "z": -4,
-          "campaignBonus": "BoRCas2.pcx",
-          "border": "TORCAS3.bmp",
-          "area": "TZRCAS3.bmp"
-        },
-        "castle": {
-          "animation": "TBRMCAS3.def",
-          "x": 79,
-          "y": 18,
-          "z": -4,
-          "campaignBonus": "BoRCas3.pcx",
-          "border": "TORCAS2.bmp",
-          "area": "TZRCAS2.bmp"
-        },
-        "villageHall": {
-          "animation": "TBRMHALL.def",
-          "x": 565,
-          "y": 216,
-          "campaignBonus": "BoRHal1.pcx",
-          "border": "TORHAL1.bmp",
-          "area": "TZRHAL1.bmp"
-        },
-        "townHall": {
-          "animation": "TBRMHAL2.def",
-          "x": 538,
-          "y": 187,
-          "campaignBonus": "BoRHal2.pcx",
-          "border": "TORHAL2.bmp",
-          "area": "TZRHAL2.bmp"
-        },
-        "cityHall": {
-          "animation": "TBRMHAL3.def",
-          "x": 538,
-          "y": 187,
-          "campaignBonus": "BoRHal3.pcx",
-          "border": "TORHAL3.bmp",
-          "area": "TZRHAL3.bmp"
-        },
-        "capitol": {
-          "animation": "TBRMHAL4.def",
-          "x": 534,
-          "y": 187,
-          "campaignBonus": "BoRHal4.pcx",
-          "border": "TORHAL4.bmp",
-          "area": "TZRHAL4.bmp"
-        },
-        "marketplace": {
-          "animation": "TBRMMARK.def",
-          "x": 129,
-          "y": 301,
-          "z": 3,
-          "campaignBonus": "BoRMrk1.pcx",
-          "border": "TORMRK1.bmp",
-          "area": "TZRMRK1.bmp"
-        },
-        "resourceSilo": {
-          "animation": "TBRMSILO.def",
-          "x": 245,
-          "y": 324,
-          "z": 4,
-          "campaignBonus": "BoRMrk2.pcx",
-          "border": "TORMRK2.bmp",
-          "area": "TZRMRK2.bmp"
-        },
-        "blacksmith": {
-          "animation": "TBRMBLAK.def",
-          "x": 558,
-          "y": 105,
-          "z": -3,
-          "campaignBonus": "BoRAid.pcx",
-          "border": "TORAID.bmp",
-          "area": "TZRAID.bmp"
-        },
-        "special1": {
-          "animation": "TBRMSPEC.def",
-          "x": 555,
-          "y": 297,
-          "z": 2,
-          "campaignBonus": "BoRGar1.pcx",
-          "border": "TORGAR1A.bmp",
-          "area": "TZRGAR1A.bmp"
-        },
-        "horde1": {
-          "animation": "TBRMHRD1.def",
-          "x": 0,
-          "y": 154,
-          "z": -2,
-          "campaignBonus": "BoRDwf1h.pcx",
-          "border": "TORDWF1H.bmp",
-          "area": "TZRDWF1H.bmp",
-          "hidden": true
-        },
-        "horde1Upgr": {
-          "animation": "TBRMHRD2.def",
-          "x": 0,
-          "y": 143,
-          "z": -2,
-          "campaignBonus": "BoRDwf2h.pcx",
-          "border": "TORDWF2H.bmp",
-          "area": "TZRDWF2H.bmp",
-          "hidden": true,
-          "builds": "horde1"
-        },
-        "special2": {
-          "animation": "TBRMEXT0.def",
-          "x": 555,
-          "y": 297,
-          "z": 2,
-          "campaignBonus": "BoRGar2.pcx",
-          "border": "TORGAR2A.bmp",
-          "area": "TZRGAR2A.bmp"
-        },
-        "special3": {
-          "animation": "TBRMEXT1.def",
-          "x": 0,
-          "y": 181,
-          "z": 1,
-          "campaignBonus": "BoRDwf1t.pcx",
-          "border": "TORDWFT.bmp",
-          "area": "TZRDWFT.bmp"
-        },
-        "horde2": {
-          "animation": "TBRMHRD3.def",
-          "x": 47,
-          "y": 142,
-          "z": -1,
-          "campaignBonus": "BoRTre1h.pcx",
-          "border": "TORTRE1H.bmp",
-          "area": "TZRTRE1H.bmp",
-          "hidden": true
-        },
-        "horde2Upgr": {
-          "animation": "TBRMHRD4.def",
-          "x": 47,
-          "y": 142,
-          "z": -1,
-          "campaignBonus": "BoRTre2h.pcx",
-          "border": "TORTRE2H.bmp",
-          "area": "TZRTRE2H.bmp",
-          "hidden": true,
-          "builds": "horde2"
-        },
-        "grail": {
-          "animation": "TBRMHOLY.def",
-          "x": 0,
-          "y": 54,
-          "z": -3,
-          "campaignBonus": "BoRHoly.pcx",
-          "border": "TORHOLY.bmp",
-          "area": "TZRHOLY.bmp"
-        },
-        "extraTownHall": {
-          "animation": "TBRMEXT3.def",
-          "x": 293,
-          "y": 235,
-          "z": 2
-        },
-        "extraCityHall": {
-          "animation": "TBRMEXT4.def",
-          "x": 295,
-          "y": 191,
-          "z": 0
-        },
-        "extraCapitol": {
-          "animation": "TBRMEXT5.def",
-          "x": 260,
-          "y": 171,
-          "z": 3
-        },
-        "dwellingLvl1": {
-          "animation": "TBRMDW_0.def",
-          "x": 0,
-          "y": 236,
-          "z": 2,
-          "campaignBonus": "BoRCen1.pcx",
-          "border": "TORCEN1A.bmp",
-          "area": "TZRCEN1A.bmp"
-        },
-        "dwellingLvl2": {
-          "animation": "TBRMDW_1.def",
-          "x": 0,
-          "y": 154,
-          "z": -2,
-          "campaignBonus": "BoRDwf1.pcx",
-          "border": "TORDWF1.bmp",
-          "area": "TZRDWF1.bmp"
-        },
-        "dwellingLvl3": {
-          "animation": "TBRMDW_2.def",
-          "x": 668,
-          "y": 101,
-          "z": -1,
-          "campaignBonus": "BoRElf1.pcx",
-          "border": "TORELF1.bmp",
-          "area": "TZRELF1.bmp"
-        },
-        "dwellingLvl4": {
-          "animation": "TBRMDW_3.def",
-          "x": 287,
-          "y": 73,
-          "z": -1,
-          "campaignBonus": "BoRPeg1.pcx",
-          "border": "TORPEG1A.bmp",
-          "area": "TZRPEG1A.bmp"
-        },
-        "dwellingLvl5": {
-          "animation": "TBRMDW_4.def",
-          "x": 68,
-          "y": 146,
-          "z": -1,
-          "campaignBonus": "BoRTre1.pcx",
-          "border": "TORTRE1.bmp",
-          "area": "TZRTRE1.bmp"
-        },
-        "dwellingLvl6": {
-          "animation": "TBRMDW_5.def",
-          "x": 362,
-          "y": 90,
-          "z": -2,
-          "campaignBonus": "BoRUni1.pcx",
-          "border": "TORUNI1.bmp",
-          "area": "TZRUNI1.bmp"
-        },
-        "dwellingLvl7": {
-          "animation": "TBRMDW_6.def",
-          "x": 502,
-          "y": 27,
-          "z": -5,
-          "campaignBonus": "BoRDra1.pcx",
-          "border": "TORDR1AA.bmp",
-          "area": "TZRDR1AA.bmp"
-        },
-        "dwellingUpLvl1": {
-          "animation": "TBRMUP_0.def",
-          "x": 0,
-          "y": 236,
-          "z": 2,
-          "campaignBonus": "BoRCen2.pcx",
-          "border": "TORCEN2A.bmp",
-          "area": "TZRCEN2A.bmp"
-        },
-        "dwellingUpLvl2": {
-          "animation": "TBRMUP_1.def",
-          "x": 0,
-          "y": 143,
-          "z": -2,
-          "campaignBonus": "BoRDwf2.pcx",
-          "border": "TORDWF2.bmp",
-          "area": "TZRDWF2.bmp"
-        },
-        "dwellingUpLvl3": {
-          "animation": "TBRMUP_2.def",
-          "x": 665,
-          "y": 101,
-          "z": -1,
-          "campaignBonus": "BoRElf2.pcx",
-          "border": "TORELF2.bmp",
-          "area": "TZRELF2.bmp"
-        },
-        "dwellingUpLvl4": {
-          "animation": "TBRMUP_3.def",
-          "x": 287,
-          "y": 28,
-          "z": -1,
-          "campaignBonus": "BoRPeg2.pcx",
-          "border": "TORPEG2A.bmp",
-          "area": "TZRPEG2A.bmp"
-        },
-        "dwellingUpLvl5": {
-          "animation": "TBRMUP_4.def",
-          "x": 63,
-          "y": 146,
-          "z": -1,
-          "campaignBonus": "BoRTre2.pcx",
-          "border": "TORTRE2.bmp",
-          "area": "TZRTRE2.bmp"
-        },
-        "dwellingUpLvl6": {
-          "animation": "TBRMUP_5.def",
-          "x": 362,
-          "y": 90,
-          "z": -2,
-          "campaignBonus": "BoRUni2.pcx",
-          "border": "TORUNI2.bmp",
-          "area": "TZRUNI2.bmp"
-        },
-        "dwellingUpLvl7": {
-          "animation": "TBRMUP_6.def",
-          "x": 502,
-          "y": 5,
-          "z": -5,
-          "campaignBonus": "BoRDra2.pcx",
-          "border": "TORDR2AA.bmp",
-          "area": "TZRDR2AA.bmp"
-        }
-      },
-      "musicTheme": [
-        "music/Rampart"
-      ],
-      "defaultTavern": 5,
-      "tavernVideo": "TAVERN.BIK",
-      "guildBackground": [
-        "TPMAGE.bmp"
-      ],
-      "townBackground": "TBRMBACK.bmp",
-      "guildWindow": [
-        "TPMAGERM.bmp"
-      ],
-      "buildingsIcons": "HALLRAMP.DEF",
-      "hallBackground": "TPTHBKRM.BMP",
-      "hallSlots": [
-        [
-          [
-            "villageHall",
-            "townHall",
-            "cityHall",
-            "capitol"
-          ],
-          [
-            "fort",
-            "citadel",
-            "castle"
-          ],
-          [
-            "tavern"
-          ],
-          [
-            "blacksmith"
-          ]
-        ],
-        [
-          [
-            "marketplace",
-            "resourceSilo"
-          ],
-          [
-            "mageGuild1",
-            "mageGuild2",
-            "mageGuild3",
-            "mageGuild4",
-            "mageGuild5"
-          ],
-          [
-            "special1",
-            "special2"
-          ]
-        ],
-        [
-          [
-            "special3"
-          ],
-          [
-            "horde2",
-            "horde2Upgr"
-          ],
-          [
-            "horde1",
-            "horde1Upgr"
-          ]
-        ],
-        [
-          [
-            "dwellingLvl1",
-            "dwellingUpLvl1"
-          ],
-          [
-            "dwellingLvl2",
-            "dwellingUpLvl2"
-          ],
-          [
-            "dwellingLvl3",
-            "dwellingUpLvl3"
-          ],
-          [
-            "dwellingLvl4",
-            "dwellingUpLvl4"
-          ]
-        ],
-        [
-          [
-            "dwellingLvl5",
-            "dwellingUpLvl5"
-          ],
-          [
-            "dwellingLvl6",
-            "dwellingUpLvl6"
-          ],
-          [
-            "dwellingLvl7",
-            "dwellingUpLvl7"
-          ]
-        ]
-      ],
-      "creatures": [
-        [
-          "centaur",
-          "centaurCaptain"
-        ],
-        [
-          "dwarf",
-          "battleDwarf"
-        ],
-        [
-          "woodElf",
-          "wake-of-gods.maps:dracoGrandElf"
-        ],
-        [
-          "pegasus",
-          "silverPegasus"
-        ],
-        [
-          "dendroidGuard",
-          "dendroidSoldier"
-        ],
-        [
-          "unicorn",
-          "warUnicorn"
-        ],
-        [
-          "wake-of-gods.maps:dracoGreenDragon",
-          "wake-of-gods.maps:dracoGoldDragon"
-        ]
-      ],
-      "horde": [
-        1,
-        4
-      ],
-      "mageGuild": 5,
-      "guildSpellPositions": [
-        [
-          {
-            "x": 222,
-            "y": 445
-          },
-          {
-            "x": 312,
-            "y": 445
-          },
-          {
-            "x": 402,
-            "y": 445
-          },
-          {
-            "x": 520,
-            "y": 445
-          },
-          {
-            "x": 610,
-            "y": 445
-          },
-          {
-            "x": 700,
-            "y": 445
-          }
-        ],
-        [
-          {
-            "x": 48,
-            "y": 53
-          },
-          {
-            "x": 48,
-            "y": 147
-          },
-          {
-            "x": 48,
-            "y": 241
-          },
-          {
-            "x": 48,
-            "y": 335
-          },
-          {
-            "x": 48,
-            "y": 429
-          }
-        ],
-        [
-          {
-            "x": 570,
-            "y": 82
-          },
-          {
-            "x": 672,
-            "y": 82
-          },
-          {
-            "x": 570,
-            "y": 157
-          },
-          {
-            "x": 672,
-            "y": 157
-          }
-        ],
-        [
-          {
-            "x": 183,
-            "y": 42
-          },
-          {
-            "x": 183,
-            "y": 148
-          },
-          {
-            "x": 183,
-            "y": 253
-          }
-        ],
-        [
-          {
-            "x": 491,
-            "y": 325
-          },
-          {
-            "x": 591,
-            "y": 325
-          }
-        ]
-      ],
-      "guildWindowPosition": {
-        "x": 332,
-        "y": 76
-      },
-      "primaryResource": "crystal",
-      "moatAbility": "rampartMoat",
-      "buildings": {
-        "mageGuild1": {
-          "cost": {
-            "wood": 5,
-            "ore": 5,
-            "gold": 2000
-          },
-          "name": "Mage Guild Level 1",
-          "description": "Visiting heroes can learn spells of up to level 1 according to their skills."
-        },
-        "mageGuild2": {
-          "cost": {
-            "wood": 5,
-            "mercury": 4,
-            "ore": 5,
-            "sulfur": 4,
-            "crystal": 4,
-            "gems": 4,
-            "gold": 1000
-          },
-          "name": "Mage Guild Level 2",
-          "description": "Visiting heroes can learn spells of up to level 2 according to their skills."
-        },
-        "mageGuild3": {
-          "cost": {
-            "wood": 5,
-            "mercury": 6,
-            "ore": 5,
-            "sulfur": 6,
-            "crystal": 6,
-            "gems": 6,
-            "gold": 1000
-          },
-          "name": "Mage Guild Level 3",
-          "description": "Visiting heroes can learn spells of up to level 3 according to their skills."
-        },
-        "mageGuild4": {
-          "cost": {
-            "wood": 5,
-            "mercury": 8,
-            "ore": 5,
-            "sulfur": 8,
-            "crystal": 8,
-            "gems": 8,
-            "gold": 1000
-          },
-          "name": "Mage Guild Level 4",
-          "description": "Visiting heroes can learn spells of up to level 4 according to their skills."
-        },
-        "mageGuild5": {
-          "cost": {
-            "wood": 5,
-            "mercury": 10,
-            "ore": 5,
-            "sulfur": 10,
-            "crystal": 10,
-            "gems": 10,
-            "gold": 1000
-          },
-          "name": "Mage Guild Level 5",
-          "description": "Visiting heroes can learn spells of up to level 5 according to their skills."
-        },
-        "tavern": {
-          "cost": {
-            "wood": 5,
-            "gold": 500
-          },
-          "name": "Tavern",
-          "description": "Recruit heroes; defending troops gain +1 morale."
-        },
-        "fort": {
-          "cost": {
-            "wood": 20,
-            "ore": 20,
-            "gold": 5000
-          },
-          "name": "Fort",
-          "description": "Adds defensive walls."
-        },
-        "citadel": {
-          "cost": {
-            "ore": 5,
-            "gold": 2500
-          },
-          "name": "Citadel",
-          "description": "Adds a keep and moat; increases base creature growth by 50%."
-        },
-        "castle": {
-          "cost": {
-            "wood": 10,
-            "ore": 10,
-            "gold": 5000
-          },
-          "name": "Castle",
-          "description": "Reinforces the walls, adds two towers and doubles base creature growth."
-        },
-        "villageHall": {
-          "cost": {
-            "gold": 1
-          },
-          "name": "Village Hall",
-          "description": "Provides 500 gold per day and access to town construction."
-        },
-        "townHall": {
-          "cost": {
-            "gold": 2500
-          },
-          "name": "Town Hall",
-          "description": "Provides 1,000 gold per day."
-        },
-        "cityHall": {
-          "cost": {
-            "gold": 5000
-          },
-          "name": "City Hall",
-          "description": "Provides 2,000 gold per day."
-        },
-        "capitol": {
-          "cost": {
-            "gold": 10000
-          },
-          "name": "Capitol",
-          "description": "Provides 4,000 gold per day."
-        },
-        "marketplace": {
-          "cost": {
-            "wood": 5,
-            "gold": 500
-          },
-          "name": "Marketplace",
-          "description": "Exchange resources. Owning more marketplaces improves exchange rates."
-        },
-        "resourceSilo": {
-          "produce": {
-            "crystal": 1
-          },
-          "cost": {
-            "ore": 5,
-            "gold": 5000
-          },
-          "name": "Resource Silo",
-          "description": "Produces 1 crystal per day."
-        },
-        "blacksmith": {
-          "warMachine": "firstAidTent",
-          "cost": {
-            "wood": 5,
-            "gold": 1000
-          },
-          "name": "Blacksmith",
-          "description": "Sells First Aid Tents."
-        },
-        "special1": {
-          "type": "mysticPond",
-          "cost": {
-            "wood": 2,
-            "mercury": 2,
-            "ore": 2,
-            "sulfur": 2,
-            "crystal": 2,
-            "gems": 2,
-            "gold": 2000
-          },
-          "name": "Mystic Pond",
-          "description": "Produces 1–4 units of a random rare resource each week."
-        },
-        "horde1": {
-          "upgrades": "dwellingLvl2",
-          "cost": {
-            "gold": 1000
-          },
-          "name": "Miners' Guild",
-          "description": "Increases weekly Dwarf growth by 4."
-        },
-        "horde1Upgr": {
-          "upgrades": "dwellingUpLvl2",
-          "requires": [
-            "horde1"
-          ],
-          "cost": {
-            "gold": 1000
-          },
-          "name": "Miners' Guild",
-          "description": "Increases weekly Battle Dwarf growth by 4."
-        },
-        "special2": {
-          "bonuses": [
-            {
-              "type": "LUCK",
-              "val": 2
-            }
-          ],
-          "upgrades": "special1",
-          "cost": {
-            "crystal": 10,
-            "gold": 1500
-          },
-          "name": "Fountain of Fortune",
-          "description": "Grants +2 luck to troops defending this town."
-        },
-        "special3": {
-          "type": "treasury",
-          "requires": [
-            "horde1"
-          ],
-          "cost": {
-            "wood": 5,
-            "ore": 10,
-            "gold": 5000
-          },
-          "name": "Treasury",
-          "description": "Adds 10% of the gold held at the start of each week."
-        },
-        "horde2": {
-          "upgrades": "dwellingLvl5",
-          "cost": {
-            "gold": 2000
-          },
-          "name": "Dendroid Saplings",
-          "description": "Increases weekly Dendroid Guard growth by 2."
-        },
-        "horde2Upgr": {
-          "upgrades": "dwellingUpLvl5",
-          "requires": [
-            "horde2"
-          ],
-          "cost": {
-            "gold": 2000
-          },
-          "name": "Dendroid Saplings",
-          "description": "Increases weekly Dendroid Soldier growth by 2."
-        },
-        "grail": {
-          "bonuses": [
-            {
-              "type": "LUCK",
-              "val": 2,
-              "propagator": "PLAYER"
-            }
-          ],
-          "name": "Spirit Guardian",
-          "description": "Increases creature growth by 50%, produces 5,000 gold per day and grants +2 luck to allied heroes."
-        },
-        "extraTownHall": {
-          "name": "",
-          "description": "Automatic town hall scenery."
-        },
-        "extraCityHall": {
-          "name": "",
-          "description": "Automatic city hall scenery."
-        },
-        "extraCapitol": {
-          "name": "",
-          "description": "Automatic capitol scenery."
-        },
-        "dwellingLvl1": {
-          "requires": [
-            "fort"
-          ],
-          "cost": {
-            "wood": 10,
-            "gold": 500
-          },
-          "name": "Centaur Stables",
-          "description": "Allows recruitment of Centaurs."
-        },
-        "dwellingLvl2": {
-          "requires": [
-            "dwellingLvl1"
-          ],
-          "cost": {
-            "wood": 5,
-            "gold": 1000
-          },
-          "name": "Dwarf Cottage",
-          "description": "Allows recruitment of Dwarves."
-        },
-        "dwellingLvl3": {
-          "requires": [
-            "dwellingLvl1"
-          ],
-          "cost": {
-            "wood": 10,
-            "gold": 1500
-          },
-          "name": "Homestead",
-          "description": "Allows recruitment of Wood Elves."
-        },
-        "dwellingLvl4": {
-          "requires": [
-            "dwellingLvl3"
-          ],
-          "cost": {
-            "crystal": 10,
-            "gold": 2000
-          },
-          "name": "Enchanted Spring",
-          "description": "Allows recruitment of Pegasi."
-        },
-        "dwellingLvl5": {
-          "requires": [
-            "dwellingLvl3"
-          ],
-          "cost": {
-            "gold": 2500
-          },
-          "name": "Dendroid Arches",
-          "description": "Allows recruitment of Dendroid Guards."
-        },
-        "dwellingLvl6": {
-          "requires": [
-            "allOf",
-            [
-              "dwellingLvl4"
-            ],
-            [
-              "dwellingLvl5"
-            ]
-          ],
-          "cost": {
-            "wood": 5,
-            "ore": 5,
-            "gems": 10,
-            "gold": 4000
-          },
-          "name": "Unicorn Glade",
-          "description": "Allows recruitment of Unicorns."
-        },
-        "dwellingLvl7": {
-          "requires": [
-            "allOf",
-            [
-              "dwellingLvl6"
-            ],
-            [
-              "mageGuild2"
-            ]
-          ],
-          "cost": {
-            "ore": 30,
-            "crystal": 20,
-            "gold": 10000
-          },
-          "name": "Dragon Cliffs",
-          "description": "Allows recruitment of Green Dragons."
-        },
-        "dwellingUpLvl1": {
-          "upgrades": "dwellingLvl1",
-          "cost": {
-            "wood": 5,
-            "gold": 1000
-          },
-          "name": "Upg. Centaur Stables",
-          "description": "Allows recruitment of Centaur Captains."
-        },
-        "dwellingUpLvl2": {
-          "upgrades": "dwellingLvl2",
-          "cost": {
-            "wood": 5,
-            "gold": 1000
-          },
-          "name": "Upg. Dwarf Cottage",
-          "description": "Allows recruitment of Battle Dwarves."
-        },
-        "dwellingUpLvl3": {
-          "upgrades": "dwellingLvl3",
-          "cost": {
-            "wood": 10,
-            "gold": 1500
-          },
-          "name": "Upg. Homestead",
-          "description": "Allows recruitment of Grand Elves."
-        },
-        "dwellingUpLvl4": {
-          "upgrades": "dwellingLvl4",
-          "cost": {
-            "crystal": 5,
-            "gold": 2000
-          },
-          "name": "Upg. Enchanted Spring",
-          "description": "Allows recruitment of Silver Pegasi."
-        },
-        "dwellingUpLvl5": {
-          "upgrades": "dwellingLvl5",
-          "cost": {
-            "gold": 1500
-          },
-          "name": "Upg. Dendroid Arches",
-          "description": "Allows recruitment of Dendroid Soldiers."
-        },
-        "dwellingUpLvl6": {
-          "upgrades": "dwellingLvl6",
-          "cost": {
-            "gems": 5,
-            "gold": 3000
-          },
-          "name": "Upg. Unicorn Glade",
-          "description": "Allows recruitment of War Unicorns."
-        },
-        "dwellingUpLvl7": {
-          "upgrades": "dwellingLvl7",
-          "requires": [
-            "mageGuild3"
-          ],
-          "cost": {
-            "ore": 30,
-            "crystal": 20,
-            "gold": 20000
-          },
-          "name": "Upg. Dragon Cliffs",
-          "description": "Allows recruitment of Gold Dragons."
-        },
-        "ship": null,
-        "shipyard": null,
-        "special4": null
-      },
-      "siege": {
-        "shooter": "woodElf",
-        "imagePrefix": "SGRM",
-        "gate": {
-          "arch": {
-            "x": 460,
-            "y": 220
-          },
-          "gate": {
-            "x": 403,
-            "y": 271
-          }
-        },
-        "moat": {
-          "bank": {
-            "x": 410,
-            "y": 97
-          },
-          "moat": {
-            "x": 410,
-            "y": 77
-          }
-        },
-        "static": {
-          "background": {
-            "x": 608,
-            "y": 46
-          },
-          "bottom": {
-            "x": 510,
-            "y": 364
-          },
-          "top": {
-            "x": 492,
-            "y": 103
-          }
-        },
-        "towers": {
-          "bottom": {
-            "battlement": {
-              "x": 594,
-              "y": 511
-            },
-            "creature": {
-              "x": 371,
-              "y": 296
-            },
-            "tower": {
-              "x": 594,
-              "y": 511
-            }
-          },
-          "keep": {
-            "battlement": {
-              "x": 724,
-              "y": 189
-            },
-            "creature": {
-              "x": 532,
-              "y": -27
-            },
-            "tower": {
-              "x": 724,
-              "y": 189
-            }
-          },
-          "top": {
-            "battlement": {
-              "x": 566,
-              "y": 31
-            },
-            "creature": {
-              "x": 341,
-              "y": -186
-            },
-            "tower": {
-              "x": 565,
-              "y": 31
-            }
-          }
-        },
-        "walls": {
-          "bottom": {
-            "x": 549,
-            "y": 451
-          },
-          "bottomMid": {
-            "x": 469,
-            "y": 309
-          },
-          "upper": {
-            "x": 530,
-            "y": 57
-          },
-          "upperMid": {
-            "x": 469,
-            "y": 186
-          }
-        },
-        "towerIconSmall": "CPRSMALL.def:1:1",
-        "towerIconLarge": "TWCRPORT.def:1:1"
-      },
-      "names": [
-        "Dragonia"
-      ],
-      "icons": {
-        "fort": {
-          "normal": {
-            "small": "ITPA.def:0:4",
-            "large": "ITPT.def:0:2"
-          },
-          "built": {
-            "small": "ITPA.def:0:5",
-            "large": "ITPT.def:0:3"
-          }
-        },
-        "village": {
-          "normal": {
-            "small": "ITPA.def:0:22",
-            "large": "ITPT.def:0:20"
-          },
-          "built": {
-            "small": "ITPA.def:0:23",
-            "large": "ITPT.def:0:21"
-          }
-        }
-      },
-      "guildSpells": {
-        "core:summonBoat": 5,
-        "core:scuttleBoat": 4,
-        "core:visions": 2,
-        "core:viewEarth": 3,
-        "core:disguise": 2,
-        "core:viewAir": 3,
-        "core:fly": 16,
-        "core:waterWalk": 10,
-        "core:dimensionDoor": 20,
-        "core:townPortal": 10,
-        "core:quicksand": 4,
-        "core:landMine": 8,
-        "core:forceField": 4,
-        "core:fireWall": 4,
-        "core:earthquake": 8,
-        "core:magicArrow": 30,
-        "core:iceBolt": 50,
-        "core:lightningBolt": 4,
-        "core:implosion": 16,
-        "core:chainLightning": 10,
-        "core:frostRing": 16,
-        "core:fireball": 8,
-        "core:inferno": 5,
-        "core:meteorShower": 10,
-        "core:deathRipple": 0,
-        "core:destroyUndead": 8,
-        "core:armageddon": 0,
-        "core:shield": 3,
-        "core:airShield": 8,
-        "core:fireShield": 5,
-        "core:protectAir": 2,
-        "core:protectFire": 3,
-        "core:protectWater": 3,
-        "core:protectEarth": 4,
-        "core:antiMagic": 8,
-        "core:dispel": 10,
-        "core:magicMirror": 16,
-        "core:cure": 10,
-        "core:resurrection": 10,
-        "core:animateDead": 0,
-        "core:sacrifice": 0,
-        "core:bless": 5,
-        "core:curse": 0,
-        "core:bloodlust": 0,
-        "core:precision": 6,
-        "core:weakness": 2,
-        "core:stoneSkin": 5,
-        "core:disruptingRay": 4,
-        "core:prayer": 5,
-        "core:mirth": 4,
-        "core:sorrow": 5,
-        "core:fortune": 6,
-        "core:misfortune": 4,
-        "core:haste": 10,
-        "core:slow": 10,
-        "core:slayer": 5,
-        "core:frenzy": 5,
-        "core:titanBolt": 0,
-        "core:counterstrike": 10,
-        "core:berserk": 5,
-        "core:hypnotize": 4,
-        "core:forgetfulness": 8,
-        "core:blind": 6,
-        "core:teleport": 8,
-        "core:removeObstacle": 4,
-        "core:clone": 5,
-        "core:fireElemental": 0,
-        "core:earthElemental": 16,
-        "core:waterElemental": 16,
-        "core:airElemental": 0,
-        "core:stoneGaze": 13,
-        "core:poison": 13,
-        "core:bind": 13,
-        "core:disease": 13,
-        "core:paralyze": 13,
-        "core:age": 13,
-        "core:deathCloud": 13,
-        "core:thunderbolt": 13,
-        "core:dispelHelpful": 1,
-        "core:deathStare": 1,
-        "core:acidBreath": 1,
-        "core:acidBreathDamage": 1,
-        "core:castleMoat": 0,
-        "core:castleMoatTrigger": 0,
-        "core:catapultShot": 0,
-        "core:cyclopsShot": 0,
-        "core:dungeonMoat": 0,
-        "core:dungeonMoatTrigger": 0,
-        "core:fireWallTrigger": 0,
-        "core:fireballAbility": 0,
-        "core:firstAid": 0,
-        "core:fortressMoat": 0,
-        "core:fortressMoatTrigger": 0,
-        "core:infernoMoat": 0,
-        "core:infernoMoatTrigger": 0,
-        "core:landMineTrigger": 0,
-        "core:necropolisMoat": 0,
-        "core:necropolisMoatTrigger": 0,
-        "core:rampartMoat": 0,
-        "core:rampartMoatTrigger": 0,
-        "core:strongholdMoat": 0,
-        "core:strongholdMoatTrigger": 0,
-        "core:summonDemons": 0,
-        "core:towerMoat": 0,
-        "wake-of-gods.artifacts:arrowtrigger": 0,
-        "wake-of-gods.artifacts:boostSpot": 0,
-        "wake-of-gods.artifacts:summonRedDragon": 0,
-        "wake-of-gods.artifacts:towerJammer": 0
-      }
-    },
-    "name": "Rampart",
-    "special": true
-  }
+	"dragoniaRampart" : {
+		"nativeTerrain" : [
+			"grass"
+		],
+		"alignment" : "good",
+		"creatureBackground" : {
+			"120px" : "TPCASRAM",
+			"130px" : "CRBKGRAM"
+		},
+		"boat" : "boatCastle",
+		"puzzleMap" : {
+			"prefix" : "PUZRAM",
+			"pieces" : [
+				{
+					"x" : 7,
+					"y" : 8,
+					"index" : 2
+				},
+				{
+					"x" : 7,
+					"y" : 101,
+					"index" : 13
+				},
+				{
+					"x" : 7,
+					"y" : 195,
+					"index" : 20
+				},
+				{
+					"x" : 7,
+					"y" : 310,
+					"index" : 6
+				},
+				{
+					"x" : 7,
+					"y" : 378,
+					"index" : 22
+				},
+				{
+					"x" : 7,
+					"y" : 449,
+					"index" : 21
+				},
+				{
+					"x" : 61,
+					"y" : 8,
+					"index" : 19
+				},
+				{
+					"x" : 97,
+					"y" : 42,
+					"index" : 8
+				},
+				{
+					"x" : 98,
+					"y" : 201,
+					"index" : 24
+				},
+				{
+					"x" : 108,
+					"y" : 308,
+					"index" : 36
+				},
+				{
+					"x" : 115,
+					"y" : 461,
+					"index" : 1
+				},
+				{
+					"x" : 129,
+					"y" : 366,
+					"index" : 7
+				},
+				{
+					"x" : 134,
+					"y" : 8,
+					"index" : 4
+				},
+				{
+					"x" : 157,
+					"y" : 188,
+					"index" : 25
+				},
+				{
+					"x" : 160,
+					"y" : 309,
+					"index" : 39
+				},
+				{
+					"x" : 162,
+					"y" : 441,
+					"index" : 11
+				},
+				{
+					"x" : 164,
+					"y" : 126,
+					"index" : 28
+				},
+				{
+					"x" : 174,
+					"y" : 390,
+					"index" : 33
+				},
+				{
+					"x" : 178,
+					"y" : 188,
+					"index" : 46
+				},
+				{
+					"x" : 187,
+					"y" : 258,
+					"index" : 41
+				},
+				{
+					"x" : 190,
+					"y" : 24,
+					"index" : 38
+				},
+				{
+					"x" : 215,
+					"y" : 272,
+					"index" : 45
+				},
+				{
+					"x" : 255,
+					"y" : 443,
+					"index" : 9
+				},
+				{
+					"x" : 265,
+					"y" : 323,
+					"index" : 40
+				},
+				{
+					"x" : 277,
+					"y" : 45,
+					"index" : 47
+				},
+				{
+					"x" : 278,
+					"y" : 383,
+					"index" : 27
+				},
+				{
+					"x" : 292,
+					"y" : 196,
+					"index" : 43
+				},
+				{
+					"x" : 294,
+					"y" : 266,
+					"index" : 48
+				},
+				{
+					"x" : 310,
+					"y" : 8,
+					"index" : 17
+				},
+				{
+					"x" : 330,
+					"y" : 493,
+					"index" : 16
+				},
+				{
+					"x" : 339,
+					"y" : 8,
+					"index" : 12
+				},
+				{
+					"x" : 339,
+					"y" : 167,
+					"index" : 29
+				},
+				{
+					"x" : 344,
+					"y" : 108,
+					"index" : 35
+				},
+				{
+					"x" : 361,
+					"y" : 239,
+					"index" : 31
+				},
+				{
+					"x" : 363,
+					"y" : 385,
+					"index" : 44
+				},
+				{
+					"x" : 398,
+					"y" : 310,
+					"index" : 42
+				},
+				{
+					"x" : 400,
+					"y" : 130,
+					"index" : 23
+				},
+				{
+					"x" : 404,
+					"y" : 436,
+					"index" : 32
+				},
+				{
+					"x" : 421,
+					"y" : 127,
+					"index" : 26
+				},
+				{
+					"x" : 429,
+					"y" : 8,
+					"index" : 37
+				},
+				{
+					"x" : 430,
+					"y" : 106,
+					"index" : 30
+				},
+				{
+					"x" : 462,
+					"y" : 393,
+					"index" : 14
+				},
+				{
+					"x" : 469,
+					"y" : 270,
+					"index" : 10
+				},
+				{
+					"x" : 486,
+					"y" : 8,
+					"index" : 3
+				},
+				{
+					"x" : 499,
+					"y" : 481,
+					"index" : 15
+				},
+				{
+					"x" : 511,
+					"y" : 255,
+					"index" : 34
+				},
+				{
+					"x" : 516,
+					"y" : 48,
+					"index" : 18
+				},
+				{
+					"x" : 525,
+					"y" : 169,
+					"index" : 5
+				}
+			]
+		},
+		"town" : {
+			"mapObject" : {
+				"templates" : {
+					"castle" : {
+						"animation" : "AVCramx0.def"
+					},
+					"citadel" : {
+						"animation" : "AVCramx0.def"
+					},
+					"fort" : {
+						"animation" : "AVCramx0.def"
+					},
+					"village" : {
+						"animation" : "AVCRAMP0.DEF"
+					},
+					"capitol" : {
+						"animation" : "AVCRAMZ0.DEF"
+					}
+				},
+				"rmg" : {
+					"value" : 0,
+					"zoneLimit" : 0,
+					"mapLimit" : 0,
+					"rarity" : 0
+				}
+			},
+			"structures" : {
+				"extraAnimation" : {
+					"animation" : "TBRMEXT2.def",
+					"x" : 327,
+					"y" : 236,
+					"z" : 1
+				},
+				"mageGuild1" : {
+					"animation" : "TBRMMAGE.def",
+					"x" : 454,
+					"y" : 200,
+					"z" : -1,
+					"campaignBonus" : "BoRMag1.pcx",
+					"border" : "TORMAG1.bmp",
+					"area" : "TZRMAG1.bmp"
+				},
+				"mageGuild2" : {
+					"animation" : "TBRMMAG2.def",
+					"x" : 438,
+					"y" : 178,
+					"z" : -1,
+					"campaignBonus" : "BoRMag2.pcx",
+					"border" : "TORMAG2.bmp",
+					"area" : "TZRMAG2.bmp"
+				},
+				"mageGuild3" : {
+					"animation" : "TBRMMAG3.def",
+					"x" : 418,
+					"y" : 153,
+					"z" : -1,
+					"campaignBonus" : "BoRMag3.pcx",
+					"border" : "TORMAG3.bmp",
+					"area" : "TZRMAG3.bmp"
+				},
+				"mageGuild4" : {
+					"animation" : "TBRMMAG4.def",
+					"x" : 406,
+					"y" : 129,
+					"z" : -1,
+					"campaignBonus" : "BoRMag4.pcx",
+					"border" : "TORMAG4.bmp",
+					"area" : "TZRMAG4.bmp"
+				},
+				"mageGuild5" : {
+					"animation" : "TBRMMAG5.def",
+					"x" : 384,
+					"y" : 104,
+					"z" : -1,
+					"campaignBonus" : "BoRMag5.pcx",
+					"border" : "TORMAG5.bmp",
+					"area" : "TZRMAG5.bmp"
+				},
+				"tavern" : {
+					"animation" : "TBRMTVRN.def",
+					"x" : 181,
+					"y" : 229,
+					"z" : 1,
+					"campaignBonus" : "BoRTav.pcx",
+					"border" : "TORTAV.bmp",
+					"area" : "TZRTAV.bmp"
+				},
+				"fort" : {
+					"animation" : "TBRMCSTL.def",
+					"x" : 63,
+					"y" : 25,
+					"z" : -4,
+					"campaignBonus" : "BoRCas1.pcx",
+					"border" : "TORCAS1.bmp",
+					"area" : "TZRCAS1.bmp"
+				},
+				"citadel" : {
+					"animation" : "TBRMCAS2.def",
+					"x" : 79,
+					"y" : 18,
+					"z" : -4,
+					"campaignBonus" : "BoRCas2.pcx",
+					"border" : "TORCAS3.bmp",
+					"area" : "TZRCAS3.bmp"
+				},
+				"castle" : {
+					"animation" : "TBRMCAS3.def",
+					"x" : 79,
+					"y" : 18,
+					"z" : -4,
+					"campaignBonus" : "BoRCas3.pcx",
+					"border" : "TORCAS2.bmp",
+					"area" : "TZRCAS2.bmp"
+				},
+				"villageHall" : {
+					"animation" : "TBRMHALL.def",
+					"x" : 565,
+					"y" : 216,
+					"campaignBonus" : "BoRHal1.pcx",
+					"border" : "TORHAL1.bmp",
+					"area" : "TZRHAL1.bmp"
+				},
+				"townHall" : {
+					"animation" : "TBRMHAL2.def",
+					"x" : 538,
+					"y" : 187,
+					"campaignBonus" : "BoRHal2.pcx",
+					"border" : "TORHAL2.bmp",
+					"area" : "TZRHAL2.bmp"
+				},
+				"cityHall" : {
+					"animation" : "TBRMHAL3.def",
+					"x" : 538,
+					"y" : 187,
+					"campaignBonus" : "BoRHal3.pcx",
+					"border" : "TORHAL3.bmp",
+					"area" : "TZRHAL3.bmp"
+				},
+				"capitol" : {
+					"animation" : "TBRMHAL4.def",
+					"x" : 534,
+					"y" : 187,
+					"campaignBonus" : "BoRHal4.pcx",
+					"border" : "TORHAL4.bmp",
+					"area" : "TZRHAL4.bmp"
+				},
+				"marketplace" : {
+					"animation" : "TBRMMARK.def",
+					"x" : 129,
+					"y" : 301,
+					"z" : 3,
+					"campaignBonus" : "BoRMrk1.pcx",
+					"border" : "TORMRK1.bmp",
+					"area" : "TZRMRK1.bmp"
+				},
+				"resourceSilo" : {
+					"animation" : "TBRMSILO.def",
+					"x" : 245,
+					"y" : 324,
+					"z" : 4,
+					"campaignBonus" : "BoRMrk2.pcx",
+					"border" : "TORMRK2.bmp",
+					"area" : "TZRMRK2.bmp"
+				},
+				"blacksmith" : {
+					"animation" : "TBRMBLAK.def",
+					"x" : 558,
+					"y" : 105,
+					"z" : -3,
+					"campaignBonus" : "BoRAid.pcx",
+					"border" : "TORAID.bmp",
+					"area" : "TZRAID.bmp"
+				},
+				"special1" : {
+					"animation" : "TBRMSPEC.def",
+					"x" : 555,
+					"y" : 297,
+					"z" : 2,
+					"campaignBonus" : "BoRGar1.pcx",
+					"border" : "TORGAR1A.bmp",
+					"area" : "TZRGAR1A.bmp"
+				},
+				"horde1" : {
+					"animation" : "TBRMHRD1.def",
+					"x" : 0,
+					"y" : 154,
+					"z" : -2,
+					"campaignBonus" : "BoRDwf1h.pcx",
+					"border" : "TORDWF1H.bmp",
+					"area" : "TZRDWF1H.bmp",
+					"hidden" : true
+				},
+				"horde1Upgr" : {
+					"animation" : "TBRMHRD2.def",
+					"x" : 0,
+					"y" : 143,
+					"z" : -2,
+					"campaignBonus" : "BoRDwf2h.pcx",
+					"border" : "TORDWF2H.bmp",
+					"area" : "TZRDWF2H.bmp",
+					"hidden" : true,
+					"builds" : "horde1"
+				},
+				"special2" : {
+					"animation" : "TBRMEXT0.def",
+					"x" : 555,
+					"y" : 297,
+					"z" : 2,
+					"campaignBonus" : "BoRGar2.pcx",
+					"border" : "TORGAR2A.bmp",
+					"area" : "TZRGAR2A.bmp"
+				},
+				"special3" : {
+					"animation" : "TBRMEXT1.def",
+					"x" : 0,
+					"y" : 181,
+					"z" : 1,
+					"campaignBonus" : "BoRDwf1t.pcx",
+					"border" : "TORDWFT.bmp",
+					"area" : "TZRDWFT.bmp"
+				},
+				"horde2" : {
+					"animation" : "TBRMHRD3.def",
+					"x" : 47,
+					"y" : 142,
+					"z" : -1,
+					"campaignBonus" : "BoRTre1h.pcx",
+					"border" : "TORTRE1H.bmp",
+					"area" : "TZRTRE1H.bmp",
+					"hidden" : true
+				},
+				"horde2Upgr" : {
+					"animation" : "TBRMHRD4.def",
+					"x" : 47,
+					"y" : 142,
+					"z" : -1,
+					"campaignBonus" : "BoRTre2h.pcx",
+					"border" : "TORTRE2H.bmp",
+					"area" : "TZRTRE2H.bmp",
+					"hidden" : true,
+					"builds" : "horde2"
+				},
+				"grail" : {
+					"animation" : "TBRMHOLY.def",
+					"x" : 0,
+					"y" : 54,
+					"z" : -3,
+					"campaignBonus" : "BoRHoly.pcx",
+					"border" : "TORHOLY.bmp",
+					"area" : "TZRHOLY.bmp"
+				},
+				"extraTownHall" : {
+					"animation" : "TBRMEXT3.def",
+					"x" : 293,
+					"y" : 235,
+					"z" : 2
+				},
+				"extraCityHall" : {
+					"animation" : "TBRMEXT4.def",
+					"x" : 295,
+					"y" : 191,
+					"z" : 0
+				},
+				"extraCapitol" : {
+					"animation" : "TBRMEXT5.def",
+					"x" : 260,
+					"y" : 171,
+					"z" : 3
+				},
+				"dwellingLvl1" : {
+					"animation" : "TBRMDW_0.def",
+					"x" : 0,
+					"y" : 236,
+					"z" : 2,
+					"campaignBonus" : "BoRCen1.pcx",
+					"border" : "TORCEN1A.bmp",
+					"area" : "TZRCEN1A.bmp"
+				},
+				"dwellingLvl2" : {
+					"animation" : "TBRMDW_1.def",
+					"x" : 0,
+					"y" : 154,
+					"z" : -2,
+					"campaignBonus" : "BoRDwf1.pcx",
+					"border" : "TORDWF1.bmp",
+					"area" : "TZRDWF1.bmp"
+				},
+				"dwellingLvl3" : {
+					"animation" : "TBRMDW_2.def",
+					"x" : 668,
+					"y" : 101,
+					"z" : -1,
+					"campaignBonus" : "BoRElf1.pcx",
+					"border" : "TORELF1.bmp",
+					"area" : "TZRELF1.bmp"
+				},
+				"dwellingLvl4" : {
+					"animation" : "TBRMDW_3.def",
+					"x" : 287,
+					"y" : 73,
+					"z" : -1,
+					"campaignBonus" : "BoRPeg1.pcx",
+					"border" : "TORPEG1A.bmp",
+					"area" : "TZRPEG1A.bmp"
+				},
+				"dwellingLvl5" : {
+					"animation" : "TBRMDW_4.def",
+					"x" : 68,
+					"y" : 146,
+					"z" : -1,
+					"campaignBonus" : "BoRTre1.pcx",
+					"border" : "TORTRE1.bmp",
+					"area" : "TZRTRE1.bmp"
+				},
+				"dwellingLvl6" : {
+					"animation" : "TBRMDW_5.def",
+					"x" : 362,
+					"y" : 90,
+					"z" : -2,
+					"campaignBonus" : "BoRUni1.pcx",
+					"border" : "TORUNI1.bmp",
+					"area" : "TZRUNI1.bmp"
+				},
+				"dwellingLvl7" : {
+					"animation" : "TBRMDW_6.def",
+					"x" : 502,
+					"y" : 27,
+					"z" : -5,
+					"campaignBonus" : "BoRDra1.pcx",
+					"border" : "TORDR1AA.bmp",
+					"area" : "TZRDR1AA.bmp"
+				},
+				"dwellingUpLvl1" : {
+					"animation" : "TBRMUP_0.def",
+					"x" : 0,
+					"y" : 236,
+					"z" : 2,
+					"campaignBonus" : "BoRCen2.pcx",
+					"border" : "TORCEN2A.bmp",
+					"area" : "TZRCEN2A.bmp"
+				},
+				"dwellingUpLvl2" : {
+					"animation" : "TBRMUP_1.def",
+					"x" : 0,
+					"y" : 143,
+					"z" : -2,
+					"campaignBonus" : "BoRDwf2.pcx",
+					"border" : "TORDWF2.bmp",
+					"area" : "TZRDWF2.bmp"
+				},
+				"dwellingUpLvl3" : {
+					"animation" : "TBRMUP_2.def",
+					"x" : 665,
+					"y" : 101,
+					"z" : -1,
+					"campaignBonus" : "BoRElf2.pcx",
+					"border" : "TORELF2.bmp",
+					"area" : "TZRELF2.bmp"
+				},
+				"dwellingUpLvl4" : {
+					"animation" : "TBRMUP_3.def",
+					"x" : 287,
+					"y" : 28,
+					"z" : -1,
+					"campaignBonus" : "BoRPeg2.pcx",
+					"border" : "TORPEG2A.bmp",
+					"area" : "TZRPEG2A.bmp"
+				},
+				"dwellingUpLvl5" : {
+					"animation" : "TBRMUP_4.def",
+					"x" : 63,
+					"y" : 146,
+					"z" : -1,
+					"campaignBonus" : "BoRTre2.pcx",
+					"border" : "TORTRE2.bmp",
+					"area" : "TZRTRE2.bmp"
+				},
+				"dwellingUpLvl6" : {
+					"animation" : "TBRMUP_5.def",
+					"x" : 362,
+					"y" : 90,
+					"z" : -2,
+					"campaignBonus" : "BoRUni2.pcx",
+					"border" : "TORUNI2.bmp",
+					"area" : "TZRUNI2.bmp"
+				},
+				"dwellingUpLvl7" : {
+					"animation" : "TBRMUP_6.def",
+					"x" : 502,
+					"y" : 5,
+					"z" : -5,
+					"campaignBonus" : "BoRDra2.pcx",
+					"border" : "TORDR2AA.bmp",
+					"area" : "TZRDR2AA.bmp"
+				}
+			},
+			"musicTheme" : [
+				"music/Rampart"
+			],
+			"defaultTavern" : 5,
+			"tavernVideo" : "TAVERN.BIK",
+			"guildBackground" : [
+				"TPMAGE.bmp"
+			],
+			"townBackground" : "TBRMBACK.bmp",
+			"guildWindow" : [
+				"TPMAGERM.bmp"
+			],
+			"buildingsIcons" : "HALLRAMP.DEF",
+			"hallBackground" : "TPTHBKRM.BMP",
+			"hallSlots" : [
+				[
+					[
+						"villageHall",
+						"townHall",
+						"cityHall",
+						"capitol"
+					],
+					[
+						"fort",
+						"citadel",
+						"castle"
+					],
+					[
+						"tavern"
+					],
+					[
+						"blacksmith"
+					]
+				],
+				[
+					[
+						"marketplace",
+						"resourceSilo"
+					],
+					[
+						"mageGuild1",
+						"mageGuild2",
+						"mageGuild3",
+						"mageGuild4",
+						"mageGuild5"
+					],
+					[
+						"special1",
+						"special2"
+					]
+				],
+				[
+					[
+						"special3"
+					],
+					[
+						"horde2",
+						"horde2Upgr"
+					],
+					[
+						"horde1",
+						"horde1Upgr"
+					]
+				],
+				[
+					[
+						"dwellingLvl1",
+						"dwellingUpLvl1"
+					],
+					[
+						"dwellingLvl2",
+						"dwellingUpLvl2"
+					],
+					[
+						"dwellingLvl3",
+						"dwellingUpLvl3"
+					],
+					[
+						"dwellingLvl4",
+						"dwellingUpLvl4"
+					]
+				],
+				[
+					[
+						"dwellingLvl5",
+						"dwellingUpLvl5"
+					],
+					[
+						"dwellingLvl6",
+						"dwellingUpLvl6"
+					],
+					[
+						"dwellingLvl7",
+						"dwellingUpLvl7"
+					]
+				]
+			],
+			"creatures" : [
+				[
+					"centaur",
+					"centaurCaptain"
+				],
+				[
+					"dwarf",
+					"battleDwarf"
+				],
+				[
+					"woodElf",
+					"wake-of-gods.maps:dracoGrandElf"
+				],
+				[
+					"pegasus",
+					"silverPegasus"
+				],
+				[
+					"dendroidGuard",
+					"dendroidSoldier"
+				],
+				[
+					"unicorn",
+					"warUnicorn"
+				],
+				[
+					"wake-of-gods.maps:dracoGreenDragon",
+					"wake-of-gods.maps:dracoGoldDragon"
+				]
+			],
+			"horde" : [
+				1,
+				4
+			],
+			"mageGuild" : 5,
+			"guildSpellPositions" : [
+				[
+					{
+						"x" : 222,
+						"y" : 445
+					},
+					{
+						"x" : 312,
+						"y" : 445
+					},
+					{
+						"x" : 402,
+						"y" : 445
+					},
+					{
+						"x" : 520,
+						"y" : 445
+					},
+					{
+						"x" : 610,
+						"y" : 445
+					},
+					{
+						"x" : 700,
+						"y" : 445
+					}
+				],
+				[
+					{
+						"x" : 48,
+						"y" : 53
+					},
+					{
+						"x" : 48,
+						"y" : 147
+					},
+					{
+						"x" : 48,
+						"y" : 241
+					},
+					{
+						"x" : 48,
+						"y" : 335
+					},
+					{
+						"x" : 48,
+						"y" : 429
+					}
+				],
+				[
+					{
+						"x" : 570,
+						"y" : 82
+					},
+					{
+						"x" : 672,
+						"y" : 82
+					},
+					{
+						"x" : 570,
+						"y" : 157
+					},
+					{
+						"x" : 672,
+						"y" : 157
+					}
+				],
+				[
+					{
+						"x" : 183,
+						"y" : 42
+					},
+					{
+						"x" : 183,
+						"y" : 148
+					},
+					{
+						"x" : 183,
+						"y" : 253
+					}
+				],
+				[
+					{
+						"x" : 491,
+						"y" : 325
+					},
+					{
+						"x" : 591,
+						"y" : 325
+					}
+				]
+			],
+			"guildWindowPosition" : {
+				"x" : 332,
+				"y" : 76
+			},
+			"primaryResource" : "crystal",
+			"moatAbility" : "rampartMoat",
+			"buildings" : {
+				"mageGuild1" : {
+					"cost" : {
+						"wood" : 5,
+						"ore" : 5,
+						"gold" : 2000
+					},
+					"name" : "Mage Guild Level 1",
+					"description" : "Visiting heroes can learn spells of up to level 1 according to their skills."
+				},
+				"mageGuild2" : {
+					"cost" : {
+						"wood" : 5,
+						"mercury" : 4,
+						"ore" : 5,
+						"sulfur" : 4,
+						"crystal" : 4,
+						"gems" : 4,
+						"gold" : 1000
+					},
+					"name" : "Mage Guild Level 2",
+					"description" : "Visiting heroes can learn spells of up to level 2 according to their skills."
+				},
+				"mageGuild3" : {
+					"cost" : {
+						"wood" : 5,
+						"mercury" : 6,
+						"ore" : 5,
+						"sulfur" : 6,
+						"crystal" : 6,
+						"gems" : 6,
+						"gold" : 1000
+					},
+					"name" : "Mage Guild Level 3",
+					"description" : "Visiting heroes can learn spells of up to level 3 according to their skills."
+				},
+				"mageGuild4" : {
+					"cost" : {
+						"wood" : 5,
+						"mercury" : 8,
+						"ore" : 5,
+						"sulfur" : 8,
+						"crystal" : 8,
+						"gems" : 8,
+						"gold" : 1000
+					},
+					"name" : "Mage Guild Level 4",
+					"description" : "Visiting heroes can learn spells of up to level 4 according to their skills."
+				},
+				"mageGuild5" : {
+					"cost" : {
+						"wood" : 5,
+						"mercury" : 10,
+						"ore" : 5,
+						"sulfur" : 10,
+						"crystal" : 10,
+						"gems" : 10,
+						"gold" : 1000
+					},
+					"name" : "Mage Guild Level 5",
+					"description" : "Visiting heroes can learn spells of up to level 5 according to their skills."
+				},
+				"tavern" : {
+					"cost" : {
+						"wood" : 5,
+						"gold" : 500
+					},
+					"name" : "Tavern",
+					"description" : "Recruit heroes; defending troops gain +1 morale."
+				},
+				"fort" : {
+					"cost" : {
+						"wood" : 20,
+						"ore" : 20,
+						"gold" : 5000
+					},
+					"name" : "Fort",
+					"description" : "Adds defensive walls."
+				},
+				"citadel" : {
+					"cost" : {
+						"ore" : 5,
+						"gold" : 2500
+					},
+					"name" : "Citadel",
+					"description" : "Adds a keep and moat; increases base creature growth by 50%."
+				},
+				"castle" : {
+					"cost" : {
+						"wood" : 10,
+						"ore" : 10,
+						"gold" : 5000
+					},
+					"name" : "Castle",
+					"description" : "Reinforces the walls, adds two towers and doubles base creature growth."
+				},
+				"villageHall" : {
+					"cost" : {
+						"gold" : 1
+					},
+					"name" : "Village Hall",
+					"description" : "Provides 500 gold per day and access to town construction."
+				},
+				"townHall" : {
+					"cost" : {
+						"gold" : 2500
+					},
+					"name" : "Town Hall",
+					"description" : "Provides 1,000 gold per day."
+				},
+				"cityHall" : {
+					"cost" : {
+						"gold" : 5000
+					},
+					"name" : "City Hall",
+					"description" : "Provides 2,000 gold per day."
+				},
+				"capitol" : {
+					"cost" : {
+						"gold" : 10000
+					},
+					"name" : "Capitol",
+					"description" : "Provides 4,000 gold per day."
+				},
+				"marketplace" : {
+					"cost" : {
+						"wood" : 5,
+						"gold" : 500
+					},
+					"name" : "Marketplace",
+					"description" : "Exchange resources. Owning more marketplaces improves exchange rates."
+				},
+				"resourceSilo" : {
+					"produce" : {
+						"crystal" : 1
+					},
+					"cost" : {
+						"ore" : 5,
+						"gold" : 5000
+					},
+					"name" : "Resource Silo",
+					"description" : "Produces 1 crystal per day."
+				},
+				"blacksmith" : {
+					"warMachine" : "firstAidTent",
+					"cost" : {
+						"wood" : 5,
+						"gold" : 1000
+					},
+					"name" : "Blacksmith",
+					"description" : "Sells First Aid Tents."
+				},
+				"special1" : {
+					"type" : "mysticPond",
+					"cost" : {
+						"wood" : 2,
+						"mercury" : 2,
+						"ore" : 2,
+						"sulfur" : 2,
+						"crystal" : 2,
+						"gems" : 2,
+						"gold" : 2000
+					},
+					"name" : "Mystic Pond",
+					"description" : "Produces 1–4 units of a random rare resource each week."
+				},
+				"horde1" : {
+					"upgrades" : "dwellingLvl2",
+					"cost" : {
+						"gold" : 1000
+					},
+					"name" : "Miners' Guild",
+					"description" : "Increases weekly Dwarf growth by 4."
+				},
+				"horde1Upgr" : {
+					"upgrades" : "dwellingUpLvl2",
+					"requires" : [
+						"horde1"
+					],
+					"cost" : {
+						"gold" : 1000
+					},
+					"name" : "Miners' Guild",
+					"description" : "Increases weekly Battle Dwarf growth by 4."
+				},
+				"special2" : {
+					"bonuses" : [
+						{
+							"type" : "LUCK",
+							"val" : 2
+						}
+					],
+					"upgrades" : "special1",
+					"cost" : {
+						"crystal" : 10,
+						"gold" : 1500
+					},
+					"name" : "Fountain of Fortune",
+					"description" : "Grants +2 luck to troops defending this town."
+				},
+				"special3" : {
+					"type" : "treasury",
+					"requires" : [
+						"horde1"
+					],
+					"cost" : {
+						"wood" : 5,
+						"ore" : 10,
+						"gold" : 5000
+					},
+					"name" : "Treasury",
+					"description" : "Adds 10% of the gold held at the start of each week."
+				},
+				"horde2" : {
+					"upgrades" : "dwellingLvl5",
+					"cost" : {
+						"gold" : 2000
+					},
+					"name" : "Dendroid Saplings",
+					"description" : "Increases weekly Dendroid Guard growth by 2."
+				},
+				"horde2Upgr" : {
+					"upgrades" : "dwellingUpLvl5",
+					"requires" : [
+						"horde2"
+					],
+					"cost" : {
+						"gold" : 2000
+					},
+					"name" : "Dendroid Saplings",
+					"description" : "Increases weekly Dendroid Soldier growth by 2."
+				},
+				"grail" : {
+					"bonuses" : [
+						{
+							"type" : "LUCK",
+							"val" : 2,
+							"propagator" : "PLAYER"
+						}
+					],
+					"name" : "Spirit Guardian",
+					"description" : "Increases creature growth by 50%, produces 5,000 gold per day and grants +2 luck to allied heroes."
+				},
+				"extraTownHall" : {
+					"name" : "",
+					"description" : "Automatic town hall scenery."
+				},
+				"extraCityHall" : {
+					"name" : "",
+					"description" : "Automatic city hall scenery."
+				},
+				"extraCapitol" : {
+					"name" : "",
+					"description" : "Automatic capitol scenery."
+				},
+				"dwellingLvl1" : {
+					"requires" : [
+						"fort"
+					],
+					"cost" : {
+						"wood" : 10,
+						"gold" : 500
+					},
+					"name" : "Centaur Stables",
+					"description" : "Allows recruitment of Centaurs."
+				},
+				"dwellingLvl2" : {
+					"requires" : [
+						"dwellingLvl1"
+					],
+					"cost" : {
+						"wood" : 5,
+						"gold" : 1000
+					},
+					"name" : "Dwarf Cottage",
+					"description" : "Allows recruitment of Dwarves."
+				},
+				"dwellingLvl3" : {
+					"requires" : [
+						"dwellingLvl1"
+					],
+					"cost" : {
+						"wood" : 10,
+						"gold" : 1500
+					},
+					"name" : "Homestead",
+					"description" : "Allows recruitment of Wood Elves."
+				},
+				"dwellingLvl4" : {
+					"requires" : [
+						"dwellingLvl3"
+					],
+					"cost" : {
+						"crystal" : 10,
+						"gold" : 2000
+					},
+					"name" : "Enchanted Spring",
+					"description" : "Allows recruitment of Pegasi."
+				},
+				"dwellingLvl5" : {
+					"requires" : [
+						"dwellingLvl3"
+					],
+					"cost" : {
+						"gold" : 2500
+					},
+					"name" : "Dendroid Arches",
+					"description" : "Allows recruitment of Dendroid Guards."
+				},
+				"dwellingLvl6" : {
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl4"
+						],
+						[
+							"dwellingLvl5"
+						]
+					],
+					"cost" : {
+						"wood" : 5,
+						"ore" : 5,
+						"gems" : 10,
+						"gold" : 4000
+					},
+					"name" : "Unicorn Glade",
+					"description" : "Allows recruitment of Unicorns."
+				},
+				"dwellingLvl7" : {
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl6"
+						],
+						[
+							"mageGuild2"
+						]
+					],
+					"cost" : {
+						"ore" : 30,
+						"crystal" : 20,
+						"gold" : 10000
+					},
+					"name" : "Dragon Cliffs",
+					"description" : "Allows recruitment of Green Dragons."
+				},
+				"dwellingUpLvl1" : {
+					"upgrades" : "dwellingLvl1",
+					"cost" : {
+						"wood" : 5,
+						"gold" : 1000
+					},
+					"name" : "Upg. Centaur Stables",
+					"description" : "Allows recruitment of Centaur Captains."
+				},
+				"dwellingUpLvl2" : {
+					"upgrades" : "dwellingLvl2",
+					"cost" : {
+						"wood" : 5,
+						"gold" : 1000
+					},
+					"name" : "Upg. Dwarf Cottage",
+					"description" : "Allows recruitment of Battle Dwarves."
+				},
+				"dwellingUpLvl3" : {
+					"upgrades" : "dwellingLvl3",
+					"cost" : {
+						"wood" : 10,
+						"gold" : 1500
+					},
+					"name" : "Upg. Homestead",
+					"description" : "Allows recruitment of Grand Elves."
+				},
+				"dwellingUpLvl4" : {
+					"upgrades" : "dwellingLvl4",
+					"cost" : {
+						"crystal" : 5,
+						"gold" : 2000
+					},
+					"name" : "Upg. Enchanted Spring",
+					"description" : "Allows recruitment of Silver Pegasi."
+				},
+				"dwellingUpLvl5" : {
+					"upgrades" : "dwellingLvl5",
+					"cost" : {
+						"gold" : 1500
+					},
+					"name" : "Upg. Dendroid Arches",
+					"description" : "Allows recruitment of Dendroid Soldiers."
+				},
+				"dwellingUpLvl6" : {
+					"upgrades" : "dwellingLvl6",
+					"cost" : {
+						"gems" : 5,
+						"gold" : 3000
+					},
+					"name" : "Upg. Unicorn Glade",
+					"description" : "Allows recruitment of War Unicorns."
+				},
+				"dwellingUpLvl7" : {
+					"upgrades" : "dwellingLvl7",
+					"requires" : [
+						"mageGuild3"
+					],
+					"cost" : {
+						"ore" : 30,
+						"crystal" : 20,
+						"gold" : 20000
+					},
+					"name" : "Upg. Dragon Cliffs",
+					"description" : "Allows recruitment of Gold Dragons."
+				},
+				"ship" : null,
+				"shipyard" : null,
+				"special4" : null
+			},
+			"siege" : {
+				"shooter" : "woodElf",
+				"imagePrefix" : "SGRM",
+				"gate" : {
+					"arch" : {
+						"x" : 460,
+						"y" : 220
+					},
+					"gate" : {
+						"x" : 403,
+						"y" : 271
+					}
+				},
+				"moat" : {
+					"bank" : {
+						"x" : 410,
+						"y" : 97
+					},
+					"moat" : {
+						"x" : 410,
+						"y" : 77
+					}
+				},
+				"static" : {
+					"background" : {
+						"x" : 608,
+						"y" : 46
+					},
+					"bottom" : {
+						"x" : 510,
+						"y" : 364
+					},
+					"top" : {
+						"x" : 492,
+						"y" : 103
+					}
+				},
+				"towers" : {
+					"bottom" : {
+						"battlement" : {
+							"x" : 594,
+							"y" : 511
+						},
+						"creature" : {
+							"x" : 371,
+							"y" : 296
+						},
+						"tower" : {
+							"x" : 594,
+							"y" : 511
+						}
+					},
+					"keep" : {
+						"battlement" : {
+							"x" : 724,
+							"y" : 189
+						},
+						"creature" : {
+							"x" : 532,
+							"y" : -27
+						},
+						"tower" : {
+							"x" : 724,
+							"y" : 189
+						}
+					},
+					"top" : {
+						"battlement" : {
+							"x" : 566,
+							"y" : 31
+						},
+						"creature" : {
+							"x" : 341,
+							"y" : -186
+						},
+						"tower" : {
+							"x" : 565,
+							"y" : 31
+						}
+					}
+				},
+				"walls" : {
+					"bottom" : {
+						"x" : 549,
+						"y" : 451
+					},
+					"bottomMid" : {
+						"x" : 469,
+						"y" : 309
+					},
+					"upper" : {
+						"x" : 530,
+						"y" : 57
+					},
+					"upperMid" : {
+						"x" : 469,
+						"y" : 186
+					}
+				},
+				"towerIconSmall" : "CPRSMALL.def:1:1",
+				"towerIconLarge" : "TWCRPORT.def:1:1"
+			},
+			"names" : [
+				"Dragonia"
+			],
+			"icons" : {
+				"fort" : {
+					"normal" : {
+						"small" : "ITPA.def:0:4",
+						"large" : "ITPT.def:0:2"
+					},
+					"built" : {
+						"small" : "ITPA.def:0:5",
+						"large" : "ITPT.def:0:3"
+					}
+				},
+				"village" : {
+					"normal" : {
+						"small" : "ITPA.def:0:22",
+						"large" : "ITPT.def:0:20"
+					},
+					"built" : {
+						"small" : "ITPA.def:0:23",
+						"large" : "ITPT.def:0:21"
+					}
+				}
+			},
+			"guildSpells" : {
+				"core:summonBoat" : 5,
+				"core:scuttleBoat" : 4,
+				"core:visions" : 2,
+				"core:viewEarth" : 3,
+				"core:disguise" : 2,
+				"core:viewAir" : 3,
+				"core:fly" : 16,
+				"core:waterWalk" : 10,
+				"core:dimensionDoor" : 20,
+				"core:townPortal" : 10,
+				"core:quicksand" : 4,
+				"core:landMine" : 8,
+				"core:forceField" : 4,
+				"core:fireWall" : 4,
+				"core:earthquake" : 8,
+				"core:magicArrow" : 30,
+				"core:iceBolt" : 50,
+				"core:lightningBolt" : 4,
+				"core:implosion" : 16,
+				"core:chainLightning" : 10,
+				"core:frostRing" : 16,
+				"core:fireball" : 8,
+				"core:inferno" : 5,
+				"core:meteorShower" : 10,
+				"core:deathRipple" : 0,
+				"core:destroyUndead" : 8,
+				"core:armageddon" : 0,
+				"core:shield" : 3,
+				"core:airShield" : 8,
+				"core:fireShield" : 5,
+				"core:protectAir" : 2,
+				"core:protectFire" : 3,
+				"core:protectWater" : 3,
+				"core:protectEarth" : 4,
+				"core:antiMagic" : 8,
+				"core:dispel" : 10,
+				"core:magicMirror" : 16,
+				"core:cure" : 10,
+				"core:resurrection" : 10,
+				"core:animateDead" : 0,
+				"core:sacrifice" : 0,
+				"core:bless" : 5,
+				"core:curse" : 0,
+				"core:bloodlust" : 0,
+				"core:precision" : 6,
+				"core:weakness" : 2,
+				"core:stoneSkin" : 5,
+				"core:disruptingRay" : 4,
+				"core:prayer" : 5,
+				"core:mirth" : 4,
+				"core:sorrow" : 5,
+				"core:fortune" : 6,
+				"core:misfortune" : 4,
+				"core:haste" : 10,
+				"core:slow" : 10,
+				"core:slayer" : 5,
+				"core:frenzy" : 5,
+				"core:titanBolt" : 0,
+				"core:counterstrike" : 10,
+				"core:berserk" : 5,
+				"core:hypnotize" : 4,
+				"core:forgetfulness" : 8,
+				"core:blind" : 6,
+				"core:teleport" : 8,
+				"core:removeObstacle" : 4,
+				"core:clone" : 5,
+				"core:fireElemental" : 0,
+				"core:earthElemental" : 16,
+				"core:waterElemental" : 16,
+				"core:airElemental" : 0,
+				"core:stoneGaze" : 13,
+				"core:poison" : 13,
+				"core:bind" : 13,
+				"core:disease" : 13,
+				"core:paralyze" : 13,
+				"core:age" : 13,
+				"core:deathCloud" : 13,
+				"core:thunderbolt" : 13,
+				"core:dispelHelpful" : 1,
+				"core:deathStare" : 1,
+				"core:acidBreath" : 1,
+				"core:acidBreathDamage" : 1,
+				"core:castleMoat" : 0,
+				"core:castleMoatTrigger" : 0,
+				"core:catapultShot" : 0,
+				"core:cyclopsShot" : 0,
+				"core:dungeonMoat" : 0,
+				"core:dungeonMoatTrigger" : 0,
+				"core:fireWallTrigger" : 0,
+				"core:fireballAbility" : 0,
+				"core:firstAid" : 0,
+				"core:fortressMoat" : 0,
+				"core:fortressMoatTrigger" : 0,
+				"core:infernoMoat" : 0,
+				"core:infernoMoatTrigger" : 0,
+				"core:landMineTrigger" : 0,
+				"core:necropolisMoat" : 0,
+				"core:necropolisMoatTrigger" : 0,
+				"core:rampartMoat" : 0,
+				"core:rampartMoatTrigger" : 0,
+				"core:strongholdMoat" : 0,
+				"core:strongholdMoatTrigger" : 0,
+				"core:summonDemons" : 0,
+				"core:towerMoat" : 0,
+				"wake-of-gods.artifacts:arrowtrigger" : 0,
+				"wake-of-gods.artifacts:boostSpot" : 0,
+				"wake-of-gods.artifacts:summonRedDragon" : 0,
+				"wake-of-gods.artifacts:towerJammer" : 0
+			}
+		},
+		"name" : "Rampart",
+		"special" : true
+	}
 }

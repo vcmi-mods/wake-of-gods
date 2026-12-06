@@ -1,17 +1,17 @@
 {
-    "technocracy-town:geta": {
-        "specialty": {
-            "bonuses": {
-                "ballista": {
-                    "limiters": [
-                        {
-                            "creature": "ballista",
-                            "type": "CREATURE_TYPE_LIMITER",
-                            "includeUpgrades": true
-                        }
-                    ]
-                }
-            }
-        }
-    }
+	"technocracy-town:geta" : {
+		"specialty" : {
+			"bonuses" : {
+				"ballista" : {
+					"limiters" : [
+						{
+							"creature" : "ballista",
+							"type" : "CREATURE_TYPE_LIMITER",
+							"includeUpgrades" : true
+						}
+					]
+				}
+			}
+		}
+	}
 }

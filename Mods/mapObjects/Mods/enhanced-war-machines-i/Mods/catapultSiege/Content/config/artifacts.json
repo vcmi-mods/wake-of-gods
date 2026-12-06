@@ -1,22 +1,22 @@
 {
-    "core:catapult": {
-        "bonuses": {
-            "ewmHeroLevelHP": {
-                "type": "STACK_HEALTH",
-                "val": 50,
-                "valueType": "ADDITIVE_VALUE",
-                "updater": {
-                    "type": "TIMES_HERO_LEVEL",
-                    "stepSize": 1
-                },
-                "limiters": [
-                    {
-                        "type": "CREATURE_TYPE_LIMITER",
-                        "creature": "core:catapult",
-                        "includeUpgrades": false
-                    }
-                ]
-            }
-        }
-    }
+	"core:catapult" : {
+		"bonuses" : {
+			"ewmHeroLevelHP" : {
+				"type" : "STACK_HEALTH",
+				"val" : 50,
+				"valueType" : "ADDITIVE_VALUE",
+				"updater" : {
+					"type" : "TIMES_HERO_LEVEL",
+					"stepSize" : 1
+				},
+				"limiters" : [
+					{
+						"type" : "CREATURE_TYPE_LIMITER",
+						"creature" : "core:catapult",
+						"includeUpgrades" : false
+					}
+				]
+			}
+		}
+	}
 }

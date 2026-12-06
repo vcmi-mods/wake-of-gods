@@ -1,13 +1,13 @@
 {
-    "ammoCartRefund": {
-        "implements": "battleEvent",
-        "script": "combat/ammoCartRefund",
-        "patches": [],
-        "priority": -100,
-        "schema": {
-            "properties": {},
-            "additionalProperties": false
-        },
-        "description": ""
-    }
+	"ammoCartRefund" : {
+		"implements" : "battleEvent",
+		"script" : "combat/ammoCartRefund",
+		"patches" : [],
+		"priority" : -100,
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : ""
+	}
 }

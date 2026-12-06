@@ -1,26 +1,26 @@
 {
-  "fireMessenger": {
-    "description": "Fire Messengers protect allied troops with an enchanted Protection from Fire spell and are immune to fear.\n\nWith Stack Experience enabled, Fire Messengers gain or improve abilities such as Fire Wall and summoning Fire Elemental units."
-  },
-  "earthMessenger": {
-    "description": "Earth Messengers protect allied troops with an enchanted Protection from Earth spell and are immune to fear.\n\nWith Stack Experience enabled, Earth Messengers gain or improve abilities such as Quicksand after attacking and summoning Earth Elemental units."
-  },
-  "airMessenger": {
-    "description": "Air Messengers protect allied troops with an enchanted Protection from Air spell and are immune to fear.\n\nWith Stack Experience enabled, Air Messengers gain or improve abilities such as Disrupting Ray after attacking and summoning Air Elemental units."
-  },
-  "waterMessenger": {
-    "description": "Water Messengers protect allied troops with an enchanted Protection from Water spell and are immune to fear.\n\nWith Stack Experience enabled, Water Messengers gain or improve abilities such as Ice Bolt after attacking and summoning Water Elemental units."
-  },
-  "emissaryOfWar": {
-    "description": "Emissaries of War increase their hero’s Attack as the hero levels up. They teleport, are immune to all spell levels, do not retaliate and retreat after attacking.\n\nWith Stack Experience enabled, Emissaries of War gain or improve abilities such as allied Bloodlust enchantment and allied Frenzy enchantment."
-  },
-  "emissaryOfPeace": {
-    "description": "Emissaries of Peace increase their hero’s Defense as the hero levels up. They teleport, are immune to all spell levels, do not retaliate and retreat after attacking.\n\nWith Stack Experience enabled, Emissaries of Peace gain or improve abilities such as allied Shield enchantment and allied Air Shield enchantment."
-  },
-  "emissaryOfMana": {
-    "description": "Emissaries of Mana increase their hero’s Spell Power as the hero levels up. They teleport, are immune to all spell levels, do not retaliate and retreat after attacking.\n\nWith Stack Experience enabled, Emissaries of Mana gain or improve abilities such as reduced allied spell costs."
-  },
-  "emissaryOfLore": {
-    "description": "Emissaries of Lore increase their hero’s Knowledge as the hero levels up. They teleport, are immune to all spell levels, do not retaliate and retreat after attacking.\n\nWith Stack Experience enabled, Emissaries of Lore gain or improve abilities such as reduced allied spell costs."
-  }
+	"fireMessenger" : {
+		"description" : "Fire Messengers protect allied troops with an enchanted Protection from Fire spell and are immune to fear.\n\nWith Stack Experience enabled, Fire Messengers gain or improve abilities such as Fire Wall and summoning Fire Elemental units."
+	},
+	"earthMessenger" : {
+		"description" : "Earth Messengers protect allied troops with an enchanted Protection from Earth spell and are immune to fear.\n\nWith Stack Experience enabled, Earth Messengers gain or improve abilities such as Quicksand after attacking and summoning Earth Elemental units."
+	},
+	"airMessenger" : {
+		"description" : "Air Messengers protect allied troops with an enchanted Protection from Air spell and are immune to fear.\n\nWith Stack Experience enabled, Air Messengers gain or improve abilities such as Disrupting Ray after attacking and summoning Air Elemental units."
+	},
+	"waterMessenger" : {
+		"description" : "Water Messengers protect allied troops with an enchanted Protection from Water spell and are immune to fear.\n\nWith Stack Experience enabled, Water Messengers gain or improve abilities such as Ice Bolt after attacking and summoning Water Elemental units."
+	},
+	"emissaryOfWar" : {
+		"description" : "Emissaries of War increase their hero’s Attack as the hero levels up. They teleport, are immune to all spell levels, do not retaliate and retreat after attacking.\n\nWith Stack Experience enabled, Emissaries of War gain or improve abilities such as allied Bloodlust enchantment and allied Frenzy enchantment."
+	},
+	"emissaryOfPeace" : {
+		"description" : "Emissaries of Peace increase their hero’s Defense as the hero levels up. They teleport, are immune to all spell levels, do not retaliate and retreat after attacking.\n\nWith Stack Experience enabled, Emissaries of Peace gain or improve abilities such as allied Shield enchantment and allied Air Shield enchantment."
+	},
+	"emissaryOfMana" : {
+		"description" : "Emissaries of Mana increase their hero’s Spell Power as the hero levels up. They teleport, are immune to all spell levels, do not retaliate and retreat after attacking.\n\nWith Stack Experience enabled, Emissaries of Mana gain or improve abilities such as reduced allied spell costs."
+	},
+	"emissaryOfLore" : {
+		"description" : "Emissaries of Lore increase their hero’s Knowledge as the hero levels up. They teleport, are immune to all spell levels, do not retaliate and retreat after attacking.\n\nWith Stack Experience enabled, Emissaries of Lore gain or improve abilities such as reduced allied spell costs."
+	}
 }

@@ -1,8 +1,8 @@
 {
-  "entries": {
-    "wog.wiki.sphinxes": {
-      "name": "wog.wiki.sphinxes.name",
-      "description": "wog.wiki.sphinxes.description"
-    }
-  }
+	"entries" : {
+		"wog.wiki.sphinxes" : {
+			"name" : "wog.wiki.sphinxes.name",
+			"description" : "wog.wiki.sphinxes.description"
+		}
+	}
 }

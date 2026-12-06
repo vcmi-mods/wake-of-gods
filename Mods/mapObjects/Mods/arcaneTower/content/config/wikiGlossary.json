@@ -1,8 +1,8 @@
 {
-  "entries": {
-    "wog.wiki.arcanetower": {
-      "name": "wog.wiki.arcanetower.name",
-      "description": "wog.wiki.arcanetower.description"
-    }
-  }
+	"entries" : {
+		"wog.wiki.arcanetower" : {
+			"name" : "wog.wiki.arcanetower.name",
+			"description" : "wog.wiki.arcanetower.description"
+		}
+	}
 }

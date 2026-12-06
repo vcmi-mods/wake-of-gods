@@ -1,8 +1,8 @@
 {
-  "entries": {
-    "wog.wiki.mirrorofthehomeway": {
-      "name": "wog.wiki.mirrorofthehomeway.name",
-      "description": "wog.wiki.mirrorofthehomeway.description"
-    }
-  }
+	"entries" : {
+		"wog.wiki.mirrorofthehomeway" : {
+			"name" : "wog.wiki.mirrorofthehomeway.name",
+			"description" : "wog.wiki.mirrorofthehomeway.description"
+		}
+	}
 }
