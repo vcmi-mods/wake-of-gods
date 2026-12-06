@@ -1,0 +1,53 @@
+{
+  "name": "Mirror of the Home-Way (Script 52)",
+  "description": "Adds the Mirror of the Home-Way, a paid teleportation service.",
+  "modType": "Objects",
+  "author": "WoG Team",
+  "contact": "http://forum.vcmi.eu/index.php",
+  "version": "1.0.2",
+  "objects": [
+    "config/mapObjects/mirrorOfTheHomeWay.json"
+  ],
+  "chinese": {
+    "name": "地图物体",
+    "description": "这个模组启用新地图物体。"
+  },
+  "czech": {
+    "name": "Objekty na mapě",
+    "description": "Tento modul aktivuje nové objekty na mapě."
+  },
+  "polish": {
+    "name": "Zwierciadło Powrotu (Skrypt 52)",
+    "description": "Dodaje zwierciadło umożliwiające odpłatną teleportację.",
+    "translations": [
+      "translation/polish.json"
+    ]
+  },
+  "portuguese": {
+    "name": "Objetos do Mapa",
+    "description": "Este módulo ativa novos objetos de mapa."
+  },
+  "russian": {
+    "name": "Объекты на карте",
+    "description": "Этот модуль позволяет создавать новые объекты на карте."
+  },
+  "ukrainian": {
+    "name": "Об’єкти мапи",
+    "description": "Цей модуль додає нові об’єкти мапи."
+  },
+  "vietnamese": {
+    "name": "Đối tượng bản đồ",
+    "description": "Mô-đun này bật các đối tượng mới trên bản đồ."
+  },
+  "spells": [
+    "config/spells/mirrorHomeWayPortal.json"
+  ],
+  "english": {
+    "translations": [
+      "translation/english.json"
+    ]
+  },
+  "translations": [
+    "config/translations/wikiEnglish.json"
+  ]
+}

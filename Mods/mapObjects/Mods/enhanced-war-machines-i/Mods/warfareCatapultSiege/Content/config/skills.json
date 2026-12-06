@@ -1,0 +1,41 @@
+{
+    "an-expansion.skills.warfare:warfare": {
+        "base": {
+            "effects": {
+                "ewmMasteryHP": {
+                    "type": "STACK_HEALTH",
+                    "valueType": "ADDITIVE_VALUE",
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "core:catapult",
+                            "includeUpgrades": false
+                        }
+                    ],
+                    "stacking": "ewm.catapult.masteryHP"
+                }
+            }
+        },
+        "basic": {
+            "effects": {
+                "ewmMasteryHP": {
+                    "val": 100
+                }
+            }
+        },
+        "advanced": {
+            "effects": {
+                "ewmMasteryHP": {
+                    "val": 250
+                }
+            }
+        },
+        "expert": {
+            "effects": {
+                "ewmMasteryHP": {
+                    "val": 500
+                }
+            }
+        }
+    }
+}

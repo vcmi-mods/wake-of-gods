@@ -1,0 +1,890 @@
+{
+  "fishingWell": {
+    "name": "Fishing Well",
+    "handler": "configurable",
+    "types": {
+      "fishingWell": {
+        "name": "Fishing Well",
+        "description": "(Fish once per week; restores spell points)",
+        "rmg": {
+          "value": 7500,
+          "rarity": 28,
+          "zoneLimit": 1
+        },
+        "templates": {
+          "fishingWell": {
+            "animation": "AVXwelg0.def",
+            "mask": [
+              "VV",
+              "VA"
+            ],
+            "visitableFrom": [
+              "---",
+              "+++",
+              "+++"
+            ]
+          }
+        },
+        "sounds": {
+          "visit": [
+            "MYSTERY"
+          ]
+        },
+        "visitMode": "once",
+        "selectMode": "selectFirst",
+        "blockedVisitable": true,
+        "canRefuse": false,
+        "rewards": [
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nAfter several hours you discover there's nothing but\nwater and a soggy cheese sandwich at the bottom of this well.\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "appearChance": {
+              "min": 0,
+              "max": 2
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nAfter several hours you discover there's nothing but\nwater and an old smelly boot at the bottom of this well.\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "appearChance": {
+              "min": 2,
+              "max": 4
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nAfter several hours you discover there's nothing but\nwater and an old rusty sword at the bottom of this well.\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "appearChance": {
+              "min": 4,
+              "max": 6
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nAfter several hours you discover there's nothing but\nwater and a half-eaten lambchop at the bottom of this well.\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "appearChance": {
+              "min": 6,
+              "max": 8
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nAfter several hours you discover there's nothing but\nsmelly water and slimy mud at the bottom of this well.\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "appearChance": {
+              "min": 8,
+              "max": 10
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nAfter several hours you discover there's nothing but\nsparkling water and lots of mossy rocks\nat the bottom of this well.\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "appearChance": {
+              "min": 10,
+              "max": 12
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nAfter several hours you reel in a large furry trout\nand decide to cook it for supper.\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "appearChance": {
+              "min": 12,
+              "max": 14
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nYou start to fish in the old well and end up mesmerised\nby the deep dark hole. Several hours later you snap out\nof it with a start!\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "appearChance": {
+              "min": 14,
+              "max": 16
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nAfter a long day's fishing you catch a miniature mermaid.\nShe sings to you until you fall asleep and when you awake \nshe's gone.\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "appearChance": {
+              "min": 16,
+              "max": 18
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nYou fish and fish and fish and fish and fish and fish and fish\nand fish and fish and fish. In the end you're totally sick of fishing.\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "appearChance": {
+              "min": 18,
+              "max": 19
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nYou fish for a very long time and finally you give up,\nbut not before you've used every single worm you could find.\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "appearChance": {
+              "min": 19,
+              "max": 20
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nWhile fishing in the well, you amuse yourself by yelling into it\nand hearing the echoes return. This is great fun until the echoes \nstart occurring by themselves... \n \n~~SpOoKy~~\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "appearChance": {
+              "min": 20,
+              "max": 21
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nYou spend an enjoyable time fishing in the well and telling\ntales of scaly heroes, brave dragons and silly little warlocks.\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "appearChance": {
+              "min": 21,
+              "max": 22
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nIt's such a hot day that you decide to cool off in the well.\nLuckily for you, the undertow isn't too strong and you manage \nto keep your footing down there.\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "appearChance": {
+              "min": 22,
+              "max": 23
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nWhile fishing around in the well for valuable things, you \ndiscover an old and very heavy anchor. Now who would \nhave thought a sailing ship could even FIT down there?\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "appearChance": {
+              "min": 23,
+              "max": 24
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nCasting a fishing line down in the well quickly grows\nboring so you and your second in command take turns\ndunking the troops instead!\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "appearChance": {
+              "min": 24,
+              "max": 25
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nAfter fishing for awhile in the well without any luck\nyou decide to play a game and bob for apples.\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "appearChance": {
+              "min": 25,
+              "max": 26
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nYou fish for awhile in the well and end up landing an\nelectric eel. It's a shocking experience that you're not\neager to repeat!\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "appearChance": {
+              "min": 26,
+              "max": 27
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nAfter several hours of fishing you're amazed to discover that you've reeled in The Grail!\n\nBut it turns out you were just hallucinating and luckily your army is able to bring you back to your senses!\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "appearChance": {
+              "min": 27,
+              "max": 28
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nYou fish for hours with no luck and just as you're starting to\nfeel that you've wasted the day, a hunchback old gnome pulls\nup in a covered wagon. He looks over your army, wrinkles his\nnose and rides off into the sunset.\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "appearChance": {
+              "min": 28,
+              "max": 29
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nYou spend all day fishing in the well and\neventually you haul up a rusty old chest.\n\nMuch to everyone's disappointment, the chest turns out to be empty.\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "appearChance": {
+              "min": 29,
+              "max": 30
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nFishing in the well takes several hours but you finally manage to dredge up some loose coins.\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "resources": {
+              "gold": [
+                50,
+                51,
+                52,
+                53,
+                54,
+                55,
+                56,
+                57,
+                58,
+                59,
+                60,
+                61,
+                62,
+                63,
+                64,
+                65,
+                66,
+                67,
+                68,
+                69,
+                70,
+                71,
+                72,
+                73,
+                74,
+                75,
+                76,
+                77,
+                78,
+                79,
+                80,
+                81,
+                82,
+                83,
+                84,
+                85,
+                86,
+                87,
+                88,
+                89,
+                90,
+                91,
+                92,
+                93,
+                94,
+                95,
+                96,
+                97,
+                98,
+                99,
+                100,
+                101,
+                102,
+                103,
+                104,
+                105,
+                106,
+                107,
+                108,
+                109,
+                110,
+                111,
+                112,
+                113,
+                114,
+                115,
+                116,
+                117,
+                118,
+                119,
+                120,
+                121,
+                122,
+                123,
+                124,
+                125,
+                126,
+                127,
+                128,
+                129,
+                130,
+                131,
+                132,
+                133,
+                134,
+                135,
+                136,
+                137,
+                138,
+                139,
+                140,
+                141,
+                142,
+                143,
+                144,
+                145,
+                146,
+                147,
+                148,
+                149,
+                150,
+                151,
+                152,
+                153,
+                154,
+                155,
+                156,
+                157,
+                158,
+                159,
+                160,
+                161,
+                162,
+                163,
+                164,
+                165,
+                166,
+                167,
+                168,
+                169,
+                170,
+                171,
+                172,
+                173,
+                174,
+                175,
+                176,
+                177,
+                178,
+                179,
+                180,
+                181,
+                182,
+                183,
+                184,
+                185,
+                186,
+                187,
+                188,
+                189,
+                190,
+                191,
+                192,
+                193,
+                194,
+                195,
+                196,
+                197,
+                198,
+                199,
+                200
+              ]
+            },
+            "appearChance": {
+              "min": 30,
+              "max": 33
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nYou spend all day fishing in the well and\neventually you haul up a rusty old chest.\n\nInside the chest you find gold!\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "resources": {
+              "gold": [
+                200,
+                300,
+                400,
+                500,
+                600,
+                700,
+                800,
+                900
+              ]
+            },
+            "appearChance": {
+              "min": 33,
+              "max": 37
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nYou spend all day fishing in the well and\neventually you haul up a rusty old chest.\n\nInside the chest you find gold!\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "resources": {
+              "gold": [
+                200,
+                300,
+                400,
+                500,
+                600,
+                700,
+                800,
+                900
+              ]
+            },
+            "appearChance": {
+              "min": 37,
+              "max": 40
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nInside the chest you find valuable resources!\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "resources": {
+              "wood": [
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            },
+            "appearChance": {
+              "min": 40,
+              "max": 44
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nInside the chest you find valuable resources!\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "resources": {
+              "ore": [
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            },
+            "appearChance": {
+              "min": 44,
+              "max": 47
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nInside the chest you find valuable resources!\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "resources": {
+              "mercury": [
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            },
+            "appearChance": {
+              "min": 47,
+              "max": 51
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nInside the chest you find valuable resources!\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "resources": {
+              "sulfur": [
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            },
+            "appearChance": {
+              "min": 51,
+              "max": 54
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nInside the chest you find valuable resources!\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "resources": {
+              "crystal": [
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            },
+            "appearChance": {
+              "min": 54,
+              "max": 58
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nInside the chest you find valuable resources!\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "resources": {
+              "gems": [
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            },
+            "appearChance": {
+              "min": 58,
+              "max": 61
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nInside the chest you're elated to discover a magical artifact!\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "artifacts": [
+              {
+                "class": "TREASURE"
+              }
+            ],
+            "appearChance": {
+              "min": 61,
+              "max": 64
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nInside the chest you're elated to discover a magical artifact!\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "artifacts": [
+              {
+                "class": "MINOR"
+              }
+            ],
+            "appearChance": {
+              "min": 64,
+              "max": 67
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nInside the chest is a tightly sealed scroll case. Opening the case you discover a magical spell scroll.\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "scrolls": [
+              {
+                "level": 1
+              }
+            ],
+            "appearChance": {
+              "min": 67,
+              "max": 70
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nInside the chest is a tightly sealed scroll case. Opening the case you discover a magical spell scroll.\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "scrolls": [
+              {
+                "level": 2
+              }
+            ],
+            "appearChance": {
+              "min": 70,
+              "max": 73
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nInside the chest is a tightly sealed scroll case. Opening the case you discover a magical spell scroll.\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "scrolls": [
+              {
+                "level": 3
+              }
+            ],
+            "appearChance": {
+              "min": 73,
+              "max": 76
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nWhile fishing in the well, you hear a cry for help!\n\nLowering a strong rope enables you to pull up a group of Imps trapped in this dark watery hole. Grateful to be rescued, they join your army.\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "creatures": [
+              {
+                "type": "imp",
+                "amount": 3
+              }
+            ],
+            "appearChance": {
+              "min": 76,
+              "max": 79
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nWhile fishing in the well, you hear a cry for help!\n\nLowering a strong rope enables you to pull up a group of Imps trapped in this dark watery hole. Grateful to be rescued, they join your army.\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "creatures": [
+              {
+                "type": "imp",
+                "amount": 6
+              }
+            ],
+            "appearChance": {
+              "min": 79,
+              "max": 82
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nAfter several hours of fishing and pondering the secrets of the ancient well, you return to your army wiser than before.\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "heroExperience": 500,
+            "appearChance": {
+              "min": 82,
+              "max": 85
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nAfter several hours fishing in the well, a storm rolls in\nand your whole army gets drenched to the bone.\nEveryone goes to bed cold, wet and miserable.\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "bonuses": [
+              {
+                "type": "MORALE",
+                "val": -1,
+                "duration": "ONE_BATTLE"
+              }
+            ],
+            "appearChance": {
+              "min": 85,
+              "max": 88
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nThe water is still and your line remains untouched. In frustration, you cast aside your fishing rod, only to hear it snap. You take this as an ill omen.\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "bonuses": [
+              {
+                "type": "LUCK",
+                "val": -1,
+                "duration": "ONE_BATTLE"
+              }
+            ],
+            "appearChance": {
+              "min": 88,
+              "max": 91
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nHaving beaten the creatures, you discover treasure!\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "guards": [
+              {
+                "type": "goblin",
+                "amount": 15
+              }
+            ],
+            "resources": {
+              "gold": 500
+            },
+            "appearChance": {
+              "min": 91,
+              "max": 94
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nHaving beaten the creatures, you discover treasure!\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "guards": [
+              {
+                "type": "goblinWolfRider",
+                "amount": 6
+              }
+            ],
+            "resources": {
+              "gold": 500
+            },
+            "appearChance": {
+              "min": 94,
+              "max": 97
+            }
+          },
+          {
+            "limiter": {
+              "movePoints": 1
+            },
+            "manaPercentage": 100,
+            "movePercentage": 0,
+            "message": "{Fishing Well}\n\nHaving beaten the creatures, you discover treasure!\n\nFishing consumes your remaining movement points. Your mana is restored to its normal maximum.",
+            "guards": [
+              {
+                "type": "troglodyte",
+                "amount": 15
+              }
+            ],
+            "resources": {
+              "gold": 500
+            },
+            "appearChance": {
+              "min": 97,
+              "max": 100
+            }
+          }
+        ],
+        "resetParameters": {
+          "days": 0,
+          "weeks": 1,
+          "months": 0,
+          "visitors": true,
+          "rewards": true
+        },
+        "onVisitedMessage": "{Fishing Well}\n\nThe well has already been fished this week. Return next week.",
+        "onEmptyMessage": "{Fishing Well}\n\nYou're too exhausted to fish right now. Try in the morning.",
+        "guardsLayout": "default",
+        "onGuardedMessage": "{Fishing Well}\n\nAfter spending several lazy hours fishing in the well, you're totally unprepared for what suddenly emerges!\n\nDo you want to fight the creatures? Fishing requires at least one movement point.",
+        "notVisitedTooltip": "Fishing Well — fishing available this week",
+        "visitedTooltip": "Fished-out Well — return next week",
+        "showScoutedPreview": false
+      }
+    }
+  }
+}

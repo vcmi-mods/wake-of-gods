@@ -1,0 +1,268 @@
+{
+	"warlordsBannerHealth" : {
+		"bonuses" : {
+			"health1" : {
+				"type" : "STACK_HEALTH",
+				"val" : 2,
+				"valueType" : "ADDITIVE_VALUE"
+			},
+			"health2" : {
+				"type" : "STACK_HEALTH",
+				"val" : 100,
+				"valueType" : "PERCENT_TO_TARGET_TYPE",
+				"targetSourceType" : "STACK_EXPERIENCE"
+			}
+		},
+		"type" : [
+			"CREATURE"
+		],
+		"class" : "MAJOR",
+		"slot" : "MISC",
+		"value" : 3000,
+		"graphics" : {
+			"image" : "artifacts/HrArt156",
+			"scenarioBonus" : "artifacts/HrArt156L",
+			"map" : "artifacts/zart156.def"
+		},
+		"text" : {
+			"description" : "{Warlord's Banner}\r\n\r\nWhen equipped, this Warlord's Banner increases stack's Health by 2 plus doubles the stack's Health bonus from Stack Experience.",
+			"event" : "You pick up the Warlord's Banner.",
+			"name" : "Warlord's Banner"
+		}
+	},
+
+	"warlordsBannerAttack" : {
+		"bonuses" : {
+			"attack1" : {
+				"subtype" : "attack",
+				"type" : "PRIMARY_SKILL",
+				"val" : 2,
+				"valueType" : "BASE_NUMBER"
+			},
+			"attack2" : {
+				"subtype" : "attack",
+				"type" : "PRIMARY_SKILL",
+				"val" : 100,
+				"valueType" : "PERCENT_TO_TARGET_TYPE",
+				"targetSourceType" : "STACK_EXPERIENCE"
+			}
+		},
+		"type" : [
+			"CREATURE"
+		],
+		"class" : "MAJOR",
+		"slot" : "MISC",
+		"value" : 3000,
+		"graphics" : {
+			"image" : "artifacts/HrArt156",
+			"scenarioBonus" : "artifacts/HrArt156L",
+			"map" : "artifacts/zart156.def"
+		},
+		"text" : {
+			"description" : "{Warlord's Banner}\r\n\r\nWhen equipped, this Warlord's Banner increases stack's Attack by 2 plus doubles the stack's Attack bonus from Stack Experience.",
+			"event" : "You pick up the Warlord's Banner.",
+			"name" : "Warlord's Banner"
+		}
+	},
+
+	"warlordsBannerDefence" : {
+		"bonuses" : {
+			"defense1" : {
+				"subtype" : "defence",
+				"type" : "PRIMARY_SKILL",
+				"val" : 2,
+				"valueType" : "BASE_NUMBER"
+			},
+			"defense2" : {
+				"subtype" : "defence",
+				"type" : "PRIMARY_SKILL",
+				"val" : 100,
+				"valueType" : "PERCENT_TO_TARGET_TYPE",
+				"targetSourceType" : "STACK_EXPERIENCE"
+			}
+		},
+		"type" : [
+			"CREATURE"
+		],
+		"class" : "MAJOR",
+		"slot" : "MISC",
+		"value" : 3000,
+		"graphics" : {
+			"image" : "artifacts/HrArt156",
+			"scenarioBonus" : "artifacts/HrArt156L",
+			"map" : "artifacts/zart156.def"
+		},
+		"text" : {
+			"description" : "{Warlord's Banner}\r\n\r\nWhen equipped, this Warlord's Banner increases stack's Defense by 2 plus doubles the stack's Defense bonus from Stack Experience.",
+			"event" : "You pick up the Warlord's Banner.",
+			"name" : "Warlord's Banner"
+		}
+	},
+
+	"warlordsBannerDamage" : {
+		"bonuses" : {
+			"damage1" : {
+				"type" : "CREATURE_DAMAGE",
+				"subtype" : "creatureDamageBoth",
+				"val" : 1,
+				"valueType" : "BASE_NUMBER"
+			},
+			"damage2" : {
+				"type" : "CREATURE_DAMAGE",
+				"subtype" : "creatureDamageBoth",
+				"val" : 100,
+				"valueType" : "PERCENT_TO_TARGET_TYPE",
+				"targetSourceType" : "STACK_EXPERIENCE"
+			}
+		},
+		"type" : [
+			"CREATURE"
+		],
+		"class" : "MAJOR",
+		"slot" : "MISC",
+		"value" : 3000,
+		"graphics" : {
+			"image" : "artifacts/HrArt156",
+			"scenarioBonus" : "artifacts/HrArt156L",
+			"map" : "artifacts/zart156.def"
+		},
+		"text" : {
+			"description" : "{Warlord's Banner}\r\n\r\nWhen equipped, this Warlord's Banner increases stack's Damage by 1 plus doubles the stack's Damage bonus from Stack Experience.",
+			"event" : "You pick up the Warlord's Banner.",
+			"name" : "Warlord's Banner"
+		}
+	},
+
+	"warlordsBannerSpeed" : {
+		"bonuses" : {
+			"speed1" : {
+				"type" : "STACKS_SPEED",
+				"val" : 1,
+				"valueType" : "BASE_NUMBER"
+			},
+			"speed2" : {
+				"type" : "STACKS_SPEED",
+				"val" : 100,
+				"valueType" : "PERCENT_TO_TARGET_TYPE",
+				"targetSourceType" : "STACK_EXPERIENCE"
+			}
+		},
+		"type" : [
+			"CREATURE"
+		],
+		"class" : "MAJOR",
+		"slot" : "MISC",
+		"value" : 3000,
+		"graphics" : {
+			"image" : "artifacts/HrArt156",
+			"scenarioBonus" : "artifacts/HrArt156L",
+			"map" : "artifacts/zart156.def"
+		},
+		"text" : {
+			"description" : "{Warlord's Banner}\r\n\r\nWhen equipped, this Warlord's Banner increases stack's Speed by 1 plus doubles the stack's Speed bonus from Stack Experience.",
+			"event" : "You pick up the Warlord's Banner.",
+			"name" : "Warlord's Banner"
+		}
+	},
+
+	"warlordsBannerExperience" : {
+		"bonuses" : {
+			"expGaining" : {
+				"type" : "STACK_EXPERIENCE_GAIN_PERCENT",
+				"val" : 50
+			}
+		},
+		"type" : [
+			"CREATURE"
+		],
+		"class" : "MAJOR",
+		"slot" : "MISC",
+		"value" : 3000,
+		"graphics" : {
+			"image" : "artifacts/HrArt156",
+			"scenarioBonus" : "artifacts/HrArt156L",
+			"map" : "artifacts/zart156.def"
+		},
+		"text" : {
+			"description" : "{Warlord's Banner}\r\n\r\nWhen equipped, this Warlord's Banner increases experience the stack gains from the battle by 50%.",
+			"event" : "You pick up the Warlord's Banner.",
+			"name" : "Warlord's Banner"
+		}
+	},
+
+	"warlordsBannerReducer" : {
+		"bonuses" : {
+			"defenseReduction" : {
+				"type" : "ENEMY_DEFENCE_REDUCTION",
+				"val" : 25
+			}
+		},
+		"type" : [
+			"CREATURE"
+		],
+		"class" : "MAJOR",
+		"slot" : "MISC",
+		"value" : 3000,
+		"graphics" : {
+			"image" : "artifacts/HrArt156",
+			"scenarioBonus" : "artifacts/HrArt156L",
+			"map" : "artifacts/zart156.def"
+		},
+		"text" : {
+			"description" : "{Warlord's Banner}\r\n\r\nWhen equipped, this Warlord's Banner reduces target's Defense by 25%",
+			"event" : "You pick up the Warlord's Banner.",
+			"name" : "Warlord's Banner"
+		}
+	},
+
+	"warlordsBannerBlocker" : {
+		"bonuses" : {
+			"damageReduction" : {
+				"type" : "GENERAL_DAMAGE_REDUCTION",
+				"subtype" : "creatureDamageBoth",
+				"val" : 25
+			}
+		},
+		"type" : [
+			"CREATURE"
+		],
+		"class" : "MAJOR",
+		"slot" : "MISC",
+		"value" : 3000,
+		"graphics" : {
+			"image" : "artifacts/HrArt156",
+			"scenarioBonus" : "artifacts/HrArt156L",
+			"map" : "artifacts/zart156.def"
+		},
+		"text" : {
+			"description" : "{Warlord's Banner}\r\n\r\nWhen equipped, this Warlord's Banner reduces damage that hero stack gains by 25%",
+			"event" : "You pick up the Warlord's Banner.",
+			"name" : "Warlord's Banner"
+		}
+	},
+
+	"warlordsBannerRetaliate" : {
+		"bonuses" : {
+			"+2Retaliation" : {
+				"type" : "ADDITIONAL_RETALIATION",
+				"val" : 2
+			}
+		},
+		"type" : [
+			"CREATURE"
+		],
+		"class" : "MAJOR",
+		"slot" : "MISC",
+		"value" : 3000,
+		"graphics" : {
+			"image" : "artifacts/HrArt156",
+			"scenarioBonus" : "artifacts/HrArt156L",
+			"map" : "artifacts/zart156.def"
+		},
+		"text" : {
+			"description" : "{Warlord's Banner}\r\n\r\nWhen equipped, this Warlord's Banner stack can retaliate two more times.",
+			"event" : "You pick up the Warlord's Banner.",
+			"name" : "Warlord's Banner"
+		}
+	}
+}

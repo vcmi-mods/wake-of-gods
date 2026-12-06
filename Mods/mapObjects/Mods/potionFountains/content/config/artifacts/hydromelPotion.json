@@ -1,0 +1,41 @@
+{
+  "hydromelPotion": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "class": "SPECIAL",
+    "value": 5000,
+    "text": {
+      "name": "Hydromel Potion",
+      "description": "{Hydromel Potion}\n\nWith this potion equipped, you gain +2 Attack and +2 Defense.\n\nOne dose is used after each battle in which the flask is equipped. Keep it in your backpack to save doses. The empty flask vanishes. Return to its fountain to obtain a full flask of three doses.",
+      "event": ""
+    },
+    "graphics": {
+      "image": "artifacts/hydromelPotion.png",
+      "scenarioBonus": "artifacts/null.png",
+      "map": "artifacts/null.def"
+    },
+    "charged": {
+      "usageType": "BATTLE",
+      "removeOnDepletion": true,
+      "startingCharges": 3
+    },
+    "bonuses": {
+      "defence": {
+        "subtype": "defence",
+        "type": "PRIMARY_SKILL",
+        "val": 2,
+        "valueType": "BASE_NUMBER",
+        "stacking": "wogPotion.hydromelPotion"
+      },
+      "attack": {
+        "subtype": "attack",
+        "type": "PRIMARY_SKILL",
+        "val": 2,
+        "valueType": "BASE_NUMBER",
+        "stacking": "wogPotion.hydromelPotion"
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+    "sacredBlacksmith": {
+        "name": "Sacred Blacksmith",
+        "handler": "event",
+        "types": {
+            "sacredBlacksmith": {
+                "name": "Sacred Blacksmith",
+                "templates": {
+                    "sacredBlacksmith": {
+                        "animation": "objects/zobj043.def",
+                        "mask": [
+                            "VVVV",
+                            "VVVV",
+                            "VVVV",
+                            "VVAB"
+                        ],
+                        "visitableFrom": [
+                            "---",
+                            "++-",
+                            "+++"
+                        ]
+                    }
+                }
+            }
+        }
+    }
+}

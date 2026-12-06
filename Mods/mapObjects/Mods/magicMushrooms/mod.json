@@ -1,0 +1,50 @@
+{
+  "name": "Magic Mushrooms (Script 10)",
+  "description": "This module enables Magic Mushrooms objects.",
+  "modType": "Objects",
+  "author": "WoG Team",
+  "contact": "http://forum.vcmi.eu/index.php",
+  "version": "1.0.3",
+  "objects": [
+    "config/mapObjects/mushrooms.json"
+  ],
+  "chinese": {
+    "name": "地图物体",
+    "description": "这个模组启用新地图物体。"
+  },
+  "czech": {
+    "name": "Objekty na mapě",
+    "description": "Tento modul aktivuje nové objekty na mapě."
+  },
+  "polish": {
+    "name": "Magiczne Grzyby (Skrypt 10)",
+    "description": "Cztery grzyby zapewniają tymczasowe mistrzostwo szkół magii.",
+    "translations": [
+      "translation/polish.json"
+    ]
+  },
+  "portuguese": {
+    "name": "Objetos do Mapa",
+    "description": "Este módulo ativa novos objetos de mapa."
+  },
+  "russian": {
+    "name": "Объекты на карте",
+    "description": "Этот модуль позволяет создавать новые объекты на карте."
+  },
+  "ukrainian": {
+    "name": "Об’єкти мапи",
+    "description": "Цей модуль додає нові об’єкти мапи."
+  },
+  "vietnamese": {
+    "name": "Đối tượng bản đồ",
+    "description": "Mô-đun này bật các đối tượng mới trên bản đồ."
+  },
+  "english": {
+    "translations": [
+      "translation/english.json"
+    ]
+  },
+  "translations": [
+    "config/translations/wikiEnglish.json"
+  ]
+}

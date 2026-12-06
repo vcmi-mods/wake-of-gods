@@ -1,0 +1,21 @@
+{
+  "core:fireDragonFly": {
+    "name": {
+      "singular": "Berserker Fly",
+      "plural": "Berserker Flies"
+    },
+    "abilities": {
+      "berserkerFlyNoRetaliation": {
+        "type": "BLOCKS_RETALIATION"
+      },
+      "berserkerFlyReturn": {
+        "type": "RETURN_AFTER_STRIKE"
+      },
+      "berserkerFlyCastBerserk": {
+        "type": "SPELL_AFTER_ATTACK",
+        "subtype": "core:berserk",
+        "val": 25
+      }
+    }
+  }
+}

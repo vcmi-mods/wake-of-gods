@@ -1,0 +1,18 @@
+{
+    "name": "Warfare – Catapult field",
+    "description": "Catapult compatibility with An’s Warfare.",
+    "version": "1.0.0",
+    "author": "WoG port project",
+    "modType": "Compatibility",
+    "depends": [
+        "wake-of-gods.mapobjects.enhanced-war-machines-i.catapultfield",
+        "an-expansion.skills.warfare"
+    ],
+    "skills": [
+        "config/skills.json"
+    ],
+    "polish": {
+        "name": "Warfare – katapulta polowa",
+        "description": "Zgodność katapulty z Warfare."
+    }
+}

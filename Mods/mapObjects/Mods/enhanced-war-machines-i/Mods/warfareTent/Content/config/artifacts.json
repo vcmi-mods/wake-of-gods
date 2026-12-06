@@ -1,0 +1,58 @@
+{
+    "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2": {
+        "bonuses": {
+            "grantFirstAid": {
+                "type": "FIRST_AID",
+                "limiters": [
+                    "noneOf",
+                    {
+                        "type": "HAS_ANOTHER_BONUS_LIMITER",
+                        "bonusType": "SIEGE_WEAPON"
+                    }
+                ]
+            }
+        }
+    },
+    "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3": {
+        "bonuses": {
+            "grantFirstAid": {
+                "type": "FIRST_AID",
+                "limiters": [
+                    "noneOf",
+                    {
+                        "type": "HAS_ANOTHER_BONUS_LIMITER",
+                        "bonusType": "SIEGE_WEAPON"
+                    }
+                ]
+            }
+        }
+    },
+    "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4": {
+        "bonuses": {
+            "grantFirstAid": {
+                "type": "FIRST_AID",
+                "limiters": [
+                    "noneOf",
+                    {
+                        "type": "HAS_ANOTHER_BONUS_LIMITER",
+                        "bonusType": "SIEGE_WEAPON"
+                    }
+                ]
+            }
+        }
+    },
+    "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel5": {
+        "bonuses": {
+            "grantFirstAid": {
+                "type": "FIRST_AID",
+                "limiters": [
+                    "noneOf",
+                    {
+                        "type": "HAS_ANOTHER_BONUS_LIMITER",
+                        "bonusType": "SIEGE_WEAPON"
+                    }
+                ]
+            }
+        }
+    }
+}

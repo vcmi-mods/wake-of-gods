@@ -1,0 +1,23 @@
+{
+  "core:event": {
+    "types": {
+      "ringPowerVioxTrigger": {
+        "name": "Power of Viox",
+        "removable": true,
+        "templates": {
+          "trigger": {
+            "animation": "AVZevnt0",
+            "mask": [
+              "V"
+            ],
+            "visitableFrom": [
+              "+++",
+              "+-+",
+              "+++"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

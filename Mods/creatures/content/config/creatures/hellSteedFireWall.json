@@ -1,6 +1,6 @@
 {
     "hellSteedFireWall": {
-        "implements": "combatEvent",
+        "implements": "battleEvent",
         "script": "combat/hellSteedFireWall.lua",
         "patches": [],
         "priority": 0,

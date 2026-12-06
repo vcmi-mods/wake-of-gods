@@ -1,0 +1,130 @@
+{
+    "core:firstAid": {
+        "base": {
+            "effects": {
+                "ewmTentMastery1": {
+                    "type": "BATTLE_EVENT_TRIGGER",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentMastery",
+                    "hidden": true,
+                    "val": 0,
+                    "valueType": "AT_LEAST",
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "core:firstAidTent"
+                        }
+                    ]
+                },
+                "ewmTentMastery2": {
+                    "type": "BATTLE_EVENT_TRIGGER",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentMastery",
+                    "hidden": true,
+                    "val": 0,
+                    "valueType": "AT_LEAST",
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+                        }
+                    ]
+                },
+                "ewmTentMastery3": {
+                    "type": "BATTLE_EVENT_TRIGGER",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentMastery",
+                    "hidden": true,
+                    "val": 0,
+                    "valueType": "AT_LEAST",
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+                        }
+                    ]
+                },
+                "ewmTentMastery4": {
+                    "type": "BATTLE_EVENT_TRIGGER",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentMastery",
+                    "hidden": true,
+                    "val": 0,
+                    "valueType": "AT_LEAST",
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+                        }
+                    ]
+                },
+                "ewmTentMastery5": {
+                    "type": "BATTLE_EVENT_TRIGGER",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentMastery",
+                    "hidden": true,
+                    "val": 0,
+                    "valueType": "AT_LEAST",
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel5"
+                        }
+                    ]
+                }
+            }
+        },
+        "basic": {
+            "effects": {
+                "ewmTentMastery1": {
+                    "val": 1
+                },
+                "ewmTentMastery2": {
+                    "val": 1
+                },
+                "ewmTentMastery3": {
+                    "val": 1
+                },
+                "ewmTentMastery4": {
+                    "val": 1
+                },
+                "ewmTentMastery5": {
+                    "val": 1
+                }
+            }
+        },
+        "advanced": {
+            "effects": {
+                "ewmTentMastery1": {
+                    "val": 2
+                },
+                "ewmTentMastery2": {
+                    "val": 2
+                },
+                "ewmTentMastery3": {
+                    "val": 2
+                },
+                "ewmTentMastery4": {
+                    "val": 2
+                },
+                "ewmTentMastery5": {
+                    "val": 2
+                }
+            }
+        },
+        "expert": {
+            "effects": {
+                "ewmTentMastery1": {
+                    "val": 3
+                },
+                "ewmTentMastery2": {
+                    "val": 3
+                },
+                "ewmTentMastery3": {
+                    "val": 3
+                },
+                "ewmTentMastery4": {
+                    "val": 3
+                },
+                "ewmTentMastery5": {
+                    "val": 3
+                }
+            }
+        }
+    }
+}

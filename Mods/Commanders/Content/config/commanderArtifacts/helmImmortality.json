@@ -1,6 +1,6 @@
 {
     "helmOfImmortality": {
-        "implements": "combatEvent",
+        "implements": "battleEvent",
         "script": "combat/helmOfImmortality",
         "patches": [],
         "priority": 100,

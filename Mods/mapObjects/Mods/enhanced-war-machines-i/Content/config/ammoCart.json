@@ -1,0 +1,190 @@
+{
+    "cartLevel2": {
+        "name": {
+            "singular": "Level 2 Ammo Cart",
+            "plural": "Level 2 Ammo Carts"
+        },
+        "special": true,
+        "excludeFromRandomization": true,
+        "level": 0,
+        "faction": "core:neutral",
+        "hitPoints": 110,
+        "speed": 0,
+        "attack": 0,
+        "defense": 5,
+        "damage": {
+            "min": 0,
+            "max": 0
+        },
+        "cost": {
+            "gold": 1000
+        },
+        "aiValue": 400,
+        "fightValue": 5,
+        "growth": 0,
+        "abilities": {
+            "inactive": {
+                "type": "NOT_ACTIVE"
+            },
+            "siegeWeapon": {
+                "type": "SIEGE_WEAPON"
+            }
+        },
+        "graphics": {
+            "animation": "SMCART.DEF",
+            "iconSmall": "ewm/cartLevel2Small.png",
+            "iconLarge": "ewm/cartLevel2.png",
+            "animationTime": {
+                "attack": 1,
+                "idle": 10,
+                "walk": 1
+            },
+            "timeBetweenFidgets": 1
+        },
+        "sound": {
+            "killed": "CARTKILL.wav",
+            "wince": "CARTWNCE.wav"
+        }
+    },
+    "cartLevel3": {
+        "name": {
+            "singular": "Level 3 Ammo Cart",
+            "plural": "Level 3 Ammo Carts"
+        },
+        "special": true,
+        "excludeFromRandomization": true,
+        "level": 0,
+        "faction": "core:neutral",
+        "hitPoints": 120,
+        "speed": 0,
+        "attack": 0,
+        "defense": 5,
+        "damage": {
+            "min": 0,
+            "max": 0
+        },
+        "cost": {
+            "gold": 1000
+        },
+        "aiValue": 400,
+        "fightValue": 5,
+        "growth": 0,
+        "abilities": {
+            "inactive": {
+                "type": "NOT_ACTIVE"
+            },
+            "siegeWeapon": {
+                "type": "SIEGE_WEAPON"
+            }
+        },
+        "graphics": {
+            "animation": "SMCART.DEF",
+            "iconSmall": "ewm/cartLevel3Small.png",
+            "iconLarge": "ewm/cartLevel3.png",
+            "animationTime": {
+                "attack": 1,
+                "idle": 10,
+                "walk": 1
+            },
+            "timeBetweenFidgets": 1
+        },
+        "sound": {
+            "killed": "CARTKILL.wav",
+            "wince": "CARTWNCE.wav"
+        }
+    },
+    "cartLevel4": {
+        "name": {
+            "singular": "Level 4 Ammo Cart",
+            "plural": "Level 4 Ammo Carts"
+        },
+        "special": true,
+        "excludeFromRandomization": true,
+        "level": 0,
+        "faction": "core:neutral",
+        "hitPoints": 130,
+        "speed": 0,
+        "attack": 0,
+        "defense": 5,
+        "damage": {
+            "min": 0,
+            "max": 0
+        },
+        "cost": {
+            "gold": 1000
+        },
+        "aiValue": 400,
+        "fightValue": 5,
+        "growth": 0,
+        "abilities": {
+            "inactive": {
+                "type": "NOT_ACTIVE"
+            },
+            "siegeWeapon": {
+                "type": "SIEGE_WEAPON"
+            }
+        },
+        "graphics": {
+            "animation": "SMCART.DEF",
+            "iconSmall": "ewm/cartLevel4Small.png",
+            "iconLarge": "ewm/cartLevel4.png",
+            "animationTime": {
+                "attack": 1,
+                "idle": 10,
+                "walk": 1
+            },
+            "timeBetweenFidgets": 1
+        },
+        "sound": {
+            "killed": "CARTKILL.wav",
+            "wince": "CARTWNCE.wav"
+        }
+    },
+    "cartLevel5": {
+        "name": {
+            "singular": "Level 5 Ammo Cart",
+            "plural": "Level 5 Ammo Carts"
+        },
+        "special": true,
+        "excludeFromRandomization": true,
+        "level": 0,
+        "faction": "core:neutral",
+        "hitPoints": 140,
+        "speed": 0,
+        "attack": 0,
+        "defense": 5,
+        "damage": {
+            "min": 0,
+            "max": 0
+        },
+        "cost": {
+            "gold": 1000
+        },
+        "aiValue": 400,
+        "fightValue": 5,
+        "growth": 0,
+        "abilities": {
+            "inactive": {
+                "type": "NOT_ACTIVE"
+            },
+            "siegeWeapon": {
+                "type": "SIEGE_WEAPON"
+            }
+        },
+        "graphics": {
+            "animation": "SMCART.DEF",
+            "iconSmall": "ewm/cartLevel5Small.png",
+            "iconLarge": "ewm/cartLevel5.png",
+            "animationTime": {
+                "attack": 1,
+                "idle": 10,
+                "walk": 1
+            },
+            "timeBetweenFidgets": 1
+        },
+        "sound": {
+            "killed": "CARTKILL.wav",
+            "wince": "CARTWNCE.wav"
+        }
+    }
+}

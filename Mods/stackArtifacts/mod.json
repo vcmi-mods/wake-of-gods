@@ -1,0 +1,47 @@
+{
+	"name" : "Stack Artifacts",
+	"description" : "This module enables artifacts for unit stacks feature from WoG",
+	"modType" : "Mechanics",
+	"author" : "WoG Team",
+	"contact" : "http://forum.vcmi.eu/index.php",
+	"version" : "1.1",
+	"artifacts" : [
+		"config/warlordBanners"
+	],
+	"settings" : {
+		"modules" : {
+			"stackArtifact" : true
+		}
+	},
+	"softDepends" : [
+		"wake-of-gods.artifacts"
+	],
+	"chinese" : {
+		"name" : "生物宝物",
+		"description" : "这个模组开启WoG的生物宝物功能。"
+	},
+	"czech" : {
+		"name" : "Artefakty pro jednotky",
+		"description" : "Tento modul aktivuje artefakty pro jednotky."
+	},
+	"polish" : {
+		"name" : "Artefakty jednostek",
+		"description" : "Ten moduł dodaje funkcję artefaktów dla jednostek."
+	},
+	"portuguese" : {
+		"name" : "Artefatos de Pilha",
+		"description" : "Este módulo ativa a funcionalidade de artefatos para pilhas de unidades do WoG."
+	},
+	"russian" : {
+		"name" : "Артефакты в стеке",
+		"description" : "Модуль активирует механику артефактов, действующих на стек юнитов (WoG)"
+	},
+	"ukrainian" : {
+		"name" : "Артефакти загонів",
+		"description" : "Цей модуль додає механіку артефактів загонів із WoG."
+	},
+	"vietnamese" : {
+		"name" : "Báu vật cho đạo quân",
+		"description" : "Mô-đun này kích hoạt tính năng trang bị báu vật cho các đạo quân của WoG"
+	}
+}

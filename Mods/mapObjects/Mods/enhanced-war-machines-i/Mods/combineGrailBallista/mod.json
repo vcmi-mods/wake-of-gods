@@ -1,0 +1,17 @@
+{
+    "name": "Combine Grail – Ballista Compatibility",
+    "description": "Combine Grail – Ballista Compatibility (levels 1–5).",
+    "version": "1.0.0",
+    "author": "WoG port project",
+    "modType": "Compatibility",
+    "depends": [
+        "combine-grail"
+    ],
+    "polish": {
+        "name": "Zgodność z Combine Grail – balista",
+        "description": "Zgodność z Combine Grail – balista (poziomy 1–5)."
+    },
+    "artifacts": [
+        "config/compatibility.json"
+    ]
+}

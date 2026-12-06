@@ -1,0 +1,5090 @@
+{
+  "wake-of-gods.mapobjects.altar-of-transformation:altarOfTransformation": {
+    "types": {
+      "altarOfTransformation": {
+        "rewards": {
+          "modify@1": {
+            "changeCreatures": {
+              "kobold": "pikeman",
+              "koboldForeman": "halberdier",
+              "mountainRam": "archer",
+              "argali": "marksman",
+              "snowElf": "griffin",
+              "steelElf": "royalGriffin",
+              "yeti": "swordsman",
+              "yetiRunemaster": "crusader",
+              "shaman": "monk",
+              "greatShaman": "zealot",
+              "mammoth": "cavalier",
+              "warMammoth": "champion",
+              "jotunn": "angel",
+              "jotunnWarlord": "archangel"
+            },
+            "limiter": {
+              "anyOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "modify@2": {
+            "limiter": {
+              "anyOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              "noneOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "modify@21": {
+            "changeCreatures": {
+              "kobold": "pikeman",
+              "koboldForeman": "halberdier",
+              "mountainRam": "archer",
+              "argali": "marksman",
+              "snowElf": "griffin",
+              "steelElf": "royalGriffin",
+              "yeti": "swordsman",
+              "yetiRunemaster": "crusader",
+              "shaman": "monk",
+              "greatShaman": "zealot",
+              "mammoth": "cavalier",
+              "warMammoth": "champion",
+              "jotunn": "angel",
+              "jotunnWarlord": "archangel"
+            },
+            "limiter": {
+              "anyOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "modify@3": {
+            "changeCreatures": {
+              "kobold": "centaur",
+              "koboldForeman": "centaurCaptain",
+              "mountainRam": "dwarf",
+              "argali": "battleDwarf",
+              "snowElf": "woodElf",
+              "steelElf": "grandElf",
+              "yeti": "pegasus",
+              "yetiRunemaster": "silverPegasus",
+              "shaman": "dendroidGuard",
+              "greatShaman": "dendroidSoldier",
+              "mammoth": "unicorn",
+              "warMammoth": "warUnicorn",
+              "jotunn": "greenDragon",
+              "jotunnWarlord": "goldDragon"
+            },
+            "limiter": {
+              "anyOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "modify@4": {
+            "limiter": {
+              "anyOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              "noneOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "modify@22": {
+            "changeCreatures": {
+              "kobold": "centaur",
+              "koboldForeman": "centaurCaptain",
+              "mountainRam": "dwarf",
+              "argali": "battleDwarf",
+              "snowElf": "woodElf",
+              "steelElf": "grandElf",
+              "yeti": "pegasus",
+              "yetiRunemaster": "silverPegasus",
+              "shaman": "dendroidGuard",
+              "greatShaman": "dendroidSoldier",
+              "mammoth": "unicorn",
+              "warMammoth": "warUnicorn",
+              "jotunn": "greenDragon",
+              "jotunnWarlord": "goldDragon"
+            },
+            "limiter": {
+              "anyOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "modify@5": {
+            "changeCreatures": {
+              "kobold": "gremlin",
+              "koboldForeman": "masterGremlin",
+              "mountainRam": "stoneGargoyle",
+              "argali": "obsidianGargoyle",
+              "snowElf": "ironGolem",
+              "steelElf": "stoneGolem",
+              "yeti": "mage",
+              "yetiRunemaster": "archMage",
+              "shaman": "genie",
+              "greatShaman": "masterGenie",
+              "mammoth": "naga",
+              "warMammoth": "nagaQueen",
+              "jotunn": "giant",
+              "jotunnWarlord": "titan"
+            },
+            "limiter": {
+              "anyOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "modify@6": {
+            "limiter": {
+              "anyOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              "noneOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "modify@23": {
+            "changeCreatures": {
+              "kobold": "gremlin",
+              "koboldForeman": "masterGremlin",
+              "mountainRam": "stoneGargoyle",
+              "argali": "obsidianGargoyle",
+              "snowElf": "ironGolem",
+              "steelElf": "stoneGolem",
+              "yeti": "mage",
+              "yetiRunemaster": "archMage",
+              "shaman": "genie",
+              "greatShaman": "masterGenie",
+              "mammoth": "naga",
+              "warMammoth": "nagaQueen",
+              "jotunn": "giant",
+              "jotunnWarlord": "titan"
+            },
+            "limiter": {
+              "anyOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "modify@7": {
+            "changeCreatures": {
+              "kobold": "imp",
+              "koboldForeman": "familiar",
+              "mountainRam": "gog",
+              "argali": "magog",
+              "snowElf": "hellHound",
+              "steelElf": "cerberus",
+              "yeti": "demon",
+              "yetiRunemaster": "hornedDemon",
+              "shaman": "pitFiend",
+              "greatShaman": "pitLord",
+              "mammoth": "efreet",
+              "warMammoth": "efreetSultan",
+              "jotunn": "devil",
+              "jotunnWarlord": "archDevil"
+            },
+            "limiter": {
+              "anyOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "modify@8": {
+            "limiter": {
+              "anyOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              "noneOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "modify@24": {
+            "changeCreatures": {
+              "kobold": "imp",
+              "koboldForeman": "familiar",
+              "mountainRam": "gog",
+              "argali": "magog",
+              "snowElf": "hellHound",
+              "steelElf": "cerberus",
+              "yeti": "demon",
+              "yetiRunemaster": "hornedDemon",
+              "shaman": "pitFiend",
+              "greatShaman": "pitLord",
+              "mammoth": "efreet",
+              "warMammoth": "efreetSultan",
+              "jotunn": "devil",
+              "jotunnWarlord": "archDevil"
+            },
+            "limiter": {
+              "anyOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "modify@9": {
+            "changeCreatures": {
+              "kobold": "goblin",
+              "koboldForeman": "hobgoblin",
+              "mountainRam": "goblinWolfRider",
+              "argali": "hobgoblinWolfRider",
+              "snowElf": "orc",
+              "steelElf": "orcChieftain",
+              "yeti": "ogre",
+              "yetiRunemaster": "ogreMage",
+              "shaman": "roc",
+              "greatShaman": "thunderbird",
+              "mammoth": "cyclop",
+              "warMammoth": "cyclopKing",
+              "jotunn": "behemoth",
+              "jotunnWarlord": "ancientBehemoth"
+            },
+            "limiter": {
+              "anyOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "modify@10": {
+            "limiter": {
+              "anyOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              "noneOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "modify@25": {
+            "changeCreatures": {
+              "kobold": "goblin",
+              "koboldForeman": "hobgoblin",
+              "mountainRam": "goblinWolfRider",
+              "argali": "hobgoblinWolfRider",
+              "snowElf": "orc",
+              "steelElf": "orcChieftain",
+              "yeti": "ogre",
+              "yetiRunemaster": "ogreMage",
+              "shaman": "roc",
+              "greatShaman": "thunderbird",
+              "mammoth": "cyclop",
+              "warMammoth": "cyclopKing",
+              "jotunn": "behemoth",
+              "jotunnWarlord": "ancientBehemoth"
+            },
+            "limiter": {
+              "anyOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "modify@11": {
+            "changeCreatures": {
+              "kobold": "skeleton",
+              "koboldForeman": "skeletonWarrior",
+              "mountainRam": "walkingDead",
+              "argali": "zombieLord",
+              "snowElf": "wight",
+              "steelElf": "wraith",
+              "yeti": "vampire",
+              "yetiRunemaster": "vampireLord",
+              "shaman": "lich",
+              "greatShaman": "powerLich",
+              "mammoth": "blackKnight",
+              "warMammoth": "dreadKnight",
+              "jotunn": "boneDragon",
+              "jotunnWarlord": "ghostDragon"
+            },
+            "limiter": {
+              "anyOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "modify@12": {
+            "limiter": {
+              "anyOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              "noneOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "modify@26": {
+            "changeCreatures": {
+              "kobold": "skeleton",
+              "koboldForeman": "skeletonWarrior",
+              "mountainRam": "walkingDead",
+              "argali": "zombieLord",
+              "snowElf": "wight",
+              "steelElf": "wraith",
+              "yeti": "vampire",
+              "yetiRunemaster": "vampireLord",
+              "shaman": "lich",
+              "greatShaman": "powerLich",
+              "mammoth": "blackKnight",
+              "warMammoth": "dreadKnight",
+              "jotunn": "boneDragon",
+              "jotunnWarlord": "ghostDragon"
+            },
+            "limiter": {
+              "anyOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "modify@13": {
+            "changeCreatures": {
+              "kobold": "troglodyte",
+              "koboldForeman": "infernalTroglodyte",
+              "mountainRam": "harpy",
+              "argali": "harpyHag",
+              "snowElf": "beholder",
+              "steelElf": "evilEye",
+              "yeti": "medusa",
+              "yetiRunemaster": "medusaQueen",
+              "shaman": "minotaur",
+              "greatShaman": "minotaurKing",
+              "mammoth": "manticore",
+              "warMammoth": "scorpicore",
+              "jotunn": "redDragon",
+              "jotunnWarlord": "blackDragon"
+            },
+            "limiter": {
+              "anyOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "modify@14": {
+            "limiter": {
+              "anyOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              "noneOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "modify@27": {
+            "changeCreatures": {
+              "kobold": "troglodyte",
+              "koboldForeman": "infernalTroglodyte",
+              "mountainRam": "harpy",
+              "argali": "harpyHag",
+              "snowElf": "beholder",
+              "steelElf": "evilEye",
+              "yeti": "medusa",
+              "yetiRunemaster": "medusaQueen",
+              "shaman": "minotaur",
+              "greatShaman": "minotaurKing",
+              "mammoth": "manticore",
+              "warMammoth": "scorpicore",
+              "jotunn": "redDragon",
+              "jotunnWarlord": "blackDragon"
+            },
+            "limiter": {
+              "anyOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "modify@15": {
+            "changeCreatures": {
+              "kobold": "gnoll",
+              "koboldForeman": "gnollMarauder",
+              "mountainRam": "lizardman",
+              "argali": "lizardWarrior",
+              "snowElf": "serpentFly",
+              "steelElf": "fireDragonFly",
+              "yeti": "basilisk",
+              "yetiRunemaster": "greaterBasilisk",
+              "shaman": "gorgon",
+              "greatShaman": "mightyGorgon",
+              "mammoth": "wyvern",
+              "warMammoth": "wyvernMonarch",
+              "jotunn": "hydra",
+              "jotunnWarlord": "chaosHydra"
+            },
+            "limiter": {
+              "anyOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "modify@16": {
+            "limiter": {
+              "anyOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              "noneOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "modify@28": {
+            "changeCreatures": {
+              "kobold": "gnoll",
+              "koboldForeman": "gnollMarauder",
+              "mountainRam": "lizardman",
+              "argali": "lizardWarrior",
+              "snowElf": "serpentFly",
+              "steelElf": "fireDragonFly",
+              "yeti": "basilisk",
+              "yetiRunemaster": "greaterBasilisk",
+              "shaman": "gorgon",
+              "greatShaman": "mightyGorgon",
+              "mammoth": "wyvern",
+              "warMammoth": "wyvernMonarch",
+              "jotunn": "hydra",
+              "jotunnWarlord": "chaosHydra"
+            },
+            "limiter": {
+              "anyOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "modify@17": {
+            "changeCreatures": {
+              "kobold": "pixie",
+              "koboldForeman": "sprite",
+              "mountainRam": "airElemental",
+              "argali": "stormElemental",
+              "snowElf": "waterElemental",
+              "steelElf": "iceElemental",
+              "yeti": "fireElemental",
+              "yetiRunemaster": "energyElemental",
+              "shaman": "earthElemental",
+              "greatShaman": "magmaElemental",
+              "mammoth": "psychicElemental",
+              "warMammoth": "magicElemental",
+              "jotunn": "firebird",
+              "jotunnWarlord": "phoenix"
+            },
+            "limiter": {
+              "anyOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "modify@18": {
+            "limiter": {
+              "anyOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              "noneOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "modify@29": {
+            "changeCreatures": {
+              "kobold": "pixie",
+              "koboldForeman": "sprite",
+              "mountainRam": "airElemental",
+              "argali": "stormElemental",
+              "snowElf": "waterElemental",
+              "steelElf": "iceElemental",
+              "yeti": "fireElemental",
+              "yetiRunemaster": "energyElemental",
+              "shaman": "earthElemental",
+              "greatShaman": "magmaElemental",
+              "mammoth": "psychicElemental",
+              "warMammoth": "magicElemental",
+              "jotunn": "firebird",
+              "jotunnWarlord": "phoenix"
+            },
+            "limiter": {
+              "anyOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "modify@19": {
+            "changeCreatures": {
+              "kobold": "halfling",
+              "koboldForeman": "halfling",
+              "mountainRam": "rogue",
+              "argali": "boar",
+              "snowElf": "mummy",
+              "steelElf": "nomad",
+              "yeti": "sharpshooter",
+              "yetiRunemaster": "werewolf",
+              "shaman": "arcticSharpshooter",
+              "greatShaman": "arcticSharpshooter",
+              "mammoth": "enchanter",
+              "warMammoth": "nightmare",
+              "jotunn": "gorynych",
+              "jotunnWarlord": "gorynych"
+            },
+            "limiter": {
+              "anyOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "modify@20": {
+            "limiter": {
+              "anyOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              "noneOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "modify@30": {
+            "changeCreatures": {
+              "kobold": "halfling",
+              "koboldForeman": "halfling",
+              "mountainRam": "rogue",
+              "argali": "boar",
+              "snowElf": "mummy",
+              "steelElf": "nomad",
+              "yeti": "sharpshooter",
+              "yetiRunemaster": "werewolf",
+              "shaman": "arcticSharpshooter",
+              "greatShaman": "arcticSharpshooter",
+              "mammoth": "enchanter",
+              "warMammoth": "nightmare",
+              "jotunn": "gorynych",
+              "jotunnWarlord": "gorynych"
+            },
+            "limiter": {
+              "anyOf": {
+                "appendItems": [
+                  {
+                    "creatures": [
+                      {
+                        "type": "argali",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "greatShaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunn",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "jotunnWarlord",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "kobold",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "koboldForeman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "mountainRam",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "shaman",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "snowElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "steelElf",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "warMammoth",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yeti",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "creatures": [
+                      {
+                        "type": "yetiRunemaster",
+                        "amount": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

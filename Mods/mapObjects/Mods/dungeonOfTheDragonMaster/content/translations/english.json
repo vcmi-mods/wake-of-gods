@@ -1,0 +1,6 @@
+{
+  "mapObject.core.dragonUtopia.dragonUtopia.name": "Dungeon of the Dragon Master",
+  "wake-of-gods.mapobjects.dungeonofthedragonmaster.guarded": "{Dungeon of the Dragon Master}\n\nAeons ago this place was known as {Dragon Utopia}.\n\nBut once upon a time a powerful Wizard called {Nicodemus} slaughtered the Dragons guarding their treasures in order to use this well fortified building to store his own riches. But as guards he chose better ones than before...\n\nDo you wish to challenge Nicodemus' guardians?",
+  "wake-of-gods.mapobjects.dungeonofthedragonmaster.choice": "Having defeated Nicodemus' Dragons, you discover his treasures! Inside a little chest, you find three more artifacts.\n\nOn an ivory table at the end of the main hall, you discover Nicodemus' {Ancient} {Tome} {of} {Knowledge}!\n\nWill you sell it for gold (left icon) or read it for experience (right icon)? You keep the artifacts either way.",
+  "wake-of-gods.mapobjects.dungeonofthedragonmaster.visited": "The dragons have fallen and the treasures of Nicodemus are gone."
+}

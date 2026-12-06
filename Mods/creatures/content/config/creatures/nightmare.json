@@ -29,7 +29,7 @@
         "hasDoubleWeek": false,
         "abilities": {
             "deathStare": {
-                "type": "COMBAT_EVENT_TRIGGER",
+                "type": "BATTLE_EVENT_TRIGGER",
                 "subtype": "deathStare",
                 "addInfo": {
                     "situation": "melee"

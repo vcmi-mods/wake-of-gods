@@ -1,0 +1,22 @@
+{
+    "core:resource": {
+        "types": {
+            "mithril": {
+                "resource": "mithril",
+                "amounts": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                ],
+                "amountMultiplier": 1,
+                "templates": {
+                    "zmithr": {
+                        "animation": "mithril/zmithr.def"
+                    }
+                }
+            }
+        }
+    }
+}

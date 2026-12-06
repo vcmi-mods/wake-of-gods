@@ -202,7 +202,7 @@
     {
       "ability": [
         {
-          "type": "COMBAT_EVENT_TRIGGER",
+          "type": "BATTLE_EVENT_TRIGGER",
           "subtype": "wake-of-gods.commanders:commanderBlock",
           "val": 30,
           "stacking": "wogCommanderBlock"
@@ -216,7 +216,7 @@
     {
       "ability": [
         {
-          "type": "COMBAT_EVENT_TRIGGER",
+          "type": "BATTLE_EVENT_TRIGGER",
           "val": 30,
           "subtype": "core:fireShield",
           "stacking": "fireShield"
@@ -283,7 +283,7 @@
     {
       "ability": [
         {
-          "type": "COMBAT_EVENT_TRIGGER",
+          "type": "BATTLE_EVENT_TRIGGER",
           "val": 1,
           "subtype": "core:deathStare",
           "addInfo": {

@@ -1,6 +1,6 @@
 {
     "sorceressRangedSpellcaster": {
-        "implements": "combatEvent",
+        "implements": "battleEvent",
         "script": "combat/sorceressSpellcaster.lua",
         "patches": [],
         "priority": 0,

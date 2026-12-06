@@ -1,0 +1,919 @@
+{
+  "core:gnoll": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [0, 1, 1, 1, 1, 2, 2, 2, 2, 3]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [0, 0, 1, 1, 1, 1, 2, 2, 2, 2]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [0, 0, 0, 1, 1, 1, 1, 2, 2, 2]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 1, 1, 1, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "HATE",
+          "subtype": "centaur",
+          "icon": "bonuses/hate_gnollxcentaur.png"
+        },
+        "values": [20, 40, 60, 80, 100, 120, 140, 160, 180, 200]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "enchanted",
+          "addInfo": {
+            "spell": "mirth"
+          },
+          "icon": "bonuses/enchantedmirth.png",
+          "description": "Permanent Mirth on this stack"
+        },
+        "values": [0, 0, 0, 0, 1, 1, 1, 1, 2, 2]
+      }
+    ]
+  },
+  "core:gnollMarauder": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [0, 1, 1, 1, 1, 2, 2, 2, 2, 3]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [0, 0, 1, 1, 1, 1, 2, 2, 2, 2]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [0, 0, 0, 1, 1, 1, 1, 2, 2, 2]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 1, 1, 1, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "HATE",
+          "subtype": "centaurCaptain",
+          "icon": "bonuses/hate_gnollmarauderxcentaurcaptain.png"
+        },
+        "values": [20, 40, 60, 80, 100, 120, 140, 160, 180, 200]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "enchanted",
+          "addInfo": {
+            "spell": "mirth"
+          },
+          "icon": "bonuses/enchantedmirth.png",
+          "description": "Permanent Mirth on this stack"
+        },
+        "values": [0, 0, 0, 0, 1, 1, 1, 1, 2, 2]
+      }
+    ]
+  },
+  "core:lizardman": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [0, 1, 1, 2, 2, 2, 3, 3, 3, 4]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 1, 1, 2, 2, 3, 3, 3, 4, 4]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [0, 1, 1, 1, 2, 2, 2, 3, 3, 4]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [0, 0, 1, 1, 1, 2, 2, 3, 3, 3]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 1, 1, 1, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_AFTER_ATTACK",
+          "subtype": "poison",
+          "icon": "bonuses/poison.png",
+          "addInfo": [3, 1],
+          "description": "Poison after attack, % chance"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "ADDITIONAL_ATTACK",
+          "description": "Extra attacks per action"
+        },
+        "values": [0, 0, 0, 0, 0, 0, 1, 1, 1, 1]
+      }
+    ]
+  },
+  "core:lizardWarrior": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [0, 1, 1, 2, 2, 2, 3, 3, 3, 4]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 1, 1, 2, 2, 3, 3, 3, 4, 4]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [0, 1, 1, 1, 2, 2, 2, 3, 3, 4]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [0, 0, 1, 1, 1, 2, 2, 3, 3, 3]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 1, 1, 1, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_AFTER_ATTACK",
+          "subtype": "poison",
+          "icon": "bonuses/poison.png",
+          "addInfo": [3, 1],
+          "description": "Poison after attack, % chance"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "ADDITIONAL_ATTACK",
+          "description": "Extra attacks per action"
+        },
+        "values": [0, 0, 0, 0, 0, 0, 1, 1, 1, 1]
+      }
+    ]
+  },
+  "core:gorgon": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 1, 2, 3, 4, 5, 5, 6, 7, 8]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 2, 3, 3, 4, 5, 6, 6, 7, 8]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [1, 2, 2, 3, 4, 4, 5, 6, 7, 7]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [0, 1, 2, 3, 3, 4, 5, 6, 6, 7]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 1, 1, 1, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "ADDITIONAL_ATTACK",
+          "description": "Extra attacks per action"
+        },
+        "values": [0, 0, 0, 0, 0, 0, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "stackExperienceFear",
+          "description": "Fear (living enemies skip turns), % chance",
+          "icon": "icons/e_fear.png"
+        },
+        "values": [0, 0, 0, 0, 10, 10, 10, 10, 10, 10]
+      }
+    ]
+  },
+  "core:mightyGorgon": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 1, 2, 3, 4, 5, 5, 6, 7, 8]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 2, 3, 3, 4, 5, 6, 6, 7, 8]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [1, 2, 2, 3, 4, 4, 5, 6, 7, 7]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [0, 1, 2, 3, 3, 4, 5, 6, 6, 7]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 1, 1, 1, 1, 1, 1, 2]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "deathStare",
+          "addInfo": {
+            "situation": "melee"
+          },
+          "description": "Death Stare, % chance per creature",
+          "icon": "CPRSMALL.def:0:105"
+        },
+        "values": [13, 16, 19, 22, 25, 28, 31, 34, 37, 40]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "stackExperienceFear",
+          "description": "Fear (living enemies skip turns), % chance",
+          "icon": "icons/e_fear.png"
+        },
+        "values": [0, 0, 0, 0, 10, 10, 10, 10, 10, 10]
+      }
+    ]
+  },
+  "core:serpentFly": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [0, 1, 1, 2, 2, 3, 3, 4, 4, 5]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [0, 1, 1, 2, 2, 3, 3, 4, 4, 5]
+      },
+      {
+        "bonus": {
+          "type": "STACK_HEALTH"
+        },
+        "values": [1, 2, 4, 5, 7, 8, 10, 11, 13, 14]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 1, 2, 3, 3, 3, 3, 4]
+      },
+      {
+        "bonus": {
+          "type": "ADDITIONAL_RETALIATION",
+          "icon": "bonuses/e_retail_serpentfly.png"
+        },
+        "values": [0, 0, 0, 0, 1, 1, 2, 2, 3, 4]
+      },
+      {
+        "bonus": {
+          "type": "ATTACKS_ALL_ADJACENT"
+        },
+        "values": [false, false, false, false, false, false, true, true, true, true]
+      }
+    ]
+  },
+  "core:fireDragonFly": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [0, 1, 1, 2, 2, 3, 3, 4, 4, 5]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [0, 1, 1, 2, 2, 3, 3, 4, 4, 5]
+      },
+      {
+        "bonus": {
+          "type": "STACK_HEALTH"
+        },
+        "values": [1, 2, 4, 5, 7, 8, 10, 11, 13, 14]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 1, 2, 3, 3, 4, 4, 5]
+      },
+      {
+        "bonus": {
+          "type": "ADDITIONAL_RETALIATION",
+          "icon": "bonuses/e_retail_dragonfly.png"
+        },
+        "values": [0, 0, 0, 0, 1, 1, 2, 2, 3, 4]
+      },
+      {
+        "bonus": {
+          "type": "ATTACKS_ALL_ADJACENT"
+        },
+        "values": [false, false, false, false, false, false, true, true, true, true]
+      }
+    ]
+  },
+  "core:basilisk": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 2, 2, 3, 4, 5, 6, 6, 7, 8]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 2, 3, 3, 4, 4, 5, 6, 7, 8]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [0, 1, 1, 2, 2, 3, 3, 4, 4, 5]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [0, 0, 1, 2, 2, 3, 3, 4, 4, 4]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 1, 1, 1, 1, 1, 1, 1]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_AFTER_ATTACK",
+          "subtype": "stoneGaze",
+          "addInfo": [3, 2],
+          "description": "Petrification after attack, % chance",
+          "icon": "bonuses/turntostone0.png"
+        },
+        "values": [3, 6, 9, 12, 15, 18, 21, 24, 27, 30]
+      }
+    ]
+  },
+  "core:greaterBasilisk": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 2, 2, 3, 4, 5, 6, 6, 7, 8]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 2, 3, 3, 4, 4, 5, 6, 7, 8]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [0, 1, 1, 2, 2, 3, 3, 4, 4, 5]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [0, 0, 1, 2, 2, 3, 3, 4, 4, 4]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 1, 1, 1, 1, 1, 1, 2]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_AFTER_ATTACK",
+          "subtype": "stoneGaze",
+          "addInfo": [3, 2],
+          "description": "Petrification after attack, % chance",
+          "icon": "bonuses/turntostone0.png"
+        },
+        "values": [3, 6, 9, 12, 15, 18, 21, 24, 27, 30]
+      }
+    ]
+  },
+  "core:wyvern": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 2, 3, 4, 4, 5, 6, 7, 8, 9]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 8, 9]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [0, 1, 2, 3, 4, 5, 5, 6, 7, 8]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 1, 2, 3, 3, 4, 4, 5]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_AFTER_ATTACK",
+          "subtype": "poison",
+          "icon": "bonuses/poison.png",
+          "addInfo": [3, 2],
+          "description": "Poison after attack, % chance"
+        },
+        "values": [5, 10, 15, 20, 25, 35, 45, 55, 65, 75]
+      }
+    ]
+  },
+  "core:wyvernMonarch": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 2, 3, 4, 4, 5, 6, 7, 8, 9]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 8, 9]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [0, 1, 2, 3, 4, 5, 5, 6, 7, 8]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 1, 1, 2, 3, 4, 4, 5, 5, 6]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_AFTER_ATTACK",
+          "subtype": "poison",
+          "icon": "bonuses/poison.png",
+          "addInfo": [3, 2],
+          "description": "Poison after attack, % chance"
+        },
+        "values": [5, 10, 15, 20, 25, 35, 45, 55, 65, 75]
+      }
+    ]
+  },
+  "core:hydra": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 1, 2, 2, 3, 3, 4, 4, 4, 4]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 0, 0, 1, 2, 3, 3, 4, 4, 4]
+      },
+      {
+        "bonus": {
+          "type": "DEFENSIVE_STANCE",
+          "description": "Extra defense when defending",
+          "icon": "bonuses/e_defbon.png"
+        },
+        "values": [4, 8, 12, 16, 20, 24, 28, 32, 36, 40]
+      },
+      {
+        "bonus": {
+          "type": "ADDITIONAL_RETALIATION",
+          "icon": "bonuses/e_retail_hydra.png"
+        },
+        "values": [0, 0, 0, 0, 1, 1, 2, 2, 3, 4]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_IMMUNITY",
+          "subtype": "blind"
+        },
+        "values": [false, false, false, false, false, true, true, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "FEARFUL",
+          "valueType": "AT_MOST",
+          "val": 0,
+          "description": "Fearless",
+          "icon": "icons/e_fearl.png"
+        },
+        "values": [false, false, false, false, true, true, true, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "stackExperienceDeflect",
+          "addInfo": {
+            "mode": "chance",
+            "fixed": 50,
+            "messageSingular": "%s deflects part of the incoming attack!",
+            "messagePlural": "%s deflect part of the incoming attack!"
+          },
+          "description": "Deflect (50% damage reduction), % chance",
+          "icon": "icons/E_BLOCK.png"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "icon": "SpellInt.def:0:35",
+          "type": "NONE",
+          "stacking": "stackExperienceHostileSpellTier",
+          "description": "Hostile spell immunity up to listed level"
+        },
+        "values": [0, 0, 1, 1, 1, 1, 1, 1, 1, 1]
+      }
+    ]
+  },
+  "core:chaosHydra": {
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [1, 1, 2, 2, 3, 3, 4, 4, 4, 4]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [0, 1, 1, 2, 2, 3, 3, 4, 4, 5]
+      },
+      {
+        "bonus": {
+          "type": "DEFENSIVE_STANCE",
+          "description": "Extra defense when defending",
+          "icon": "bonuses/e_defbon.png"
+        },
+        "values": [4, 8, 12, 16, 20, 24, 28, 32, 36, 40]
+      },
+      {
+        "bonus": {
+          "type": "ADDITIONAL_RETALIATION",
+          "icon": "bonuses/e_retail1_hellhydra.png"
+        },
+        "values": [0, 0, 0, 0, 1, 1, 2, 2, 3, 4]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_IMMUNITY",
+          "subtype": "blind"
+        },
+        "values": [false, false, false, false, false, true, true, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "FEARFUL",
+          "valueType": "AT_MOST",
+          "val": 0,
+          "description": "Fearless",
+          "icon": "icons/e_fearl.png"
+        },
+        "values": [false, false, false, false, true, true, true, true, true, true]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "stackExperienceDeflect",
+          "addInfo": {
+            "mode": "chance",
+            "fixed": 50,
+            "messageSingular": "%s deflects part of the incoming attack!",
+            "messagePlural": "%s deflect part of the incoming attack!"
+          },
+          "description": "Deflect (50% damage reduction), % chance",
+          "icon": "icons/E_BLOCK.png"
+        },
+        "values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "bonus": {
+          "icon": "SpellInt.def:0:35",
+          "type": "NONE",
+          "stacking": "stackExperienceHostileSpellTier",
+          "description": "Hostile spell immunity up to listed level"
+        },
+        "values": [0, 0, 1, 1, 1, 1, 1, 1, 1, 1]
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Enhanced War Machines I",
+  "description": "WoG Script 54 port for VCMI 1.8. Release candidate; standard BattleAI tested, MMAI and full GUI unverified.",
+  "version": "0.4.0",
+  "author": "WoG port project",
+  "modType": "Mechanics",
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "creatures": [
+    "config/ballista.json",
+    "config/ammoCart.json"
+  ],
+  "skills": [
+    "config/artillery.json"
+  ],
+  "scripts": [
+    "config/scripts.json",
+    "config/ammoCartScripts.json"
+  ],
+  "translations": [
+    "translations/english.json",
+    "config/translations/wikiEnglish.json"
+  ],
+  "polish": {
+    "name": "Enhanced War Machines I",
+    "description": "Port skryptu 54 WoG dla VCMI 1.8. Kandydat do wydania; BattleAI przetestowane, MMAI i pełne GUI niezweryfikowane.",
+    "translations": [
+      "translations/polish.json"
+    ]
+  },
+  "factions": [
+    "config/townUpgrades.json",
+    "config/ammoCartUpgrades.json"
+  ],
+  "artifacts": [
+    "config/ballistaArtifacts.json",
+    "config/ammoCartArtifacts.json"
+  ]
+}

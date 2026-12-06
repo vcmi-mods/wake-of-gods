@@ -1,0 +1,254 @@
+{
+  "ringPowerOfVioxSpell": {
+    "name": "Power of Viox",
+    "type": "adventure",
+    "targetType": "NO_TARGET",
+    "school": {},
+    "level": 1,
+    "power": 0,
+    "defaultGainChance": 0,
+    "gainChance": {},
+    "flags": {
+      "indifferent": true,
+      "special": true
+    },
+    "levels": {
+      "none": {
+        "range": "X",
+        "description": "Your Faerie Dragons gain +5 Attack, +5 Defense and +15 Damage.",
+        "cost": 0,
+        "power": 0,
+        "adventureEffect": {
+          "type": "generic",
+          "bonuses": {
+            "attack": {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "val": 5,
+              "duration": "PERMANENT",
+              "valueType": "ADDITIVE_VALUE",
+              "stacking": "wogMaps:ringPowerOfViox",
+              "limiters": [
+                {
+                  "type": "CREATURE_TYPE_LIMITER",
+                  "creature": "core:fairieDragon",
+                  "includeUpgrades": false
+                }
+              ],
+              "description": "Power of Viox"
+            },
+            "defence": {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "val": 5,
+              "duration": "PERMANENT",
+              "valueType": "ADDITIVE_VALUE",
+              "stacking": "wogMaps:ringPowerOfViox",
+              "limiters": [
+                {
+                  "type": "CREATURE_TYPE_LIMITER",
+                  "creature": "core:fairieDragon",
+                  "includeUpgrades": false
+                }
+              ],
+              "description": "Power of Viox"
+            },
+            "damage": {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageBoth",
+              "val": 15,
+              "duration": "PERMANENT",
+              "valueType": "ADDITIVE_VALUE",
+              "stacking": "wogMaps:ringPowerOfViox",
+              "limiters": [
+                {
+                  "type": "CREATURE_TYPE_LIMITER",
+                  "creature": "core:fairieDragon",
+                  "includeUpgrades": false
+                }
+              ],
+              "description": "Power of Viox"
+            }
+          }
+        }
+      },
+      "basic": {
+        "range": "X",
+        "description": "Your Faerie Dragons gain +5 Attack, +5 Defense and +15 Damage.",
+        "cost": 0,
+        "power": 0,
+        "adventureEffect": {
+          "type": "generic",
+          "bonuses": {
+            "attack": {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "val": 5,
+              "duration": "PERMANENT",
+              "valueType": "ADDITIVE_VALUE",
+              "stacking": "wogMaps:ringPowerOfViox",
+              "limiters": [
+                {
+                  "type": "CREATURE_TYPE_LIMITER",
+                  "creature": "core:fairieDragon",
+                  "includeUpgrades": false
+                }
+              ],
+              "description": "Power of Viox"
+            },
+            "defence": {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "val": 5,
+              "duration": "PERMANENT",
+              "valueType": "ADDITIVE_VALUE",
+              "stacking": "wogMaps:ringPowerOfViox",
+              "limiters": [
+                {
+                  "type": "CREATURE_TYPE_LIMITER",
+                  "creature": "core:fairieDragon",
+                  "includeUpgrades": false
+                }
+              ],
+              "description": "Power of Viox"
+            },
+            "damage": {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageBoth",
+              "val": 15,
+              "duration": "PERMANENT",
+              "valueType": "ADDITIVE_VALUE",
+              "stacking": "wogMaps:ringPowerOfViox",
+              "limiters": [
+                {
+                  "type": "CREATURE_TYPE_LIMITER",
+                  "creature": "core:fairieDragon",
+                  "includeUpgrades": false
+                }
+              ],
+              "description": "Power of Viox"
+            }
+          }
+        }
+      },
+      "advanced": {
+        "range": "X",
+        "description": "Your Faerie Dragons gain +5 Attack, +5 Defense and +15 Damage.",
+        "cost": 0,
+        "power": 0,
+        "adventureEffect": {
+          "type": "generic",
+          "bonuses": {
+            "attack": {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "val": 5,
+              "duration": "PERMANENT",
+              "valueType": "ADDITIVE_VALUE",
+              "stacking": "wogMaps:ringPowerOfViox",
+              "limiters": [
+                {
+                  "type": "CREATURE_TYPE_LIMITER",
+                  "creature": "core:fairieDragon",
+                  "includeUpgrades": false
+                }
+              ],
+              "description": "Power of Viox"
+            },
+            "defence": {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "val": 5,
+              "duration": "PERMANENT",
+              "valueType": "ADDITIVE_VALUE",
+              "stacking": "wogMaps:ringPowerOfViox",
+              "limiters": [
+                {
+                  "type": "CREATURE_TYPE_LIMITER",
+                  "creature": "core:fairieDragon",
+                  "includeUpgrades": false
+                }
+              ],
+              "description": "Power of Viox"
+            },
+            "damage": {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageBoth",
+              "val": 15,
+              "duration": "PERMANENT",
+              "valueType": "ADDITIVE_VALUE",
+              "stacking": "wogMaps:ringPowerOfViox",
+              "limiters": [
+                {
+                  "type": "CREATURE_TYPE_LIMITER",
+                  "creature": "core:fairieDragon",
+                  "includeUpgrades": false
+                }
+              ],
+              "description": "Power of Viox"
+            }
+          }
+        }
+      },
+      "expert": {
+        "range": "X",
+        "description": "Your Faerie Dragons gain +5 Attack, +5 Defense and +15 Damage.",
+        "cost": 0,
+        "power": 0,
+        "adventureEffect": {
+          "type": "generic",
+          "bonuses": {
+            "attack": {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "val": 5,
+              "duration": "PERMANENT",
+              "valueType": "ADDITIVE_VALUE",
+              "stacking": "wogMaps:ringPowerOfViox",
+              "limiters": [
+                {
+                  "type": "CREATURE_TYPE_LIMITER",
+                  "creature": "core:fairieDragon",
+                  "includeUpgrades": false
+                }
+              ],
+              "description": "Power of Viox"
+            },
+            "defence": {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "val": 5,
+              "duration": "PERMANENT",
+              "valueType": "ADDITIVE_VALUE",
+              "stacking": "wogMaps:ringPowerOfViox",
+              "limiters": [
+                {
+                  "type": "CREATURE_TYPE_LIMITER",
+                  "creature": "core:fairieDragon",
+                  "includeUpgrades": false
+                }
+              ],
+              "description": "Power of Viox"
+            },
+            "damage": {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageBoth",
+              "val": 15,
+              "duration": "PERMANENT",
+              "valueType": "ADDITIVE_VALUE",
+              "stacking": "wogMaps:ringPowerOfViox",
+              "limiters": [
+                {
+                  "type": "CREATURE_TYPE_LIMITER",
+                  "creature": "core:fairieDragon",
+                  "includeUpgrades": false
+                }
+              ],
+              "description": "Power of Viox"
+            }
+          }
+        }
+      }
+    }
+  }
+}

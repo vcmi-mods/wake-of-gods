@@ -1,0 +1,18 @@
+{
+    "name": "An’s Expansion War Machine 2 Ammo Cart",
+    "description": "Optional Ammo Cart compatibility patch.",
+    "version": "1.0.0",
+    "author": "WoG port project",
+    "modType": "Compatibility",
+    "depends": [
+        "wake-of-gods.mapobjects.enhanced-war-machines-i.ancart",
+        "an-expansion.war-machine.war-machine-2"
+    ],
+    "creatures": [
+        "config/creatures.json"
+    ],
+    "polish": {
+        "name": "Wóz – An’s Expansion War Machine 2",
+        "description": "Opcjonalny moduł zgodności wozu z amunicją."
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "name": "HotA Creatures Compatibility",
+    "description": "Preserves HotA creature cost and hero-attack damage scaling for Ballista levels 2–5. Does not change WoG upgrade fees.",
+    "version": "1.0.0",
+    "modType": "Compatibility",
+    "depends": [
+        "hota.gamebalance.creatures"
+    ],
+    "creatures": [
+        "config/compatibility.json"
+    ],
+    "polish": {
+        "name": "Zgodność z HotA – jednostki",
+        "description": "Zachowuje cenę balisty i skalowanie obrażeń od Ataku bohatera na poziomach 2–5. Nie zmienia cen ulepszeń WoG."
+    },
+    "author": "WoG port project"
+}

@@ -538,29 +538,6 @@
 			]
 		}
 	},
-	"wgfCherryTrees" : {
-		"biome" : {
-			"terrain" : [
-				"snow",
-				"grass"
-			],
-			"objectType" : "tree"
-		},
-		"templates" : [
-			"WFcher01",
-			"WFcher02",
-			"WFcher03",
-			"WFcher04",
-			"WFcher05",
-			"WFcher06",
-			"WFcher07",
-			"WFcher08",
-			"WFcher09",
-			"WFcher10",
-			"WFcher11",
-			"WFcher12"
-		]
-	},
 	"wgfAcaciaTrees" : {
 		"biome" : {
 			"terrain" : [
@@ -585,29 +562,6 @@
 			"avlaca13",
 			"avlaca14",
 			"avlaca15"
-		]
-	},
-	"wgfCherryTreesWhiteGreen" : {
-		"biome" : {
-			"terrain" : [
-				"snow",
-				"grass"
-			],
-			"objectType" : "tree"
-		},
-		"templates" : [
-			"WFchew01",
-			"WFchew02",
-			"WFchew03",
-			"WFchew04",
-			"WFchew05",
-			"WFchew06",
-			"WFchew07",
-			"WFchew08",
-			"WFchew09",
-			"WFchew10",
-			"WFchew11",
-			"WFchew12"
 		]
 	},
 	"wgfWillowTrees" : {
@@ -1360,7 +1314,6 @@
 			"objectType" : "lake"
 		},
 		"templates" : [
-			"zdec0013",
 			"Zdec0016",
 			"Zdec0017"
 		]

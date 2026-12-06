@@ -35,7 +35,7 @@
                 "subtype": "fire"
             },
             "fireShield": {
-                "type": "COMBAT_EVENT_TRIGGER",
+                "type": "BATTLE_EVENT_TRIGGER",
                 "subtype": "fireShield",
                 "val": 30
             },
@@ -44,7 +44,7 @@
                 "val": 100
             },
             "hellSteedFireWall": {
-                "type": "COMBAT_EVENT_TRIGGER",
+                "type": "BATTLE_EVENT_TRIGGER",
                 "subtype": "hellSteedFireWall",
                 "addInfo": {
                     "messageSingular": "%s casts Fire Wall.",

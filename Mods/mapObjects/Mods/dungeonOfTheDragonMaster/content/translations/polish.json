@@ -1,0 +1,6 @@
+{
+  "mapObject.core.dragonUtopia.dragonUtopia.name": "Loch Smoczego Mistrza",
+  "wake-of-gods.mapobjects.dungeonofthedragonmaster.guarded": "{Loch Smoczego Mistrza}\n\nPrzed wiekami to miejsce zwano {Smoczą} {Utopią}.\n\nPotężny czarodziej imieniem {Nikodemus} zgładził smoki strzegące skarbów i w tej warowni złożył własne bogactwa. Na strażników wybrał smoki jeszcze potężniejsze niż poprzednie...\n\nCzy rzucisz wyzwanie strażnikom Nikodemusa?",
+  "wake-of-gods.mapobjects.dungeonofthedragonmaster.choice": "Po pokonaniu smoków Nikodemusa odkrywasz jego skarby! W małej skrzyni znajdujesz jeszcze trzy artefakty.\n\nNa stole z kości słoniowej ustawionym na końcu głównej sali odkrywasz {Prastarą} {Księgę} {Wiedzy} Nikodemusa!\n\nCzy sprzedasz ją za złoto (lewa ikona), czy przeczytasz, by zyskać doświadczenie (prawa ikona)? W obu przypadkach zachowasz artefakty.",
+  "wake-of-gods.mapobjects.dungeonofthedragonmaster.visited": "Smoki poległy, a po skarbach Nikodemusa nie ma już śladu."
+}

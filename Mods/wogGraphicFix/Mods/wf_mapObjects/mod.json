@@ -6,14 +6,18 @@
 	"modType" : "Graphical",
 	"version" : "1.2.3",
 	"depends" : [
-		"wake-of-gods.mapobjects"
+		"wake-of-gods.mapobjects",
+		"wake-of-gods.mapobjects.mirrorofthehomeway"
 	],
 	"softDepends" : [
-		"wake-of-gods.animatedobjects",
-		"wake-of-gods.animatedtrees",
+		"wake-of-gods.woggraphicfix.wf_animatedobjects",
+		"wake-of-gods.woggraphicfix.wf_animatedtrees",
 		"wake-of-gods.creaturebanks",
 		"wake-of-gods.mapdecorations",
 		"wake-of-gods.messengersandemissaries",
+		"wake-of-gods.woggraphicfix.wf_heroes3datapatch",
+		"wake-of-gods.animatedobjects",
+		"wake-of-gods.animatedtrees",
 		"wake-of-gods.heroes3datapatch",
 		"wake-of-gods.heroes3datapatch.heroes3datapatchera"
 	],
@@ -39,7 +43,6 @@
 		"config/wgfAcaciaTrees",
 		"config/wgfBones",
 		"config/wgfCanyons",
-		"config/wgfCherryTrees",
 		"config/wgfCorpses",
 		"config/wgfDeadVegetation",
 		"config/wgfDecorativeObjects",

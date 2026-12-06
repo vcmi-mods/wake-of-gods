@@ -27,7 +27,7 @@
         "hasDoubleWeek": false,
         "abilities": {
             "lycanthropy": {
-                "type": "COMBAT_EVENT_TRIGGER",
+                "type": "BATTLE_EVENT_TRIGGER",
                 "subtype": "werewolfLycanthropy",
                 "val": 20,
                 "addInfo": {

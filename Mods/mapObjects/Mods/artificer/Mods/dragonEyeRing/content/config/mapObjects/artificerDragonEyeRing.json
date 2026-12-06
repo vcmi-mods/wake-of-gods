@@ -1,0 +1,138 @@
+{
+    "wake-of-gods.mapobjects.artificer:artificer": {
+        "types": {
+            "artificer": {
+                "rewards": {
+                    "append": {
+                        "takenArtifacts": [
+                            "quietEyeOfTheDragon",
+                            "stillEyeOfTheDragon"
+                        ],
+                        "artifacts": [
+                            "dragonEyeRing"
+                        ],
+                        "resources": {
+                            "gold": -5000,
+                            "mithril": -5
+                        },
+                        "movePoints": -100,
+                        "limiter": {
+                            "allOf": [
+                                {
+                                    "artifacts": [
+                                        "quietEyeOfTheDragon"
+                                    ]
+                                },
+                                {
+                                    "artifacts": [
+                                        "stillEyeOfTheDragon"
+                                    ]
+                                }
+                            ],
+                            "resources": {
+                                "gold": 5000,
+                                "mithril": 5
+                            },
+                            "movePoints": 100
+                        },
+                        "message": "{Artificer}\n\nThis is my offer:\n\nFor {5,000 gold and 5 Mithril} I can make from your\nQuiet Eye of the Dragon and Still Eye of the Dragon\nan absolutely new\n%s.\n\nDo you agree to this?"
+                    }
+                },
+                "onEmpty": {
+                    "appendItems": [
+                        {
+                            "limiter": {
+                                "allOf": [
+                                    {
+                                        "artifacts": [
+                                            "quietEyeOfTheDragon"
+                                        ]
+                                    },
+                                    {
+                                        "artifacts": [
+                                            "stillEyeOfTheDragon"
+                                        ]
+                                    }
+                                ],
+                                "movePoints": 100,
+                                "noneOf": [
+                                    {
+                                        "resources": {
+                                            "gold": 5000
+                                        }
+                                    },
+                                    {
+                                        "resources": {
+                                            "mithril": 5
+                                        }
+                                    }
+                                ]
+                            },
+                            "message": "{Artificer}\n\nI need 5,000 gold and 5 Mithril for my work.\nCome back when you have enough!"
+                        },
+                        {
+                            "limiter": {
+                                "allOf": [
+                                    {
+                                        "artifacts": [
+                                            "quietEyeOfTheDragon"
+                                        ]
+                                    },
+                                    {
+                                        "artifacts": [
+                                            "stillEyeOfTheDragon"
+                                        ]
+                                    },
+                                    {
+                                        "resources": {
+                                            "gold": 5000
+                                        }
+                                    }
+                                ],
+                                "movePoints": 100,
+                                "noneOf": [
+                                    {
+                                        "resources": {
+                                            "mithril": 5
+                                        }
+                                    }
+                                ]
+                            },
+                            "message": "{Artificer}\n\nI need 5 Mithril for my work.\nCome back when you have enough!"
+                        },
+                        {
+                            "limiter": {
+                                "allOf": [
+                                    {
+                                        "artifacts": [
+                                            "quietEyeOfTheDragon"
+                                        ]
+                                    },
+                                    {
+                                        "artifacts": [
+                                            "stillEyeOfTheDragon"
+                                        ]
+                                    },
+                                    {
+                                        "resources": {
+                                            "mithril": 5
+                                        }
+                                    }
+                                ],
+                                "movePoints": 100,
+                                "noneOf": [
+                                    {
+                                        "resources": {
+                                            "gold": 5000
+                                        }
+                                    }
+                                ]
+                            },
+                            "message": "{Artificer}\n\nI need 5,000 gold for my work.\nCome back when you have enough!"
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

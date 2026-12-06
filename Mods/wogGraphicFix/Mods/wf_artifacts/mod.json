@@ -10,7 +10,7 @@
 		"wake-of-gods.commanders",
 		"wake-of-gods.level8units",
 		"wake-of-gods.stackartifacts",
-		"wake-of-gods.warmachinesonmap"
+		"wake-of-gods.mapobjects.warmachinesonmap"
 	],
 	"chinese" : {
 		"name" : "宝物补丁",

@@ -49,7 +49,7 @@
                 "subtype": "deathCloud"
             },
             "physicalDodge": {
-                "type": "COMBAT_EVENT_TRIGGER",
+                "type": "BATTLE_EVENT_TRIGGER",
                 "subtype": "physicalDodge",
                 "val": 20,
                 "addInfo": {

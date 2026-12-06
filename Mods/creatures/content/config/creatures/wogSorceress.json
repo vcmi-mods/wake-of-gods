@@ -31,7 +31,7 @@
                 "type": "SHOOTER"
             },
             "rangedSpellCaster": {
-                "type": "COMBAT_EVENT_TRIGGER",
+                "type": "BATTLE_EVENT_TRIGGER",
                 "subtype": "sorceressRangedSpellcaster",
                 "addInfo": {
                     "messageSingular": "%s casts a spell!",

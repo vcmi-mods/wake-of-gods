@@ -38,7 +38,7 @@
                 "description": "{Additional attacks}\nUnit can attack an additional one time but only ranged"
             },
             "spellMirth": {
-                "type": "COMBAT_EVENT_TRIGGER",
+                "type": "BATTLE_EVENT_TRIGGER",
                 "subtype": "enchanted",
                 "addInfo": {
                     "spell": "mirth"

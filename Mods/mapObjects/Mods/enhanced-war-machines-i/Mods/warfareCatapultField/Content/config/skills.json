@@ -1,0 +1,35 @@
+{
+    "an-expansion.skills.warfare:warfare": {
+        "base": {
+            "effects": {
+                "ewmFieldSpawn": {
+                    "type": "BATTLE_EVENT_TRIGGER",
+                    "subtype": "wake-of-gods.mapobjects.enhanced-war-machines-i.catapultfield:fieldSpawn",
+                    "valueType": "AT_LEAST",
+                    "hidden": true
+                }
+            }
+        },
+        "basic": {
+            "effects": {
+                "ewmFieldSpawn": {
+                    "val": 1
+                }
+            }
+        },
+        "advanced": {
+            "effects": {
+                "ewmFieldSpawn": {
+                    "val": 2
+                }
+            }
+        },
+        "expert": {
+            "effects": {
+                "ewmFieldSpawn": {
+                    "val": 3
+                }
+            }
+        }
+    }
+}

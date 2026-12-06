@@ -22,7 +22,7 @@ function Script:apply(mechanics, server, target)
     Base.apply(self, mechanics, server, target)
     local caster = commanderCaster(mechanics)
     if not caster or not caster:isAlive() then return end
-    if not caster:hasBonuses({type = "COMBAT_EVENT_TRIGGER", subtype = "core:deathStare"}) then return end
+    if not caster:hasBonuses({type = "BATTLE_EVENT_TRIGGER", subtype = "core:deathStare"}) then return end
     for _, dest in ipairs(target) do
         if dest.unit and dest.unit:isAlive() then
             -- The next physical attack packet removes UNTIL_ATTACK before

@@ -1,0 +1,18 @@
+{
+    "name": "HotA Bulwark First Aid Tent",
+    "description": "First Aid Tent compatibility patch.",
+    "version": "1.0.0",
+    "author": "WoG port project",
+    "modType": "Compatibility",
+    "depends": [
+        "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent",
+        "hota.bulwark"
+    ],
+    "factions": [
+        "config/factions.json"
+    ],
+    "polish": {
+        "name": "Namiot – Bulwark HotA",
+        "description": "Moduł zgodności namiotu medyka."
+    }
+}

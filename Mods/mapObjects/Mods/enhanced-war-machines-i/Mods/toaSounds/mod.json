@@ -1,0 +1,17 @@
+{
+    "name": "Ashan Sounds – Ballista Compatibility",
+    "description": "Ashan Sounds – Ballista Compatibility for Ballista levels 1–5.",
+    "version": "1.0.0",
+    "author": "WoG port project",
+    "modType": "Compatibility",
+    "depends": [
+        "tears-of-ashan.toa-ashan-sounds"
+    ],
+    "creatures": [
+        "config/compatibility.json"
+    ],
+    "polish": {
+        "name": "Zgodność z Ashan Sounds – Balista",
+        "description": "Zgodność z Ashan Sounds – Balista – balisty poziomów 1–5."
+    }
+}

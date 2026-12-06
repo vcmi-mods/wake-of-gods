@@ -1,6 +1,6 @@
 {
   "commanderBlock": {
-    "implements": "combatEvent",
+    "implements": "battleEvent",
     "script": "combat/commanderBlock",
     "priority": 500,
     "patches": [],

@@ -1,0 +1,21 @@
+{
+  "name": "Heroes-o-pedia compatibility",
+  "description": "Updates the Berserker Fly encyclopedia entry.",
+  "version": "1.0.0",
+  "modType": "Compatibility",
+  "depends": [
+    "heroes-o-pedia"
+  ],
+  "creatures": [
+    "config/description.json"
+  ],
+  "translations": [
+    "translation/english.json"
+  ],
+  "polish": {
+    "translations": [
+      "translation/polish.json"
+    ]
+  },
+  "author": "Berserker Flies VCMI port"
+}

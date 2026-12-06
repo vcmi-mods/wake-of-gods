@@ -8,8 +8,11 @@
 	"objects" : [
 		"config/wgfDwellings"
 	],
+	"depends" : [
+		"wake-of-gods.creatures"
+	],
 	"softDepends" : [
-		"wake-of-gods.creatures",
+		"wake-of-gods.woggraphicfix.wf_heroes3datapatch",
 		"wake-of-gods.heroes3datapatch",
 		"wake-of-gods.heroes3datapatch.heroes3datapatchera"
 	],

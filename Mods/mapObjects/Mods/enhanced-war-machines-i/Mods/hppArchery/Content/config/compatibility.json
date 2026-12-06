@@ -1,0 +1,263 @@
+{
+    "core:archery": {
+        "basic": {
+            "effects": {
+                "machineMain_basic_ballista_art1plus": {
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "core:ballista",
+                            "includeUpgrades": true
+                        },
+                        {
+                            "type": "HAS_ANOTHER_BONUS_LIMITER",
+                            "bonusType": "MAGIC_SCHOOL_SKILL",
+                            "bonusSubtype": "spellSchool.air",
+                            "bonusMinValue": 1
+                        }
+                    ]
+                },
+                "machineShots_basic_ballista_art1plus": {
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "core:ballista",
+                            "includeUpgrades": true
+                        },
+                        {
+                            "type": "HAS_ANOTHER_BONUS_LIMITER",
+                            "bonusType": "MAGIC_SCHOOL_SKILL",
+                            "bonusSubtype": "spellSchool.air",
+                            "bonusMinValue": 1
+                        }
+                    ]
+                }
+            }
+        },
+        "advanced": {
+            "effects": {
+                "machineMain_basic_ballista_art1to1": {
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "core:ballista",
+                            "includeUpgrades": true
+                        },
+                        {
+                            "type": "HAS_ANOTHER_BONUS_LIMITER",
+                            "bonusType": "MAGIC_SCHOOL_SKILL",
+                            "bonusSubtype": "spellSchool.air",
+                            "bonusMinValue": 1,
+                            "bonusMaxValue": 1
+                        }
+                    ]
+                },
+                "machineShots_basic_ballista_art1to1": {
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "core:ballista",
+                            "includeUpgrades": true
+                        },
+                        {
+                            "type": "HAS_ANOTHER_BONUS_LIMITER",
+                            "bonusType": "MAGIC_SCHOOL_SKILL",
+                            "bonusSubtype": "spellSchool.air",
+                            "bonusMinValue": 1,
+                            "bonusMaxValue": 1
+                        }
+                    ]
+                },
+                "machineMain_advanced_ballista_art2plus": {
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "core:ballista",
+                            "includeUpgrades": true
+                        },
+                        {
+                            "type": "HAS_ANOTHER_BONUS_LIMITER",
+                            "bonusType": "MAGIC_SCHOOL_SKILL",
+                            "bonusSubtype": "spellSchool.air",
+                            "bonusMinValue": 2
+                        }
+                    ]
+                },
+                "machineShots_advanced_ballista_art2plus": {
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "core:ballista",
+                            "includeUpgrades": true
+                        },
+                        {
+                            "type": "HAS_ANOTHER_BONUS_LIMITER",
+                            "bonusType": "MAGIC_SCHOOL_SKILL",
+                            "bonusSubtype": "spellSchool.air",
+                            "bonusMinValue": 2
+                        }
+                    ]
+                },
+                "machineRange_advanced_ballista_art2plus": {
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "core:ballista",
+                            "includeUpgrades": true
+                        },
+                        {
+                            "type": "HAS_ANOTHER_BONUS_LIMITER",
+                            "bonusType": "MAGIC_SCHOOL_SKILL",
+                            "bonusSubtype": "spellSchool.air",
+                            "bonusMinValue": 2
+                        }
+                    ]
+                }
+            }
+        },
+        "expert": {
+            "effects": {
+                "machineMain_basic_ballista_art1to1": {
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "core:ballista",
+                            "includeUpgrades": true
+                        },
+                        {
+                            "type": "HAS_ANOTHER_BONUS_LIMITER",
+                            "bonusType": "MAGIC_SCHOOL_SKILL",
+                            "bonusSubtype": "spellSchool.air",
+                            "bonusMinValue": 1,
+                            "bonusMaxValue": 1
+                        }
+                    ]
+                },
+                "machineShots_basic_ballista_art1to1": {
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "core:ballista",
+                            "includeUpgrades": true
+                        },
+                        {
+                            "type": "HAS_ANOTHER_BONUS_LIMITER",
+                            "bonusType": "MAGIC_SCHOOL_SKILL",
+                            "bonusSubtype": "spellSchool.air",
+                            "bonusMinValue": 1,
+                            "bonusMaxValue": 1
+                        }
+                    ]
+                },
+                "machineMain_advanced_ballista_art2to2": {
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "core:ballista",
+                            "includeUpgrades": true
+                        },
+                        {
+                            "type": "HAS_ANOTHER_BONUS_LIMITER",
+                            "bonusType": "MAGIC_SCHOOL_SKILL",
+                            "bonusSubtype": "spellSchool.air",
+                            "bonusMinValue": 2,
+                            "bonusMaxValue": 2
+                        }
+                    ]
+                },
+                "machineShots_advanced_ballista_art2to2": {
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "core:ballista",
+                            "includeUpgrades": true
+                        },
+                        {
+                            "type": "HAS_ANOTHER_BONUS_LIMITER",
+                            "bonusType": "MAGIC_SCHOOL_SKILL",
+                            "bonusSubtype": "spellSchool.air",
+                            "bonusMinValue": 2,
+                            "bonusMaxValue": 2
+                        }
+                    ]
+                },
+                "machineRange_advanced_ballista_art2to2": {
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "core:ballista",
+                            "includeUpgrades": true
+                        },
+                        {
+                            "type": "HAS_ANOTHER_BONUS_LIMITER",
+                            "bonusType": "MAGIC_SCHOOL_SKILL",
+                            "bonusSubtype": "spellSchool.air",
+                            "bonusMinValue": 2,
+                            "bonusMaxValue": 2
+                        }
+                    ]
+                },
+                "machineMain_expert_ballista_art3plus": {
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "core:ballista",
+                            "includeUpgrades": true
+                        },
+                        {
+                            "type": "HAS_ANOTHER_BONUS_LIMITER",
+                            "bonusType": "MAGIC_SCHOOL_SKILL",
+                            "bonusSubtype": "spellSchool.air",
+                            "bonusMinValue": 3
+                        }
+                    ]
+                },
+                "machineShots_expert_ballista_art3plus": {
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "core:ballista",
+                            "includeUpgrades": true
+                        },
+                        {
+                            "type": "HAS_ANOTHER_BONUS_LIMITER",
+                            "bonusType": "MAGIC_SCHOOL_SKILL",
+                            "bonusSubtype": "spellSchool.air",
+                            "bonusMinValue": 3
+                        }
+                    ]
+                },
+                "machineRange_expert_ballista_art3plus": {
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "core:ballista",
+                            "includeUpgrades": true
+                        },
+                        {
+                            "type": "HAS_ANOTHER_BONUS_LIMITER",
+                            "bonusType": "MAGIC_SCHOOL_SKILL",
+                            "bonusSubtype": "spellSchool.air",
+                            "bonusMinValue": 3
+                        }
+                    ]
+                },
+                "machineForgetfulness_expert_ballista_art3plus": {
+                    "limiters": [
+                        {
+                            "type": "CREATURE_TYPE_LIMITER",
+                            "creature": "core:ballista",
+                            "includeUpgrades": true
+                        },
+                        {
+                            "type": "HAS_ANOTHER_BONUS_LIMITER",
+                            "bonusType": "MAGIC_SCHOOL_SKILL",
+                            "bonusSubtype": "spellSchool.air",
+                            "bonusMinValue": 3
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

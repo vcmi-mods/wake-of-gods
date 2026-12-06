@@ -1,0 +1,35 @@
+{
+	"name" : "Stack Experience Icons",
+	"description" : "This mod adds new numbered stack experience icons",
+	"modType" : "Mechanics",
+	"author" : "Aphra",
+	"contact" : "http://forum.vcmi.eu/index.php",
+	"version" : "1.1",
+	"depends" : [
+		"vcmi"
+	],
+	"chinese" : {
+		"name" : "生物经验图标",
+		"description" : "这个模组添加新的带数字的生物经验图标。"
+	},
+	"czech" : {
+		"name" : "Ikony zkušeností jednotek",
+		"description" : "Tato modifikace přidává nové číselné ikony zkušeností jednotek."
+	},
+	"polish" : {
+		"name" : "Ikony doświadczenia jednostek",
+		"description" : "Ten moduł dodaje nowe, numerowane ikony doświadczenia jednostek."
+	},
+	"russian" : {
+		"name" : "Значки опыта стека",
+		"description" : "Добавлены новые нумерованные индикаторы уровня стека"
+	},
+	"ukrainian" : {
+		"name" : "Іконки досвіду загонів",
+		"description" : "Цей мод додає нові пронумеровані іконки досвіду загонів."
+	},
+	"vietnamese" : {
+		"name" : "Biểu tượng kinh nghiệm đạo quân",
+		"description" : "Mod này thêm các biểu tượng kinh nghiệm đạo quân mới có đánh số"
+	}
+}

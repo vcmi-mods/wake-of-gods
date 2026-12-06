@@ -1,0 +1,20 @@
+{
+  "wake-of-gods.level8units:diamondDragon": {
+    "stackExperience": {
+      "modify@7": {
+        "bonus": {
+          "icon": "bonuses/hatediamondxblood.png"
+        }
+      }
+    }
+  },
+  "wake-of-gods.level8units:sacredPhoenix": {
+    "stackExperience": {
+      "modify@6": {
+        "bonus": {
+          "icon": "bonuses/e_retail1_sacredphoenix.png"
+        }
+      }
+    }
+  }
+}

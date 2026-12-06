@@ -1,0 +1,90 @@
+{
+	"core:creatureBank": {
+		"types": {
+			"martialSpiritPalace": {
+				"name": "Palace of Martial Spirit",
+				"templates": {
+					"small": {
+						"animation": "creatureBanks/WGgod1.def",
+						"visitableFrom": [
+							"---",
+							"-+-",
+							"-+-"
+						],
+						"mask": [
+							"VVVVVV",
+							"VVBBVV",
+							"VBBBBB",
+							"BBBABB",
+							"VBB0BV",
+							"000000"
+						]
+					}
+				}
+			},
+			"pacificationCitadel": {
+				"name": "Citadel of Pacification",
+				"templates": {
+					"small": {
+						"animation": "creatureBanks/WGgod2.def",
+						"visitableFrom": [
+							"---",
+							"-+-",
+							"-+-"
+						],
+						"mask": [
+							"VVVVVV",
+							"VVBBVV",
+							"VBBBBB",
+							"BBBABB",
+							"VBB0BV",
+							"000000"
+						]
+					}
+				}
+			},
+			"magiciansMonastery": {
+				"name": "Monastery of Magicians",
+				"templates": {
+					"small": {
+						"animation": "creatureBanks/WGgod3.def",
+						"visitableFrom": [
+							"---",
+							"-+-",
+							"-+-"
+						],
+						"mask": [
+							"VVVVVV",
+							"VVBBVV",
+							"VBBBBB",
+							"BBBABB",
+							"VBB0BV",
+							"000000"
+						]
+					}
+				}
+			},
+			"legendsLibrary": {
+				"name": "Library of Legends",
+				"templates": {
+					"small": {
+						"animation": "creatureBanks/WGgod4.def",
+						"visitableFrom": [
+							"---",
+							"-+-",
+							"-+-"
+						],
+						"mask": [
+							"VVVVVV",
+							"VVBBVV",
+							"VBBBBB",
+							"BBBABB",
+							"VBB0BV",
+							"000000"
+						]
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,6 +1,6 @@
 {
     "physicalDodge": {
-        "implements": "combatEvent",
+        "implements": "battleEvent",
         "stringRegistrations": [
             "messageSingular",
             "messagePlural"

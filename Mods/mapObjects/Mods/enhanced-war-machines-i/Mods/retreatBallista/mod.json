@@ -1,0 +1,17 @@
+{
+    "name": "Retreat – Ballista Compatibility",
+    "description": "Retreat – Ballista Compatibility (levels 1–5).",
+    "version": "1.0.0",
+    "author": "WoG port project",
+    "modType": "Compatibility",
+    "depends": [
+        "retreat-town"
+    ],
+    "polish": {
+        "name": "Zgodność z Retreat – balista",
+        "description": "Zgodność z Retreat – balista (poziomy 1–5)."
+    },
+    "heroes": [
+        "config/compatibility.json"
+    ]
+}

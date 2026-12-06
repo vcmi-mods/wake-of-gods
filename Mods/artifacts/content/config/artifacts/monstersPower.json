@@ -13,7 +13,7 @@
         },
         "bonuses": {
             "enchant1": {
-                "type": "COMBAT_EVENT_TRIGGER",
+                "type": "BATTLE_EVENT_TRIGGER",
                 "subtype": "enchanted",
                 "addInfo": {
                     "spell": "prayer"
@@ -32,7 +32,7 @@
                 ]
             },
             "enchant2": {
-                "type": "COMBAT_EVENT_TRIGGER",
+                "type": "BATTLE_EVENT_TRIGGER",
                 "subtype": "enchanted",
                 "addInfo": {
                     "spell": "prayer"
@@ -51,7 +51,7 @@
                 ]
             },
             "enchant3": {
-                "type": "COMBAT_EVENT_TRIGGER",
+                "type": "BATTLE_EVENT_TRIGGER",
                 "subtype": "enchanted",
                 "addInfo": {
                     "spell": "prayer"
@@ -70,7 +70,7 @@
                 ]
             },
             "enchant4": {
-                "type": "COMBAT_EVENT_TRIGGER",
+                "type": "BATTLE_EVENT_TRIGGER",
                 "subtype": "enchanted",
                 "addInfo": {
                     "spell": "prayer"
@@ -89,7 +89,7 @@
                 ]
             },
             "enchant5": {
-                "type": "COMBAT_EVENT_TRIGGER",
+                "type": "BATTLE_EVENT_TRIGGER",
                 "subtype": "enchanted",
                 "addInfo": {
                     "spell": "prayer"
@@ -108,7 +108,7 @@
                 ]
             },
             "enchant6": {
-                "type": "COMBAT_EVENT_TRIGGER",
+                "type": "BATTLE_EVENT_TRIGGER",
                 "subtype": "enchanted",
                 "addInfo": {
                     "spell": "prayer"
@@ -127,7 +127,7 @@
                 ]
             },
             "enchant7": {
-                "type": "COMBAT_EVENT_TRIGGER",
+                "type": "BATTLE_EVENT_TRIGGER",
                 "subtype": "enchanted",
                 "addInfo": {
                     "spell": "prayer"
@@ -146,7 +146,7 @@
                 ]
             },
             "enchant8": {
-                "type": "COMBAT_EVENT_TRIGGER",
+                "type": "BATTLE_EVENT_TRIGGER",
                 "subtype": "enchanted",
                 "addInfo": {
                     "spell": "prayer"
@@ -165,7 +165,7 @@
                 ]
             },
             "enchant9": {
-                "type": "COMBAT_EVENT_TRIGGER",
+                "type": "BATTLE_EVENT_TRIGGER",
                 "subtype": "enchanted",
                 "addInfo": {
                     "spell": "prayer"
@@ -187,7 +187,7 @@
                 "addInfo": {
                     "spell": "prayer"
                 },
-                "type": "COMBAT_EVENT_TRIGGER",
+                "type": "BATTLE_EVENT_TRIGGER",
                 "subtype": "enchanted",
                 "val": 1,
                 "limiters": [
@@ -206,7 +206,7 @@
                 "addInfo": {
                     "spell": "prayer"
                 },
-                "type": "COMBAT_EVENT_TRIGGER",
+                "type": "BATTLE_EVENT_TRIGGER",
                 "subtype": "enchanted",
                 "val": 1,
                 "limiters": [
@@ -225,7 +225,7 @@
                 "addInfo": {
                     "spell": "prayer"
                 },
-                "type": "COMBAT_EVENT_TRIGGER",
+                "type": "BATTLE_EVENT_TRIGGER",
                 "subtype": "enchanted",
                 "val": 1,
                 "limiters": [

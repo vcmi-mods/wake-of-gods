@@ -1,0 +1,15 @@
+{
+    "the-great-expansion:weldingMask": {
+        "bonuses": {
+            "ballista": {
+                "limiters": [
+                    {
+                        "type": "CREATURE_TYPE_LIMITER",
+                        "creature": "core:ballista",
+                        "includeUpgrades": true
+                    }
+                ]
+            }
+        }
+    }
+}

@@ -1,6 +1,6 @@
 {
     "werewolfLycanthropy": {
-        "implements": "combatEvent",
+        "implements": "battleEvent",
         "script": "combat/werewolfLycanthropy",
         "patches": [],
         "priority": 300,
