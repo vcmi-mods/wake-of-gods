@@ -1,0 +1,30 @@
+{
+    "werewolfLycanthropy": {
+        "implements": "combatEvent",
+        "script": "combat/werewolfLycanthropy",
+        "patches": [],
+        "priority": 300,
+        "schema": {
+            "required": [
+                "creature"
+            ],
+            "properties": {
+                "creature": {
+                    "type": "string",
+                    "entity": "creature",
+                    "description": "Creature the victim turns into"
+                },
+                "transmuteBy": {
+                    "type": "string",
+                    "enum": [
+                        "health",
+                        "count"
+                    ],
+                    "description": "How to calculate the resulting stack size"
+                }
+            },
+            "additionalProperties": false
+        },
+        "description": "{Lycanthropy}\n20% chance to turn an attacked creature into a Werewolf (40% on full moon)."
+    }
+}

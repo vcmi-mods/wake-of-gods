@@ -1,76 +1,65 @@
 {
-	"werewolf" : {
-		"name" : {
-			"singular" : "Lunar Werewolf",
-			"plural" : "Lunar Werewolves"
-		},
-		"faction" : "neutral",
-		"level" : 4,
-		"cost" : {
-			"gold" : 300
-		},
-		"speed" : 7,
-		"hitPoints" : 35,
-		"attack" : 5,
-		"defense" : 12,
-		"damage" : {
-			"min" : 6,
-			"max" : 9
-		},
-		"fightValue" : 460,
-		"aiValue" : 460,
-		"advMapAmount" : {
-			"min" : 10,
-			"max" : 20
-		},
-		"growth" : 4,
-		"hasDoubleWeek" : false,
-		"abilities" : {
-			"transmutation" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
-				"subtype" : "transmutation",
-				"addInfo" : {
-					"transmuteBy" : "health",
-					"creature" : "werewolf"
-				},
-				"val" : 20
-			},
-			"selfBerserk" : {
-				"type" : "ENCHANTER",
-				"subtype" : "berserk",
-				"val" : 3,
-				"addInfo" : 15,
-				"turns" : 3,
-				"limiters" : [
-					{
-						"type" : "CREATURE_TYPE_LIMITER",
-						"creature" : "werewolf",
-						"includeUpgrades" : false
-					}
-				],
-				"description" : "{Lycantrophy}\nCasts Expert Bersert on itsellf once per 15 turns"
-			}
-		},
-		"graphics" : {
-			"animation" : "creatures/werewolf/ZM194Z",
-			"map" : "creatures/werewolf/zmm194z",
-			"iconSmall" : "creatures/werewolf/CPrS194Z",
-			"iconLarge" : "creatures/werewolf/CPrL194Z",
-			"mapAttackFromRight" : "avwattak/ZNPC194a",
-			"mapAttackFromLeft" : "avwattak/ZNPC194b",
-			"timeBetweenFidgets" : 1,
-			"animationTime" : {
-				"walk" : 1.1,
-				"attack" : 1,
-				"idle" : 10
-			}
-		},
-		"sound" : {
-			"attack" : "creatures/werewolf/wolfattk.wav",
-			"defend" : "creatures/werewolf/wolfDFND.wav",
-			"killed" : "creatures/werewolf/wolfKILL.wav",
-			"move" : "creatures/werewolf/wolfMOVE.wav",
-			"wince" : "creatures/werewolf/wolfWNCE.wav"
-		}
-	}
+    "werewolf": {
+        "name": {
+            "singular": "Lunar Werewolf",
+            "plural": "Lunar Werewolves"
+        },
+        "faction": "neutral",
+        "level": 4,
+        "cost": {
+            "gold": 300
+        },
+        "speed": 7,
+        "hitPoints": 35,
+        "attack": 5,
+        "defense": 12,
+        "damage": {
+            "min": 6,
+            "max": 9
+        },
+        "fightValue": 460,
+        "aiValue": 460,
+        "advMapAmount": {
+            "min": 10,
+            "max": 20
+        },
+        "growth": 4,
+        "hasDoubleWeek": false,
+        "abilities": {
+            "lycanthropy": {
+                "type": "COMBAT_EVENT_TRIGGER",
+                "subtype": "werewolfLycanthropy",
+                "val": 20,
+                "addInfo": {
+                    "transmuteBy": "health",
+                    "creature": "werewolf"
+                }
+            },
+            "selfBerserk": {
+                "type": "NONE",
+                "description": "{Berserk}\nUnder expert Berserk on full moon days (14-16) every month."
+            }
+        },
+        "graphics": {
+            "animation": "creatures/werewolf/ZM194Z",
+            "map": "creatures/werewolf/zmm194z",
+            "iconSmall": "creatures/werewolf/CPrS194Z",
+            "iconLarge": "creatures/werewolf/CPrL194Z",
+            "mapAttackFromRight": "avwattak/ZNPC194a",
+            "mapAttackFromLeft": "avwattak/ZNPC194b",
+            "timeBetweenFidgets": 1,
+            "animationTime": {
+                "walk": 1.1,
+                "attack": 1,
+                "idle": 10
+            }
+        },
+        "sound": {
+            "attack": "creatures/werewolf/wolfattk.wav",
+            "defend": "creatures/werewolf/wolfDFND.wav",
+            "killed": "creatures/werewolf/wolfKILL.wav",
+            "move": "creatures/werewolf/wolfMOVE.wav",
+            "wince": "creatures/werewolf/wolfWNCE.wav"
+        }
+    }
 }
