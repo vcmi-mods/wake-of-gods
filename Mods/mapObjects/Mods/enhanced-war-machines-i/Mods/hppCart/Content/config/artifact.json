@@ -1,6 +1,8 @@
 {
 	"hppCartLevel2" : {
-		"compatibilityIdentifiers" : ["cartLevel2"],
+		"compatibilityIdentifiers" : [
+			"cartLevel2"
+		],
 		"class" : "SPECIAL",
 		"slot" : [
 			"MACH2"
@@ -546,7 +548,9 @@
 		}
 	},
 	"hppCartLevel3" : {
-		"compatibilityIdentifiers" : ["cartLevel3"],
+		"compatibilityIdentifiers" : [
+			"cartLevel3"
+		],
 		"class" : "SPECIAL",
 		"slot" : [
 			"MACH2"
@@ -1092,7 +1096,9 @@
 		}
 	},
 	"hppCartLevel4" : {
-		"compatibilityIdentifiers" : ["cartLevel4"],
+		"compatibilityIdentifiers" : [
+			"cartLevel4"
+		],
 		"class" : "SPECIAL",
 		"slot" : [
 			"MACH2"
@@ -1638,7 +1644,9 @@
 		}
 	},
 	"hppCartLevel5" : {
-		"compatibilityIdentifiers" : ["cartLevel5"],
+		"compatibilityIdentifiers" : [
+			"cartLevel5"
+		],
 		"class" : "SPECIAL",
 		"slot" : [
 			"MACH2"
