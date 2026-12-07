@@ -2,31 +2,31 @@
 	"core:creatureGeneratorCommon" : {
 		"types" : {
 			"portalOfSplendor" : {
-				"battleground" : "wake-of-gods.vividbattlefields.vivid-battlefields-8th-level:portal_of_splendor"
+				"battleground" : "portal_of_splendor"
 			},
 			"dragonPeaks" : {
-				"battleground" : "wake-of-gods.vividbattlefields.vivid-battlefields-8th-level:dragon_peaks"
+				"battleground" : "dragon_peaks"
 			},
 			"stormTemple" : {
-				"battleground" : "wake-of-gods.vividbattlefields.vivid-battlefields-8th-level:storm_temple"
+				"battleground" : "storm_temple"
 			},
 			"unholyPalace" : {
-				"battleground" : "wake-of-gods.vividbattlefields.vivid-battlefields-8th-level:unholy_palace"
+				"battleground" : "unholy_palace"
 			},
 			"spectralVault" : {
-				"battleground" : "wake-of-gods.vividbattlefields.vivid-battlefields-8th-level:spectral_vault"
+				"battleground" : "spectral_vault"
 			},
 			"caveOfDarkness" : {
-				"battleground" : "wake-of-gods.vividbattlefields.vivid-battlefields-8th-level:cave_of_darkness"
+				"battleground" : "cave_of_darkness"
 			},
 			"behemothTomb" : {
-				"battleground" : "wake-of-gods.vividbattlefields.vivid-battlefields-8th-level:behemoth_tomb"
+				"battleground" : "behemoth_tomb"
 			},
 			"chaosPool" : {
-				"battleground" : "wake-of-gods.vividbattlefields.vivid-battlefields-8th-level:chaos_pool"
+				"battleground" : "chaos_pool"
 			},
 			"spiritPyre" : {
-				"battleground" : "wake-of-gods.vividbattlefields.vivid-battlefields-8th-level:spirit_pyre"
+				"battleground" : "spirit_pyre"
 			}
 		}
 	}

@@ -1663,7 +1663,7 @@
 			{
 				"bonus" : {
 					"type" : "BATTLE_EVENT_TRIGGER",
-					"subtype" : "wake-of-gods.stackexperience:stackExperienceSummon",
+					"subtype" : "stackExperienceSummon",
 					"addInfo" : {
 						"creature" : "core:demon",
 						"messageSingular" : "%s summons %d %s at the beginning of round two!",
@@ -1881,7 +1881,7 @@
 			{
 				"bonus" : {
 					"type" : "BATTLE_EVENT_TRIGGER",
-					"subtype" : "wake-of-gods.stackexperience:stackExperienceSummon",
+					"subtype" : "stackExperienceSummon",
 					"addInfo" : {
 						"creature" : "core:hornedDemon",
 						"messageSingular" : "%s summons %d %s at the beginning of round two!",

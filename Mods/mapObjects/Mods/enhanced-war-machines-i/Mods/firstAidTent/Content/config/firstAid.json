@@ -4,7 +4,7 @@
 			"effects" : {
 				"ewmTentMastery1" : {
 					"type" : "BATTLE_EVENT_TRIGGER",
-					"subtype" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentMastery",
+					"subtype" : "tentMastery",
 					"hidden" : true,
 					"val" : 0,
 					"valueType" : "AT_LEAST",
@@ -17,53 +17,53 @@
 				},
 				"ewmTentMastery2" : {
 					"type" : "BATTLE_EVENT_TRIGGER",
-					"subtype" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentMastery",
+					"subtype" : "tentMastery",
 					"hidden" : true,
 					"val" : 0,
 					"valueType" : "AT_LEAST",
 					"limiters" : [
 						{
 							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+							"creature" : "tentLevel2"
 						}
 					]
 				},
 				"ewmTentMastery3" : {
 					"type" : "BATTLE_EVENT_TRIGGER",
-					"subtype" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentMastery",
+					"subtype" : "tentMastery",
 					"hidden" : true,
 					"val" : 0,
 					"valueType" : "AT_LEAST",
 					"limiters" : [
 						{
 							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+							"creature" : "tentLevel3"
 						}
 					]
 				},
 				"ewmTentMastery4" : {
 					"type" : "BATTLE_EVENT_TRIGGER",
-					"subtype" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentMastery",
+					"subtype" : "tentMastery",
 					"hidden" : true,
 					"val" : 0,
 					"valueType" : "AT_LEAST",
 					"limiters" : [
 						{
 							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+							"creature" : "tentLevel4"
 						}
 					]
 				},
 				"ewmTentMastery5" : {
 					"type" : "BATTLE_EVENT_TRIGGER",
-					"subtype" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentMastery",
+					"subtype" : "tentMastery",
 					"hidden" : true,
 					"val" : 0,
 					"valueType" : "AT_LEAST",
 					"limiters" : [
 						{
 							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel5"
+							"creature" : "tentLevel5"
 						}
 					]
 				}

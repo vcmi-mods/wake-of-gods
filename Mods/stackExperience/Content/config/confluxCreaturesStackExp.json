@@ -1969,7 +1969,7 @@
 			{
 				"bonus" : {
 					"type" : "BATTLE_EVENT_TRIGGER",
-					"subtype" : "wake-of-gods.stackexperience:stackExperienceSummon",
+					"subtype" : "stackExperienceSummon",
 					"addInfo" : {
 						"creature" : "core:earthElemental",
 						"interval" : 0,

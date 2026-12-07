@@ -636,7 +636,7 @@
 			}
 		},
 		"upgrades" : [
-			"wake-of-gods.maps:dracoGoldDragon"
+			"dracoGoldDragon"
 		],
 		"graphics" : {
 			"mapAttackFromRight" : "AvWattak.def:0:52",

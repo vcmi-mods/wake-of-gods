@@ -5,7 +5,7 @@
 				"name" : "Lost Friary",
 				"creatures" : [
 					[
-						"wake-of-gods.maps:dracoWarZealot"
+						"dracoWarZealot"
 					]
 				],
 				"guards" : true,

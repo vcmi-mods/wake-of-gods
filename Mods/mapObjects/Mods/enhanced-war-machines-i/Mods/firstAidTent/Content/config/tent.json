@@ -3,11 +3,11 @@
 		"hitPoints" : 150,
 		"abilities" : {
 			"heals" : {
-				"subtype" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:ewmFirstAid"
+				"subtype" : "ewmFirstAid"
 			},
 			"ewmAuto" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
-				"subtype" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentAuto",
+				"subtype" : "tentAuto",
 				"val" : 1,
 				"hidden" : true
 			}
@@ -42,11 +42,11 @@
 			},
 			"heals" : {
 				"type" : "HEALER",
-				"subtype" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:ewmFirstAid"
+				"subtype" : "ewmFirstAid"
 			},
 			"ewmAuto" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
-				"subtype" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentAuto",
+				"subtype" : "tentAuto",
 				"val" : 2,
 				"hidden" : true
 			}
@@ -97,11 +97,11 @@
 			},
 			"heals" : {
 				"type" : "HEALER",
-				"subtype" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:ewmFirstAid"
+				"subtype" : "ewmFirstAid"
 			},
 			"ewmAuto" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
-				"subtype" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentAuto",
+				"subtype" : "tentAuto",
 				"val" : 3,
 				"hidden" : true
 			}
@@ -152,11 +152,11 @@
 			},
 			"heals" : {
 				"type" : "HEALER",
-				"subtype" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:ewmFirstAid"
+				"subtype" : "ewmFirstAid"
 			},
 			"ewmAuto" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
-				"subtype" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentAuto",
+				"subtype" : "tentAuto",
 				"val" : 4,
 				"hidden" : true
 			}
@@ -207,11 +207,11 @@
 			},
 			"heals" : {
 				"type" : "HEALER",
-				"subtype" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:ewmFirstAid"
+				"subtype" : "ewmFirstAid"
 			},
 			"ewmAuto" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
-				"subtype" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentAuto",
+				"subtype" : "tentAuto",
 				"val" : 5,
 				"hidden" : true
 			}

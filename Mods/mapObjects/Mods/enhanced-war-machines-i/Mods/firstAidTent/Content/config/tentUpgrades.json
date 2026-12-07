@@ -31,13 +31,13 @@
 									"core:firstAidTent"
 								],
 								"artifacts" : [
-									"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+									"tentLevel2"
 								]
 							},
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+										"tentLevel2"
 									],
 									"heroLevel" : 3,
 									"resources" : {
@@ -49,16 +49,16 @@
 									"gold" : -450
 								},
 								"takenArtifacts" : [
-									"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+									"tentLevel2"
 								],
 								"artifacts" : [
-									"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+									"tentLevel3"
 								]
 							},
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+										"tentLevel3"
 									],
 									"heroLevel" : 4,
 									"resources" : {
@@ -70,16 +70,16 @@
 									"gold" : -600
 								},
 								"takenArtifacts" : [
-									"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+									"tentLevel3"
 								],
 								"artifacts" : [
-									"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+									"tentLevel4"
 								]
 							},
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+										"tentLevel4"
 									],
 									"heroLevel" : 5,
 									"resources" : {
@@ -91,10 +91,10 @@
 									"gold" : -750
 								},
 								"takenArtifacts" : [
-									"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+									"tentLevel4"
 								],
 								"artifacts" : [
-									"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel5"
+									"tentLevel5"
 								]
 							}
 						],
@@ -131,7 +131,7 @@
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+										"tentLevel2"
 									],
 									"noneOf" : [
 										{
@@ -144,7 +144,7 @@
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+										"tentLevel2"
 									],
 									"heroLevel" : 3,
 									"noneOf" : [
@@ -160,7 +160,7 @@
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+										"tentLevel3"
 									],
 									"noneOf" : [
 										{
@@ -173,7 +173,7 @@
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+										"tentLevel3"
 									],
 									"heroLevel" : 4,
 									"noneOf" : [
@@ -189,7 +189,7 @@
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+										"tentLevel4"
 									],
 									"noneOf" : [
 										{
@@ -202,7 +202,7 @@
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+										"tentLevel4"
 									],
 									"heroLevel" : 5,
 									"noneOf" : [
@@ -232,7 +232,7 @@
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+										"tentLevel2"
 									],
 									"heroLevel" : 3,
 									"resources" : {
@@ -244,7 +244,7 @@
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+										"tentLevel3"
 									],
 									"heroLevel" : 4,
 									"resources" : {
@@ -256,7 +256,7 @@
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+										"tentLevel4"
 									],
 									"heroLevel" : 5,
 									"resources" : {
@@ -303,13 +303,13 @@
 									"core:firstAidTent"
 								],
 								"artifacts" : [
-									"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+									"tentLevel2"
 								]
 							},
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+										"tentLevel2"
 									],
 									"heroLevel" : 3,
 									"resources" : {
@@ -321,16 +321,16 @@
 									"gold" : -450
 								},
 								"takenArtifacts" : [
-									"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+									"tentLevel2"
 								],
 								"artifacts" : [
-									"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+									"tentLevel3"
 								]
 							},
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+										"tentLevel3"
 									],
 									"heroLevel" : 4,
 									"resources" : {
@@ -342,16 +342,16 @@
 									"gold" : -600
 								},
 								"takenArtifacts" : [
-									"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+									"tentLevel3"
 								],
 								"artifacts" : [
-									"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+									"tentLevel4"
 								]
 							},
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+										"tentLevel4"
 									],
 									"heroLevel" : 5,
 									"resources" : {
@@ -363,10 +363,10 @@
 									"gold" : -750
 								},
 								"takenArtifacts" : [
-									"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+									"tentLevel4"
 								],
 								"artifacts" : [
-									"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel5"
+									"tentLevel5"
 								]
 							}
 						],
@@ -403,7 +403,7 @@
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+										"tentLevel2"
 									],
 									"noneOf" : [
 										{
@@ -416,7 +416,7 @@
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+										"tentLevel2"
 									],
 									"heroLevel" : 3,
 									"noneOf" : [
@@ -432,7 +432,7 @@
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+										"tentLevel3"
 									],
 									"noneOf" : [
 										{
@@ -445,7 +445,7 @@
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+										"tentLevel3"
 									],
 									"heroLevel" : 4,
 									"noneOf" : [
@@ -461,7 +461,7 @@
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+										"tentLevel4"
 									],
 									"noneOf" : [
 										{
@@ -474,7 +474,7 @@
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+										"tentLevel4"
 									],
 									"heroLevel" : 5,
 									"noneOf" : [
@@ -504,7 +504,7 @@
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+										"tentLevel2"
 									],
 									"heroLevel" : 3,
 									"resources" : {
@@ -516,7 +516,7 @@
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+										"tentLevel3"
 									],
 									"heroLevel" : 4,
 									"resources" : {
@@ -528,7 +528,7 @@
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+										"tentLevel4"
 									],
 									"heroLevel" : 5,
 									"resources" : {
@@ -575,13 +575,13 @@
 									"core:firstAidTent"
 								],
 								"artifacts" : [
-									"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+									"tentLevel2"
 								]
 							},
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+										"tentLevel2"
 									],
 									"heroLevel" : 3,
 									"resources" : {
@@ -593,16 +593,16 @@
 									"gold" : -450
 								},
 								"takenArtifacts" : [
-									"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+									"tentLevel2"
 								],
 								"artifacts" : [
-									"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+									"tentLevel3"
 								]
 							},
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+										"tentLevel3"
 									],
 									"heroLevel" : 4,
 									"resources" : {
@@ -614,16 +614,16 @@
 									"gold" : -600
 								},
 								"takenArtifacts" : [
-									"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+									"tentLevel3"
 								],
 								"artifacts" : [
-									"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+									"tentLevel4"
 								]
 							},
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+										"tentLevel4"
 									],
 									"heroLevel" : 5,
 									"resources" : {
@@ -635,10 +635,10 @@
 									"gold" : -750
 								},
 								"takenArtifacts" : [
-									"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+									"tentLevel4"
 								],
 								"artifacts" : [
-									"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel5"
+									"tentLevel5"
 								]
 							}
 						],
@@ -675,7 +675,7 @@
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+										"tentLevel2"
 									],
 									"noneOf" : [
 										{
@@ -688,7 +688,7 @@
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+										"tentLevel2"
 									],
 									"heroLevel" : 3,
 									"noneOf" : [
@@ -704,7 +704,7 @@
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+										"tentLevel3"
 									],
 									"noneOf" : [
 										{
@@ -717,7 +717,7 @@
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+										"tentLevel3"
 									],
 									"heroLevel" : 4,
 									"noneOf" : [
@@ -733,7 +733,7 @@
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+										"tentLevel4"
 									],
 									"noneOf" : [
 										{
@@ -746,7 +746,7 @@
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+										"tentLevel4"
 									],
 									"heroLevel" : 5,
 									"noneOf" : [
@@ -776,7 +776,7 @@
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+										"tentLevel2"
 									],
 									"heroLevel" : 3,
 									"resources" : {
@@ -788,7 +788,7 @@
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+										"tentLevel3"
 									],
 									"heroLevel" : 4,
 									"resources" : {
@@ -800,7 +800,7 @@
 							{
 								"limiter" : {
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+										"tentLevel4"
 									],
 									"heroLevel" : 5,
 									"resources" : {
