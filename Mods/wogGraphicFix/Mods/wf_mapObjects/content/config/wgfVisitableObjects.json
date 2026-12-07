@@ -1563,7 +1563,7 @@
 						]
 					},
 					"wgf_AVMsaws0.def" : {
-						"animation" : "mines/avmswsn1",
+						"animation" : "mines/avmswsn0",
 						"mask" : [
 							"VVVVV",
 							"VVVBB",
