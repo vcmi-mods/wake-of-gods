@@ -1788,7 +1788,7 @@
 			{
 				"bonus" : {
 					"type" : "BATTLE_EVENT_TRIGGER",
-					"subtype" : "wake-of-gods.stackexperience:stackExperienceRegeneration",
+					"subtype" : "stackExperienceRegeneration",
 					"addInfo" : {
 						"chance" : 50
 					},
@@ -2023,7 +2023,7 @@
 				"bonus" : {
 					"icon" : "CPRSMALL.def:0:138",
 					"type" : "BATTLE_EVENT_TRIGGER",
-					"subtype" : "wake-of-gods.stackexperience:stackExperienceSummon",
+					"subtype" : "stackExperienceSummon",
 					"addInfo" : {
 						"creature" : "core:enchanter",
 						"messageSingular" : "%s summons %d %s at the beginning of round two!",

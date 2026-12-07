@@ -24,13 +24,13 @@
 										"hirki-plus-patch.new ranged:hirkyAmmoCartArtifact"
 									],
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.hppcart:cartLevel2"
+										"wake-of-gods.mapobjects.enhanced-war-machines-i.hppcart:hppCartLevel2"
 									]
 								},
 								{
 									"limiter" : {
 										"artifacts" : [
-											"wake-of-gods.mapobjects.enhanced-war-machines-i.hppcart:cartLevel2"
+											"wake-of-gods.mapobjects.enhanced-war-machines-i.hppcart:hppCartLevel2"
 										],
 										"heroLevel" : 3,
 										"resources" : {
@@ -42,16 +42,16 @@
 										"gold" : -1200
 									},
 									"takenArtifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.hppcart:cartLevel2"
+										"wake-of-gods.mapobjects.enhanced-war-machines-i.hppcart:hppCartLevel2"
 									],
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.hppcart:cartLevel3"
+										"wake-of-gods.mapobjects.enhanced-war-machines-i.hppcart:hppCartLevel3"
 									]
 								},
 								{
 									"limiter" : {
 										"artifacts" : [
-											"wake-of-gods.mapobjects.enhanced-war-machines-i.hppcart:cartLevel3"
+											"wake-of-gods.mapobjects.enhanced-war-machines-i.hppcart:hppCartLevel3"
 										],
 										"heroLevel" : 4,
 										"resources" : {
@@ -63,16 +63,16 @@
 										"gold" : -1600
 									},
 									"takenArtifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.hppcart:cartLevel3"
+										"wake-of-gods.mapobjects.enhanced-war-machines-i.hppcart:hppCartLevel3"
 									],
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.hppcart:cartLevel4"
+										"wake-of-gods.mapobjects.enhanced-war-machines-i.hppcart:hppCartLevel4"
 									]
 								},
 								{
 									"limiter" : {
 										"artifacts" : [
-											"wake-of-gods.mapobjects.enhanced-war-machines-i.hppcart:cartLevel4"
+											"wake-of-gods.mapobjects.enhanced-war-machines-i.hppcart:hppCartLevel4"
 										],
 										"heroLevel" : 5,
 										"resources" : {
@@ -84,10 +84,10 @@
 										"gold" : -2000
 									},
 									"takenArtifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.hppcart:cartLevel4"
+										"wake-of-gods.mapobjects.enhanced-war-machines-i.hppcart:hppCartLevel4"
 									],
 									"artifacts" : [
-										"wake-of-gods.mapobjects.enhanced-war-machines-i.hppcart:cartLevel5"
+										"wake-of-gods.mapobjects.enhanced-war-machines-i.hppcart:hppCartLevel5"
 									]
 								}
 							]

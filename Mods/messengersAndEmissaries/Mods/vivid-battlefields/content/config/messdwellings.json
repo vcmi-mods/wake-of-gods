@@ -2,16 +2,16 @@
 	"core:creatureGeneratorCommon" : {
 		"types" : {
 			"naturalCalamityAir" : {
-				"battleground" : "wake-of-gods.messengersandemissaries.vivid-battlefields:natural_calamity"
+				"battleground" : "natural_calamity"
 			},
 			"naturalCalamityWater" : {
-				"battleground" : "wake-of-gods.messengersandemissaries.vivid-battlefields:natural_calamity"
+				"battleground" : "natural_calamity"
 			},
 			"naturalCalamityFire" : {
-				"battleground" : "wake-of-gods.messengersandemissaries.vivid-battlefields:natural_calamity"
+				"battleground" : "natural_calamity"
 			},
 			"naturalCalamityEarth" : {
-				"battleground" : "wake-of-gods.messengersandemissaries.vivid-battlefields:natural_calamity"
+				"battleground" : "natural_calamity"
 			}
 		}
 	}

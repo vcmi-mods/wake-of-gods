@@ -3,11 +3,15 @@
 	"modType" : "Expansion",
 	"author" : "WoG Team & epigones",
 	"contact" : "http://forum.vcmi.eu/index.php",
-	"version" : "9.2.00",
+	"version" : "9.2.01",
 	"compatibility" : {
 		"min" : "1.8.0"
 	},
 	"changelog" : {
+		"9.2.01" : [
+			"Reduced redundant identifier scope diagnostics in Enhanced War Machines, Stack Experience, Vivid Battlefields, Death Chamber and WoG scenarios.",
+			"Resolved Ammo Cart identifier collisions in the Hirki's Plus Patch compatibility submod and its Factory integration; retained legacy identifiers as compatibility aliases."
+		],
 		"9.2.00" : [
 			"Comprehensive revision of WoG mechanics for VCMI 1.8, improving fidelity to the original WoG.",
 			"Reworked and fixed numerous Stack Experience abilities, including spell immunities, damage reduction, retaliation, summoning and rebirth mechanics.",

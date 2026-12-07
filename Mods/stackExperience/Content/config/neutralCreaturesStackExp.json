@@ -404,7 +404,7 @@
 				"bonus" : {
 					"icon" : "CPRSMALL.def:0:125",
 					"type" : "BATTLE_EVENT_TRIGGER",
-					"subtype" : "wake-of-gods.stackexperience:stackExperienceSummon",
+					"subtype" : "stackExperienceSummon",
 					"addInfo" : {
 						"creature" : "core:iceElemental",
 						"interval" : 4,
@@ -1051,7 +1051,7 @@
 			{
 				"bonus" : {
 					"type" : "BATTLE_EVENT_TRIGGER",
-					"subtype" : "wake-of-gods.stackexperience:stackExperienceRegeneration",
+					"subtype" : "stackExperienceRegeneration",
 					"addInfo" : {
 						"chance" : 50
 					},
@@ -1226,7 +1226,7 @@
 			{
 				"bonus" : {
 					"type" : "BATTLE_EVENT_TRIGGER",
-					"subtype" : "wake-of-gods.stackexperience:stackExperienceClone",
+					"subtype" : "stackExperienceClone",
 					"addInfo" : {
 						"creature" : "archMage",
 						"messageSingular" : "%s conjures %d illusory %s!",
@@ -1251,7 +1251,7 @@
 			{
 				"bonus" : {
 					"type" : "BATTLE_EVENT_TRIGGER",
-					"subtype" : "wake-of-gods.stackexperience:stackExperienceClone",
+					"subtype" : "stackExperienceClone",
 					"addInfo" : {
 						"creature" : "enchanter",
 						"messageSingular" : "%s conjures %d illusory %s!",
@@ -1729,7 +1729,7 @@
 				"bonus" : {
 					"icon" : "CPRSMALL.def:0:141",
 					"type" : "BATTLE_EVENT_TRIGGER",
-					"subtype" : "wake-of-gods.stackexperience:stackExperienceSummon",
+					"subtype" : "stackExperienceSummon",
 					"addInfo" : {
 						"creature" : "core:peasant",
 						"interval" : 4,

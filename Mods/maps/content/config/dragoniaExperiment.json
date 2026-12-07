@@ -758,7 +758,7 @@
 				],
 				[
 					"woodElf",
-					"wake-of-gods.maps:dracoGrandElf"
+					"dracoGrandElf"
 				],
 				[
 					"pegasus",
@@ -773,8 +773,8 @@
 					"warUnicorn"
 				],
 				[
-					"wake-of-gods.maps:dracoGreenDragon",
-					"wake-of-gods.maps:dracoGoldDragon"
+					"dracoGreenDragon",
+					"dracoGoldDragon"
 				]
 			],
 			"horde" : [

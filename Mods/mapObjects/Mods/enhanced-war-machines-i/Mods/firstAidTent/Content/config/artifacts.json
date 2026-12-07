@@ -6,7 +6,7 @@
 		"class" : "SPECIAL",
 		"slot" : "MACH3",
 		"value" : 750,
-		"warMachine" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2",
+		"warMachine" : "tentLevel2",
 		"graphics" : {
 			"image" : "ewm/tentLevel2Artifact.png",
 			"scenarioBonus" : "ewm/tentLevel2Artifact.png",
@@ -26,7 +26,7 @@
 		"class" : "SPECIAL",
 		"slot" : "MACH3",
 		"value" : 750,
-		"warMachine" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3",
+		"warMachine" : "tentLevel3",
 		"graphics" : {
 			"image" : "ewm/tentLevel3Artifact.png",
 			"scenarioBonus" : "ewm/tentLevel3Artifact.png",
@@ -46,7 +46,7 @@
 		"class" : "SPECIAL",
 		"slot" : "MACH3",
 		"value" : 750,
-		"warMachine" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4",
+		"warMachine" : "tentLevel4",
 		"graphics" : {
 			"image" : "ewm/tentLevel4Artifact.png",
 			"scenarioBonus" : "ewm/tentLevel4Artifact.png",
@@ -66,7 +66,7 @@
 		"class" : "SPECIAL",
 		"slot" : "MACH3",
 		"value" : 750,
-		"warMachine" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel5",
+		"warMachine" : "tentLevel5",
 		"graphics" : {
 			"image" : "ewm/tentLevel5Artifact.png",
 			"scenarioBonus" : "ewm/tentLevel5Artifact.png",

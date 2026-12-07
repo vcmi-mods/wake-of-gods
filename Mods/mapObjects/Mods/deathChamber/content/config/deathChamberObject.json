@@ -49,7 +49,7 @@
 						"message" : "Upon defeating the Undead King and his guards, you dig through the treasure chest further and find the King’s precious riches buried beneath the decayed skulls and bones of fallen heroes!",
 						"guards" : [
 							{
-								"type" : "wake-of-gods.mapobjects.deathchamber:deathChamberKing1",
+								"type" : "deathChamberKing1",
 								"amount" : 1
 							}
 						]
@@ -1057,7 +1057,7 @@
 						"message" : "Upon defeating the Undead King and his guards, you dig through the treasure chest further and find the King’s precious riches buried beneath the decayed skulls and bones of fallen heroes!",
 						"guards" : [
 							{
-								"type" : "wake-of-gods.mapobjects.deathchamber:deathChamberKing2",
+								"type" : "deathChamberKing2",
 								"amount" : 1
 							}
 						]
@@ -2065,7 +2065,7 @@
 						"message" : "Upon defeating the Undead King and his guards, you dig through the treasure chest further and find the King’s precious riches buried beneath the decayed skulls and bones of fallen heroes!",
 						"guards" : [
 							{
-								"type" : "wake-of-gods.mapobjects.deathchamber:deathChamberKing3",
+								"type" : "deathChamberKing3",
 								"amount" : 1
 							}
 						]
@@ -3073,7 +3073,7 @@
 						"message" : "Upon defeating the Undead King and his guards, you dig through the treasure chest further and find the King’s precious riches buried beneath the decayed skulls and bones of fallen heroes!",
 						"guards" : [
 							{
-								"type" : "wake-of-gods.mapobjects.deathchamber:deathChamberKing4",
+								"type" : "deathChamberKing4",
 								"amount" : 1
 							}
 						]
@@ -4081,7 +4081,7 @@
 						"message" : "Upon defeating the Undead King and his guards, you dig through the treasure chest further and find the King’s precious riches buried beneath the decayed skulls and bones of fallen heroes!",
 						"guards" : [
 							{
-								"type" : "wake-of-gods.mapobjects.deathchamber:deathChamberKing5",
+								"type" : "deathChamberKing5",
 								"amount" : 1
 							}
 						]
