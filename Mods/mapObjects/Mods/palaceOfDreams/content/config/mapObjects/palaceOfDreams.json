@@ -8741,7 +8741,7 @@
 						"message" : "Sorry, but you have less than 100 gold. Please return when you're feeling richer."
 					}
 				],
-				"notVisitedTooltip" : "Ready to play",
+				"notVisitedTooltip" : "@mapObject.wake-of-gods.mapobjects.palaceofdreams.palaceOfDreams.palaceOfDreams.notVisitedText",
 				"visitedTooltip" : "Already played today"
 			}
 		}

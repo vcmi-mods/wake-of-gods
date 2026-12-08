@@ -1,4 +1,4 @@
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 
@@ -59,7 +59,7 @@ function Script:onAfterAttack(server, battle, unit, other, payload)
     if isFullMoon() then
         chance = chance * 2
     end
-    if not server:rollCombatAbility(battle, unit, chance) then return end
+    if not server:rollAbility(battle, unit, chance) then return end
 
     local creature = self.creature and LIBRARY:getCreatureByName(self.creature) or unit:getCreature()
     if other:getCreature():getJsonKey() == creature:getJsonKey() then return end

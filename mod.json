@@ -4,6 +4,9 @@
 	"author" : "WoG Team & epigones",
 	"contact" : "http://forum.vcmi.eu/index.php",
 	"version" : "9.2.01",
+	"translations" : [
+		"config/translations/rewardableTooltips.json"
+	],
 	"compatibility" : {
 		"min" : "1.8.0"
 	},

@@ -6,7 +6,7 @@
 	"modType" : "Compatibility",
 	"depends" : [
 		"wake-of-gods.mapobjects.enhanced-war-machines-i.catapultfield",
-		"exheroes"
+		"skillmasters"
 	],
 	"spells" : [
 		"config/spells.json"

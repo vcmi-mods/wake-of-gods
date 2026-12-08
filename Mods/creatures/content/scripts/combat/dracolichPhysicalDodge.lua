@@ -1,5 +1,5 @@
 -- One roll per incoming physical hit. The damage cap patch permits exact zero.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, { __index = Base })
 Script.__index = Script
 local MARKER = "dracolichPhysicalDodgeTemporary"

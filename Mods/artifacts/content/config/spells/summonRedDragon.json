@@ -29,7 +29,7 @@
 		"targetType" : "NO_TARGET",
 		"levels" : {
 			"base" : {
-				"description" : "{Summon Crystal Dragon}\r\n\r\nSummons might Moon Dragon at the beginning of the battle.",
+				"description" : "{Summon Red Dragon}\r\n\r\nSummons Red Dragons at the beginning of battle, for its duration.",
 				"power" : 20,
 				"cost" : 0,
 				"range" : "X",

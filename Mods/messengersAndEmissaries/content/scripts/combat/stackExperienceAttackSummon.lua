@@ -1,4 +1,4 @@
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 -- WoG p #66-69: chance before an attack action. Fixed spell power 3 x Expert multiplier 4 (WoG 3.59).
@@ -15,7 +15,7 @@ function Script:onBeforeAttack(server, battle, unit, other, payload)
     local side = unit:getSide()
     local hex = battle:getAvailableHex(creature, side, unit:getPosition())
     if not hex:isValid() or not battle:isAccessibleForNewUnit(hex, creature, side) then return end
-    if not server:rollCombatAbility(battle, unit, chance) then return end
+    if not server:rollAbility(battle, unit, chance) then return end
     local added = server:addUnit(battle, {count = count, type = creature, side = side, position = hex, summoned = true})
     if not added then return end
     server:appendLog(battle, {

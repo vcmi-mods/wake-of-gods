@@ -25,7 +25,7 @@
 				},
 				"onGuardedMessage" : "This is Gorynych's Lair. Do you wish to enter?",
 				"onVisitedMessage" : "Gorynych's Lair.",
-				"notVisitedTooltip" : "(Do not enter)",
+				"notVisitedTooltip" : "@mapObject.wake-of-gods.maps.gorynychLair.gorynychLair.notVisitedText",
 				"visitedTooltip" : "(Enter)",
 				"guardsLayout" : "default",
 				"visitMode" : "once",

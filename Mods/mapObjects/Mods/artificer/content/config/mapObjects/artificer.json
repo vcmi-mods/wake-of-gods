@@ -1841,7 +1841,7 @@
 					"days" : 1,
 					"visitors" : true
 				},
-				"notVisitedTooltip" : "{(not tired)}",
+				"notVisitedTooltip" : "@mapObject.wake-of-gods.mapobjects.artificer.artificer.artificer.notVisitedText",
 				"visitedTooltip" : "{(very tired)}",
 				"onEmpty" : [
 					{
