@@ -422,7 +422,13 @@
 			"wfsbmn03",
 			"wfsbmn04",
 			"wfsbmn05",
-			"wfsbmn10"
+			"wfsbmn10",
+			"wfsbrk00",
+			"wfsbrk01",
+			"wfsbrk02",
+			"wfsbrk03",
+			"wfsbrk04",
+			"wfsbrk05"
 		]
 	},
 	"lavaFires" : {
@@ -651,20 +657,6 @@
 			"uncrv03",
 			"uncrv04",
 			"uncrv05"
-		]
-	},
-	"wgfSubterraRocks" : {
-		"biome" : {
-			"terrain" : "subterra",
-			"objectType" : "rock"
-		},
-		"templates" : [
-			"wfsbrk00",
-			"wfsbrk01",
-			"wfsbrk02",
-			"wfsbrk03",
-			"wfsbrk04",
-			"wfsbrk05"
 		]
 	},
 	"wogWaterRock" : {

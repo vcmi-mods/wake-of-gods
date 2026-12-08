@@ -5095,7 +5095,7 @@
 						]
 					}
 				},
-				"notVisitedTooltip" : "@mapObject.wake-of-gods.mapobjects.deathchamber.deathChamber.deathChamber.notVisitedText",
+				"notVisitedTooltip" : "Death Chamber (Not visited)",
 				"visitedTooltip" : "Death Chamber (Visited)",
 				"resetParameters" : {
 					"days" : 28,

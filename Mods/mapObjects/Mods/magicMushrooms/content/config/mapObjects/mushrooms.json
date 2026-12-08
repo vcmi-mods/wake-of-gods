@@ -61,7 +61,7 @@
 					}
 				},
 				"onEmptyMessage" : "{Magic Water Mushroom}\n\nThe Magic Water Mushroom gives Expert Water Magic until the end of the week...\n\nSince you already have Expert Water Magic, the mushroom can't help you.",
-				"notVisitedTooltip" : "@mapObject.wake-of-gods.mapobjects.magicmushrooms.waterMagicMushroom.waterMagicMushroom.notVisitedText",
+				"notVisitedTooltip" : "Not Visited",
 				"visitedTooltip" : "Visited"
 			}
 		}
@@ -127,7 +127,7 @@
 					}
 				},
 				"onEmptyMessage" : "{Magic Air Mushroom}\n\nThe Magic Air Mushroom gives Expert Air Magic until the end of the week...\n\nSince you already have Expert Air Magic, the mushroom can't help you.",
-				"notVisitedTooltip" : "@mapObject.wake-of-gods.mapobjects.magicmushrooms.airMagicMushroom.airMagicMushroom.notVisitedText",
+				"notVisitedTooltip" : "Not Visited",
 				"visitedTooltip" : "Visited"
 			}
 		}
@@ -193,7 +193,7 @@
 					}
 				},
 				"onEmptyMessage" : "{Magic Earth Mushroom}\n\nThe Magic Earth Mushroom gives Expert Earth Magic until the end of the week...\n\nSince you already have Expert Earth Magic, the mushroom can't help you.",
-				"notVisitedTooltip" : "@mapObject.wake-of-gods.mapobjects.magicmushrooms.earthMagicMushroom.earthMagicMushroom.notVisitedText",
+				"notVisitedTooltip" : "Not Visited",
 				"visitedTooltip" : "Visited"
 			}
 		}
@@ -260,7 +260,7 @@
 					}
 				},
 				"onEmptyMessage" : "{Magic Fire Mushroom}\n\nThe Magic Fire Mushroom gives Expert Fire Magic until the end of the week...\n\nSince you already have Expert Fire Magic, the mushroom can't help you.",
-				"notVisitedTooltip" : "@mapObject.wake-of-gods.mapobjects.magicmushrooms.fireMagicMushroom.fireMagicMushroom.notVisitedText",
+				"notVisitedTooltip" : "Not Visited",
 				"visitedTooltip" : "Visited"
 			}
 		}

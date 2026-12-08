@@ -3,14 +3,16 @@
 	"modType" : "Expansion",
 	"author" : "WoG Team & epigones",
 	"contact" : "http://forum.vcmi.eu/index.php",
-	"version" : "9.2.01",
-	"translations" : [
-		"config/translations/rewardableTooltips.json"
-	],
+	"version" : "9.2.02",
 	"compatibility" : {
 		"min" : "1.8.0"
 	},
 	"changelog" : {
+		"9.2.02" : [
+			"Fixed excessive treasure chest spawning on random maps while retaining legacy identifiers.",
+			"Fixed fallen column masks and underground mountain classification in WoG Graphic Fix.",
+			"Simplified adventure map object tooltip definitions."
+		],
 		"9.2.01" : [
 			"Reduced redundant identifier scope diagnostics in Enhanced War Machines, Stack Experience, Vivid Battlefields, Death Chamber and WoG scenarios.",
 			"Resolved Ammo Cart identifier collisions in the Hirki's Plus Patch compatibility submod and its Factory integration; retained legacy identifiers as compatibility aliases."
