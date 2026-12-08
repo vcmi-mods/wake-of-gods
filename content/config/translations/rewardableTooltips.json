@@ -1,0 +1,12 @@
+{
+	"mapObject.wake-of-gods.mapobjects.artificer.artificer.artificer.notVisitedText": "{(not tired)}",
+	"mapObject.wake-of-gods.mapobjects.deathchamber.deathChamber.deathChamber.notVisitedText": "Death Chamber (Not visited)",
+	"mapObject.wake-of-gods.mapobjects.fishingwell.fishingWell.fishingWell.notVisitedText": "Fishing Well — fishing available this week",
+	"mapObject.wake-of-gods.mapobjects.forgottenshrine.forgottenShrine.forgottenShrine.notVisitedText": "(Not visited)",
+	"mapObject.wake-of-gods.mapobjects.magicmushrooms.airMagicMushroom.airMagicMushroom.notVisitedText": "Not Visited",
+	"mapObject.wake-of-gods.mapobjects.magicmushrooms.earthMagicMushroom.earthMagicMushroom.notVisitedText": "Not Visited",
+	"mapObject.wake-of-gods.mapobjects.magicmushrooms.fireMagicMushroom.fireMagicMushroom.notVisitedText": "Not Visited",
+	"mapObject.wake-of-gods.mapobjects.magicmushrooms.waterMagicMushroom.waterMagicMushroom.notVisitedText": "Not Visited",
+	"mapObject.wake-of-gods.mapobjects.palaceofdreams.palaceOfDreams.palaceOfDreams.notVisitedText": "Ready to play",
+	"mapObject.wake-of-gods.maps.gorynychLair.gorynychLair.notVisitedText": "(Do not enter)"
+}

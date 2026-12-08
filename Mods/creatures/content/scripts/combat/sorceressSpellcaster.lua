@@ -1,4 +1,4 @@
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 
@@ -47,7 +47,7 @@ function Script:onAfterAttack(server, battle, unit, other, payload)
 
     local count = unit:getCount()
     local chance = math.min(100, 20 + 2 * count)
-    if not server:rollCombatAbility(battle, unit, chance) then return end
+    if not server:rollAbility(battle, unit, chance) then return end
 
     local spell = LIBRARY:getSpellByName("core:" .. chooseSpell(server, spellGroup(count)))
     if not spell then

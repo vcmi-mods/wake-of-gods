@@ -29,7 +29,6 @@
 				"rmg" : {
 					"value" : 2147483647,
 					"zoneLimit" : 0,
-					"mapLimit" : 0,
 					"rarity" : 0
 				}
 			}

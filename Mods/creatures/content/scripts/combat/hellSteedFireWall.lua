@@ -1,5 +1,5 @@
 
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 
@@ -59,7 +59,7 @@ function Script:onAfterAttack(server, battle, unit, other, payload)
         return
     end
 
-    if not server:rollCombatAbility(battle, unit, chance) then
+    if not server:rollAbility(battle, unit, chance) then
         return
     end
 
@@ -78,9 +78,25 @@ function Script:onAfterAttack(server, battle, unit, other, payload)
     local side = unit:getSide()
     local hexes = self:getFirewallHexes(other)
 
+    local placed = false
     for _, hex in ipairs(hexes) do
-        self:makeFirewall(server, battle, hex, spell, side, power)
+        -- Match ordinary Fire Wall placement: do not overlap an obstacle,
+        -- except for a moat. The target unit itself is intentionally allowed.
+        local clear = hex:isValid()
+        if clear then
+            for _, obstacle in ipairs(battle:getObstaclesOnPos(hex, false)) do
+                if obstacle:getObstacleType() ~= ENUM.ObstacleType.moat then
+                    clear = false
+                    break
+                end
+            end
+        end
+        if clear then
+            self:makeFirewall(server, battle, hex, spell, side, power)
+            placed = true
+        end
     end
+    if not placed then return end
 
     -- Battle log message.
     local message = self.messagePlural or "wake-of-gods.creatures.battleLog.hellSteed.fireWall.plural"

@@ -11,6 +11,14 @@
 				"type" : "OPENING_BATTLE_SPELL",
 				"subtype" : "summonRedDragon",
 				"val" : 1
+			},
+			"positiveDragonMorale" : {
+				"type" : "MORALE",
+				"val" : 1,
+				"valueType" : "AT_LEAST",
+				"limiters" : [
+					"DRAGON_NATURE"
+				]
 			}
 		},
 		"graphics" : {

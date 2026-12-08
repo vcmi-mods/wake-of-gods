@@ -9,7 +9,7 @@
 -- UNTIL_BEING_ATTACKED expires on defender when damage is applied.
 -- An onAfterAttacked fallback removes it even if damage is zero.
 
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, { __index = Base })
 Script.__index = Script
 

@@ -1,5 +1,5 @@
 {
-	"exheroes:catapultClone" : {
+	"skillmasters:catapultClone" : {
 		"targetCondition" : {
 			"noneOf" : {
 				"wake-of-gods.mapobjects.enhanced-war-machines-i.catapultfield:creature.fieldCatapult1" : "absolute",
