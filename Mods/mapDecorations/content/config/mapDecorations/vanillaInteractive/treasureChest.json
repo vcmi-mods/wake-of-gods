@@ -1,43 +1,43 @@
 {
-	"core:treasureChest": {
-		"types": {
-			"treasureChest": {
-				"compatibilityIdentifiers": {
-					"appendItems": [
+	"core:treasureChest" : {
+		"types" : {
+			"treasureChest" : {
+				"compatibilityIdentifiers" : {
+					"appendItems" : [
 						"zchst2",
 						"zchst3",
 						"zchst4"
 					]
 				},
-				"templates": {
-					"zchst2": {
-						"animation": "objects/zchst2.def",
-						"mask": [
+				"templates" : {
+					"zchst2" : {
+						"animation" : "objects/zchst2.def",
+						"mask" : [
 							"VA"
 						],
-						"visitableFrom": [
+						"visitableFrom" : [
 							"+++",
 							"+-+",
 							"+++"
 						]
 					},
-					"zchst3": {
-						"animation": "objects/zchst3.def",
-						"mask": [
+					"zchst3" : {
+						"animation" : "objects/zchst3.def",
+						"mask" : [
 							"VA"
 						],
-						"visitableFrom": [
+						"visitableFrom" : [
 							"+++",
 							"+-+",
 							"+++"
 						]
 					},
-					"zchst4": {
-						"animation": "objects/zchst4.def",
-						"mask": [
+					"zchst4" : {
+						"animation" : "objects/zchst4.def",
+						"mask" : [
 							"VA"
 						],
-						"visitableFrom": [
+						"visitableFrom" : [
 							"+++",
 							"+-+",
 							"+++"
