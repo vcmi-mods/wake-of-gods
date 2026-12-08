@@ -881,7 +881,7 @@
 				"onEmptyMessage" : "{Fishing Well}\n\nYou're too exhausted to fish right now. Try in the morning.",
 				"guardsLayout" : "default",
 				"onGuardedMessage" : "{Fishing Well}\n\nAfter spending several lazy hours fishing in the well, you're totally unprepared for what suddenly emerges!\n\nDo you want to fight the creatures? Fishing requires at least one movement point.",
-				"notVisitedTooltip" : "@mapObject.wake-of-gods.mapobjects.fishingwell.fishingWell.fishingWell.notVisitedText",
+				"notVisitedTooltip" : "Fishing Well — fishing available this week",
 				"visitedTooltip" : "Fished-out Well — return next week",
 				"showScoutedPreview" : false
 			}
