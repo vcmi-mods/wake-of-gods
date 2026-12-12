@@ -228,5 +228,7 @@
 	"object.wake-of-gods.woggraphicfix.wf_mapobjects.emptyObjects.name": "Leeres Objekt",
 	"object.wake-of-gods.woggraphicfix.wf_mapobjects.wgfFireflies.name": "Glühwürmchen",
 	"artifact.wake-of-gods.artifacts.goldTowerArrow.name": "Goldener Turmpfeil",
-	"mod.name": "In The Wake of Gods"
+	"mod.name": "In The Wake of Gods",
+	"mapObject.wake-of-gods.mapobjects.almshouse.almsHouse.almsHouse.name": "Almosenhaus",
+	"object.wake-of-gods.mapobjects.almshouse.almsHouse.name": "Almosenhaus"
 }
