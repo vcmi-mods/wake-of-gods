@@ -21,12 +21,12 @@
 		"config/town.json"
 	],
 	"translations" : [
-		"translations/english.json"
+		"translations/hppCartEnglish.json"
 	],
 	"polish" : {
 		"name" : "Rozwój wozu HPP",
 		"translations" : [
-			"translations/polish.json"
+			"translations/hppCartPolish.json"
 		],
 		"description" : "Opcjonalny moduł zgodności wozu z amunicją."
 	}

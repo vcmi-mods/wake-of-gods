@@ -34,6 +34,23 @@ def runtime_english(root):
     return result
 
 
+def normalize_ewm_cart_export(root):
+    base_path = resolve_ci(root, "Mods/mapObjects/Mods/enhanced-war-machines-i/Content/translations/english.json")
+    if base_path is None:
+        return
+    target = resolve_ci(root, "content/translation/english.json")
+    if target is None or not target.is_file() or not base_path.is_file():
+        raise FileNotFoundError("Missing EWM canonical English resource")
+    base = jstyleson.loads(base_path.read_text(encoding="utf-8-sig"))
+    data = jstyleson.loads(target.read_text(encoding="utf-8-sig"))
+    keys = ["artifact.wake-of-gods.mapobjects.enhanced-war-machines-i.cartLevel%d.description" % n for n in range(2, 6)]
+    if not all(isinstance(base.get(k), str) and base[k] for k in keys):
+        raise ValueError("Missing EWM base cart descriptions")
+    if any(data.get(k) != base[k] for k in keys):
+        data.update({k: base[k] for k in keys})
+        target.write_text(json.dumps(data, ensure_ascii=False, indent="\t", separators=(",", " : ")) + "\n", encoding="utf-8")
+
+
 def refresh(source, root):
     source, root = source.resolve(), root.resolve()
     protected = runtime_english(root)
@@ -59,6 +76,7 @@ def refresh(source, root):
         path.write_text(json.dumps(data, ensure_ascii=False, indent='\t', separators=(',', ' : ')) + '\n', encoding='utf-8')
         print(f'Preserved authored/previous English entries: {path.relative_to(root)}')
     runtime_english(root)
+    normalize_ewm_cart_export(root)
 
 
 if __name__ == '__main__':
