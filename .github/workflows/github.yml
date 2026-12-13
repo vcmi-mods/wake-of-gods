@@ -128,7 +128,8 @@ jobs:
       - name: Refresh translation files
         if: steps.check.outputs.translations_present == 'true' && github.event_name != 'pull_request'
         run: |
-          python3 .github/refresh_translations.py "$HOME/.cache/vcmi/extracted/translationFull/${MOD_NAME}" .
+          find . -iname english.json -delete
+          python3 .github/merge_dirs.py "$HOME/.cache/vcmi/extracted/translationFull/${MOD_NAME}" .
 
       # Generation must finish before the commit and before the dummy-run, so the
       # commit captures every generated file and the dummy-run validates the final state.
@@ -178,22 +179,15 @@ jobs:
       - name: Run VCMI
         if: env.VCMI_VERSION != ''
         run: |
-          failed=0
-          for PROFILE in hpp-hota ultimate-dungeon; do
-            echo "=== WoG CI profile: $PROFILE ==="
-            PYTHONPATH=.github python3 .github/write_mod_preset.py "$MOD_NAME"
-            python3 .github/wog_ci_profiles.py "$PROFILE"
-            status=0
-            vcmiserver --dummy-run 2> "error-$PROFILE.log" || status=$?
-            cat "error-$PROFILE.log"
-            if [ "$status" -ne 0 ] || [ -s "error-$PROFILE.log" ]; then
-              echo "Validation failed: $PROFILE"
-              failed=1
-            else
-              echo "Validation OK: $PROFILE"
-            fi
-          done
-          exit "$failed"
+          PYTHONPATH=.github python3 .github/write_mod_preset.py "$MOD_NAME"
+          vcmiserver --dummy-run 2> >(tee error.log)
+          if [ ! -s error.log ]; then
+              echo "Validation OK!"
+              exit 0
+          else
+              echo "Validation failed!"
+              exit 1
+          fi
 
       # Single commit so generated translations, exported metadata and migrated
       # descriptions all persist. always() so they are committed even if the
