@@ -1,7 +1,7 @@
 {
-	"hota.highlandsterrain:spruces": {
-		"templates": {
-			"appendItems": [
+	"hota.highlandsterrain:spruces" : {
+		"templates" : {
+			"appendItems" : [
 				"WFcher07",
 				"WFchew09"
 			]
