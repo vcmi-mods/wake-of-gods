@@ -1,50 +1,4 @@
 {
-	"bones1" : {
-		"biome" : {
-			"terrain" : [
-				"sand",
-				"rough"
-			],
-			"objectType" : "animal"
-		},
-		"templates" : [
-			"bone00",
-			"bone03",
-			"bone04"
-		]
-	},
-	"bones2" : {
-		"biome" : {
-			"terrain" : [
-				"sand",
-				"rough"
-			],
-			"objectType" : "animal"
-		},
-		"templates" : [
-			"bone01",
-			"bone02",
-			"bone05",
-			"bone06",
-			"bone07",
-			"bone08"
-		]
-	},
-	"jaws" : {
-		"biome" : {
-			"terrain" : [
-				"sand",
-				"rough"
-			],
-			"objectType" : "animal"
-		},
-		"templates" : [
-			"jaws00",
-			"jaws01",
-			"jaws02",
-			"jaws03"
-		]
-	},
 	"fireflies" : {
 		"biome" : {
 			"terrain" : [
@@ -57,65 +11,10 @@
 			"wfirefly1"
 		]
 	},
-	"wogCactus" : {
-		"biome" : {
-			"terrain" : [
-				"sand"
-			],
-			"objectType" : "plant"
-		},
-		"templates" : [
-			"CactW00",
-			"CactW01",
-			"CactW02",
-			"wcac02",
-			"wcac03",
-			"wcac04",
-			"wcac07"
-		]
-	},
-	"wogCanyon" : {
-		"biome" : {
-			"terrain" : "rough",
-			"objectType" : "crater"
-		},
-		"templates" : [
-			"avlglly1"
-		]
-	},
 	"core:templateSet38" : {
 		"templates" : {
-			"appendItems" : [
-				"AVLXds08",
-				"AVLXds09",
-				"avlxds13"
-			]
+			"append" : "avlxds13"
 		}
-	},
-	"wogHills" : {
-		"biome" : {
-			"terrain" : [
-				"dirt"
-			],
-			"objectType" : "rock"
-		},
-		"templates" : [
-			"avlxdt10",
-			"avlxdt12",
-			"avlxdt13",
-			"avlxdt14",
-			"avlxdt15"
-		]
-	},
-	"wgfSunflowers" : {
-		"biome" : {
-			"terrain" : "grass",
-			"objectType" : "plant"
-		},
-		"templates" : [
-			"WFsunf0",
-			"WFsunf1"
-		]
 	},
 	"core:templateSet7" : {
 		"templates" : {
@@ -137,70 +36,6 @@
 			"append" : "avlxgr13"
 		}
 	},
-	"waterLillies" : {
-		"biome" : {
-			"terrain" : "water",
-			"objectType" : "plant"
-		},
-		"templates" : [
-			"wtlily00",
-			"wtlily01",
-			"wtlily02",
-			"wtlily03",
-			"wtlily04",
-			"wtlily05",
-			"wtlily06",
-			"wtlily07",
-			"wtlily08",
-			"wtlily09"
-		]
-	},
-	"wogDirtLake" : {
-		"biome" : {
-			"terrain" : "dirt",
-			"objectType" : "lake"
-		},
-		"templates" : [
-			"pud0",
-			"pud1",
-			"pud2",
-			"pud3",
-			"pud4",
-			"pud5",
-			"pud6",
-			"pud7",
-			"AVLlk2d0",
-			"AVLlk3d0"
-		]
-	},
-	"wogGrassLake" : {
-		"biome" : {
-			"terrain" : "grass",
-			"objectType" : "lake"
-		},
-		"templates" : [
-			"AVLlk1g0",
-			"AVLlk2g0",
-			"AVLlk3g0"
-		]
-	},
-	"wogSnowLake" : {
-		"biome" : {
-			"terrain" : "snow",
-			"objectType" : "lake"
-		},
-		"templates" : [
-			"spdl00",
-			"spdl01",
-			"spdl02",
-			"spdl03",
-			"spdl04",
-			"spdl05",
-			"spdl06",
-			"spdl07"
-		]
-	},
-
 	"wogUnderLake" : {
 		"biome" : {
 			"terrain" : "subterra",
@@ -213,53 +48,6 @@
 			"unlake2",
 			"unlake3",
 			"unlake4"
-		]
-	},
-	"wogSwampLake" : {
-		"biome" : {
-			"terrain" : "swamp",
-			"objectType" : "lake"
-		},
-		"templates" : [
-			"wf_bog0",
-			"wf_bog1",
-			"wf_bog2",
-			"wf_bog3",
-			"AVLlk1s0",
-			"AVLlk2s0",
-			"AVLlk3s0"
-		]
-	},
-	"wogRoughLake" : {
-		"biome" : {
-			"terrain" : "rough",
-			"objectType" : "lake"
-		},
-		"templates" : [
-			"RLAKE00",
-			"rlake01",
-			"rlake02",
-			"AVLlk1r",
-			"rkacdlk0",
-			"rkacdlk1",
-			"rkacdlk2",
-			"rkacdlk3",
-			"rkacdlk4"
-		]
-	},
-	"roughMountains" : {
-		"biome" : {
-			"terrain" : "rough",
-			"objectType" : "mountain"
-		},
-		"templates" : [
-			"RKMN1",
-			"RKMN2",
-			"RKMN3",
-			"RKMN4",
-			"RKMN5",
-			"RKMN6",
-			"RKWF1"
 		]
 	},
 	"grassMountains1" : {
@@ -290,86 +78,6 @@
 			"avlmtgs6"
 		]
 	},
-	"wogSwampMountains" : {
-		"biome" : {
-			"terrain" : "swamp",
-			"objectType" : "mountain"
-		},
-		"templates" : [
-			"SWMN01",
-			"SWMN02",
-			"SWMN03",
-			"SWMN04",
-			"SWMN05",
-			"SWMN06",
-			"swmn07",
-			"swwt0",
-			"swwt1",
-			"swwt2",
-			"swwt3",
-			"swwt4",
-			"swwt5"
-		]
-	},
-	"dirtMountains" : {
-		"biome" : {
-			"terrain" : "dirt",
-			"objectType" : "mountain"
-		},
-		"templates" : [
-			"wfdirt01",
-			"wfdirt02",
-			"wfdirt03",
-			"wfdirt04",
-			"wfdirt05",
-			"wfdirt06",
-			"wfdirt07",
-			"wfdirt08"
-		]
-	},
-	"dirtMountains2" : {
-		"biome" : {
-			"terrain" : "dirt",
-			"objectType" : "mountain"
-		},
-		"templates" : [
-			"WFDirS1",
-			"WFDirS2",
-			"WFDirS3",
-			"WFDirS4",
-			"WFDirS5",
-			"WFDirS6"
-		]
-	},
-	"sandMountains" : {
-		"biome" : {
-			"terrain" : "sand",
-			"objectType" : "mountain"
-		},
-		"templates" : [
-			"wfdn01",
-			"wfdn02",
-			"wfdn03",
-			"wfdn04",
-			"wfdn05",
-			"wfdn06",
-			"zsdmn"
-		]
-	},
-	"snowMountains" : {
-		"biome" : {
-			"terrain" : "snow",
-			"objectType" : "mountain"
-		},
-		"templates" : [
-			"wfsnmt01",
-			"wfsnmt02",
-			"wfsnmt03",
-			"wfsnmt04",
-			"wfsnmt05",
-			"wfsnmt06"
-		]
-	},
 	"snowMountains2" : {
 		"biome" : {
 			"terrain" : "snow",
@@ -386,63 +94,6 @@
 			"mntice07"
 		]
 	},
-	"lavaMountains" : {
-		"biome" : {
-			"terrain" : "lava",
-			"objectType" : "mountain"
-		},
-		"templates" : [
-			"WFlv00",
-			"WFlv01",
-			"WFlv02",
-			"WFlv03",
-			"WFlv04",
-			"WFlv05",
-			"WFlv06",
-
-			"ZLRmnt00",
-			"ZLRmnt01",
-			"ZLRmnt02",
-			"ZLRmnt03",
-			"ZLRmnt04",
-			"ZLRmnt05",
-
-			"zlrarc00"
-		]
-	},
-	"subterraMountains" : {
-		"biome" : {
-			"terrain" : "subterra",
-			"objectType" : "mountain"
-		},
-		"templates" : [
-			"wfsbmn00",
-			"wfsbmn01",
-			"wfsbmn02",
-			"wfsbmn03",
-			"wfsbmn04",
-			"wfsbmn05",
-			"wfsbmn10",
-			"wfsbrk00",
-			"wfsbrk01",
-			"wfsbrk02",
-			"wfsbrk03",
-			"wfsbrk04",
-			"wfsbrk05"
-		]
-	},
-	"lavaFires" : {
-		"biome" : {
-			"terrain" : "lava",
-			"alignment" : "evil",
-			"objectType" : "tree"
-		},
-		"templates" : [
-			"FRTR00",
-			"FRTR01",
-			"FRTR02"
-		]
-	},
 	"wgfSwampMushrooms" : {
 		"biome" : {
 			"terrain" : "swamp",
@@ -450,45 +101,12 @@
 		},
 		"templates" : [
 			"wmshr00",
-			"wmshr01",
-			"wmshr02",
 			"wmshr03",
-			"wmshr04",
-			"wmshr05",
-			"wmshr06"
-		]
-	},
-	"wgfMushrooms1" : {
-		"biome" : {
-			"terrain" : [
-				"subterra",
-				"swamp"
-			],
-			"objectType" : "plant"
-		},
-		"templates" : [
+			"wmshr06",
 			"wmshr07",
-			"wmshr08",
 			"wmshr09",
-			"wmshr10"
-		]
-	},
-	"wgfMushrooms2" : {
-		"biome" : {
-			"terrain" : [
-				"subterra",
-				"swamp"
-			],
-			"objectType" : "plant"
-		},
-		"templates" : [
 			"wmshrx00",
-			"wmshrx01",
-			"wmshrx02",
-			"wmshrx03",
-			"wmshrx04",
-			"wmshrx05",
-			"wmshrx06"
+			"wmshrx05"
 		]
 	},
 	"core:greenOakTrees" : {
@@ -499,34 +117,6 @@
 				"avlsptr11"
 			]
 		}
-	},
-	"wgfGrassPine" : {
-		"biome" : {
-			"terrain" : "grass",
-			"objectType" : "tree"
-		},
-		"templates" : [
-			"pin01",
-			"pin02",
-			"pin03",
-			"pin04",
-			"pin05",
-			"pin06",
-			"pin07",
-			"pin08",
-			"pin09",
-			"pin10",
-			"pin11",
-			"pin12",
-			"pin13",
-			"pin14",
-			"pin15",
-			"pin16",
-			"avlpntr10",
-			"avlpntr11",
-			"avlspt10",
-			"avlspt11"
-		] // TODO: Spawn last 2 on dirt, also?
 	},
 	"core:autumnOakTrees" : {
 		"templates" : {
@@ -570,67 +160,6 @@
 			"avlaca15"
 		]
 	},
-	"wgfWillowTrees" : {
-		"biome" : {
-			"terrain" : "swamp",
-			"objectType" : "tree"
-		},
-		"templates" : [
-			"AVLwlw00",
-			"AVLwlw01",
-			"AVLwlw02",
-			"AVLwlw03",
-			"AVLwlw04",
-			"AVLwlw05",
-			"avlwlw10",
-			"avlwlw20",
-			"avlwlw30",
-			"avlwlw40",
-			"avlwlw50"
-		]
-	},
-	"snowPine" : {
-		"biome" : {
-			"terrain" : "snow",
-			"objectType" : "tree"
-		},
-		"templates" : [
-			"wfpsn00",
-			"wfpsn01",
-			"wfpsn02",
-			"wfpsn03",
-			"wfpsn04",
-			"wfpsn05",
-			"wfpsn06",
-			"wfpsn07",
-			"wfpsn08",
-			"wfpsn09",
-			"wfpsn10",
-			"wfpsn11",
-			"wfpsn12",
-			"wfpsn13",
-			"wfpsn14",
-			"wfpsn15",
-			"avlsntr10",
-			"avlsntr11",
-			"avlsnt10",
-			"avlsnt11"
-		]
-	},
-	"wgfIceReef" : {
-		"biome" : {
-			"terrain" : "water",
-			"objectType" : "rock"
-		},
-		"templates" : [
-			"wicebr03",
-			"wicebr09",
-			"wicebr10",
-			"wicebr11",
-			"wicebr12",
-			"wicebr13"
-		]
-	},
 	"subMineralsTeal" : {
 		"biome" : {
 			"terrain" : "subterra",
@@ -657,24 +186,6 @@
 			"uncrv03",
 			"uncrv04",
 			"uncrv05"
-		]
-	},
-	"wogWaterRock" : {
-		"biome" : {
-			"terrain" : "water",
-			"objectType" : "rock"
-		},
-		"templates" : [
-			"wfarkw",
-			"wicebr00",
-			"wicebr01",
-			"wicebr02",
-			"wicebr03",
-			"wicebr04",
-			"wicebr05",
-			"wicebr06",
-			"wicebr07",
-			"wicebr08"
 		]
 	},
 	"sandRock" : {
@@ -738,62 +249,8 @@
 			"ZLR08",
 			"ZLR09",
 			"ZLR10",
-			"ZLR11"
-		]
-	},
-	"roughRock" : {
-		"biome" : {
-			"terrain" : "rough",
-			"objectType" : "rock"
-		},
-		"templates" : [
-			"AVLbuzr0",
-			"AVLbuzr1",
-			"AVLbuzr2"
-		]
-	},
-	"dirtRock" : {
-		"biome" : {
-			"terrain" : "dirt",
-			"objectType" : "rock"
-		},
-		"templates" : [
-			"avlrk0d0",
-			"avlrk1d0",
-			"avlrk2d0",
-			"avlrk4d0"
-		]
-	},
-	"snowRock" : {
-		"biome" : {
-			"terrain" : "snow",
-			"objectType" : "rock"
-		},
-		"templates" : [
-			"zdec00",
-			"zdec01",
-			"zdec02"
-		]
-	},
-	"swampRock" : {
-		"biome" : {
-			"terrain" : "swamp",
-			"objectType" : "rock"
-		},
-		"templates" : [
-			"avlrk7s0",
-			"avlrk8s0",
-			"avlrk9s0"
-		]
-	},
-	"roughCrater" : {
-		"biome" : {
-			"terrain" : "rough",
-			"objectType" : "rock"
-		},
-		"templates" : [
-			"RKVC00",
-			"RKVC01"
+			"ZLR11",
+			"zlrarc00"
 		]
 	},
 	"lavaStone" : {
@@ -810,24 +267,6 @@
 			"WFLR05",
 			"WFLR06",
 			"WFLR07"
-		]
-	},
-	"pillars" : {
-		"biome" : {
-			"terrain" : "grass",
-			"alignment" : "good",
-			"objectType" : "structure"
-		},
-		"templates" : [
-			"wfpilr00",
-			"wfpilr01",
-			"wfpilr02",
-			"wfpilr03",
-			"wfpilr04",
-			"wfpilr05",
-			"wfpilr06",
-			"wfpilr07",
-			"wfpilr08"
 		]
 	},
 	"wgfSwampPillars" : {
@@ -859,57 +298,15 @@
 		},
 		"templates" : [
 			"wfdess0",
-			"wfdess1",
-			"wfdess2",
-			"wfdess3",
 			"wfdess4",
-			"wfdess5",
-			"wfdess6",
 			"wfdess7",
 			"wfdess8",
-			"wfdess9",
-			"wfdess00",
-			"wfdess01",
 			"wfdess02",
-			"wfdess03",
-			"wfdess04",
-			"wfdess05",
-			"wfdess06",
 			"wfdess07",
-			"wfdess08",
-			"wfdess10",
-			"wfdess11",
-			"wfdess12",
 			"wfdess13",
-			"wfdess14",
-			"wfdess15",
-			"wfdess16",
-			"wfdess17",
-			"wfdess18",
 			"wfdess19",
-			"wfdess20",
-			"wfdess21",
-			"wfdess22",
-			"wfdess23",
 			"wfdess24",
-			"wfdess25",
-			"wfdess26",
-			"wfdess27",
-			"wfdess28",
 			"wfdess29"
-		]
-	},
-	"wgfSandDunes" : {
-		"biome" : {
-			"terrain" : "sand",
-			"objectType" : "rock"
-		},
-		"templates" : [
-			"avldun31",
-			"avldun32",
-			"avldun33",
-			"avldun34",
-			"avldun35"
 		]
 	},
 	"core:sandCraters" : {
@@ -942,74 +339,6 @@
 			"desveg05"
 		]
 	},
-	"wgfGrassShrub" : {
-		"biome" : {
-			"terrain" : "grass",
-			"objectType" : "plant"
-		},
-		"templates" : [
-			"whwp01",
-			"whwp02",
-			"whwp03",
-			"whwp04"
-		]
-	},
-	"wgfSwampShrub1" : {
-		"biome" : {
-			"terrain" : "swamp",
-			"objectType" : "plant"
-		},
-		"templates" : [
-			"avls02s1",
-			"AVLswp80",
-			"AVLswp90",
-			"AVLswp91"
-		]
-	},
-	"wgfSwampShrub2" : {
-		"biome" : {
-			"terrain" : "swamp",
-			"objectType" : "plant"
-		},
-		"templates" : [
-			"wcattail00",
-			"wcattail01",
-			"wctail0",
-			"wctail1"
-		]
-	},
-
-	"wgfSnowShrub" : {
-		"biome" : {
-			"terrain" : "snow",
-			"objectType" : "plant"
-		},
-		"templates" : [
-			"AVLs0sn0",
-			"AVLs1sn0",
-			"AVLs2sn0",
-			"AVLs3sn0",
-			"AVLs4sn0",
-			"AVLs5sn0",
-			"AVLs6sn0",
-			"AVLs7sn0"
-		]
-	},
-
-	"wgfRoughShrub" : {
-		"biome" : {
-			"terrain" : "rough",
-			"objectType" : "plant"
-		},
-		"templates" : [
-			"AVLSH6R0",
-			"AVLSHR90",
-			"wgfavlsh9x0",
-			"avlsh9r1",
-			"avlsh9r2",
-			"avlsh9r3"
-		]
-	},
 	"wgfRoughShrubGreen" : {
 		"biome" : {
 			"terrain" : "rough",
@@ -1026,40 +355,6 @@
 			"RKBSH07",
 			"RKBSH08",
 			"RKBSH09"
-		]
-	},
-	"stumps" : {
-		"biome" : {
-			"terrain" : [
-				"snow"
-			],
-			"objectType" : "other"
-		},
-		"templates" : [
-			"avlp3sn0",
-			"avlp4sn0"
-		]
-	},
-	"wgfSandTrees" : {
-		"biome" : {
-			"terrain" : "sand",
-			"objectType" : "tree"
-		},
-		"templates" : [
-			"WFplm00",
-			"WFplm01",
-			"WFplm02",
-			"WFplm03",
-			"WFplm04",
-			"WFplm05",
-			"WFplm06",
-			"WFplm07",
-			"WFplm08",
-			"WFplm09",
-			"WFplm10",
-			"WFplm11",
-			"WFplm12",
-			"WFplm13"
 		]
 	},
 	"wgfRoughTrees" : {
@@ -1098,56 +393,23 @@
 			"wfdrtr12"
 		]
 	},
-	"wgfSnowCracks" : {
-		"biome" : {
-			"terrain" : "snow",
-			"objectType" : "crater"
-		},
-		"templates" : [
-			"avlctsn1",
-			"avlctsn2",
-			"avlctsn3",
-			"avlctsn4",
-			"avlctsn5",
-			"avlctsn6"
-		]
-	},
-	"wgfRedFlowers" : {
-		"biome" : {
-			"terrain" : "grass",
-			"objectType" : "plant"
-		},
-		"templates" : [
-			"wfflw00",
-			"wfflw01",
-			"wfflw08"
-		]
-	},
-	"wgfCreamFlowers" : {
-		"biome" : {
-			"terrain" : "grass",
-			"objectType" : "plant"
-		},
-		"templates" : [
-			"wfflw02",
-			"wfflw03",
-			"wfflw04",
-			"avlf15g0",
-			"avlf16g0"
-		]
-	},
 	"wgfTealFlowers" : {
 		"biome" : {
-			"terrain" : [
-				"grass",
-				"swamp"
-			],
+			"terrain" : "grass",
 			"objectType" : "plant"
 		},
 		"templates" : [
 			"wfflw05",
 			"wfflw06",
-			"wfflw07",
+			"wfflw07"
+		]
+	},
+	"wgfTealFlowersSwamp" : {
+		"biome" : {
+			"terrain" : "swamp",
+			"objectType" : "plant"
+		},
+		"templates" : [
 			"avlf13g0",
 			"avlf14g0"
 		]
@@ -1162,29 +424,6 @@
 			"avlfrtr00",
 			"avlfrtr01",
 			"avlfrtr02"
-		]
-	},
-	"wgfSwampHills" : {
-		"biome" : {
-			"terrain" : "swamp",
-			"objectType" : "plant"
-		},
-		"templates" : [
-			"avlwlw10",
-			"avlwlw20",
-			"avlwlw30"
-		]
-	},
-	"wgfSwampShrubs" : {
-		"biome" : {
-			"terrain" : "swamp",
-			"objectType" : "plant"
-		},
-		"templates" : [
-			"wcattail00",
-			"wcattail01",
-			"wctail0",
-			"wctail1"
 		]
 	},
 	"wgfBirchTrees" : {
@@ -1207,16 +446,6 @@
 			"birch12",
 			"birch13",
 			"birch14"
-		]
-	},
-	"wgfSwampTrees" : {
-		"biome" : {
-			"terrain" : "swamp",
-			"objectType" : "tree"
-		},
-		"templates" : [
-			"AVLSWMP0",
-			"AVLSWMP1"
 		]
 	},
 	"wgfDeadTrees" : {
@@ -1295,30 +524,7 @@
 			"mangro09",
 			"mangro10",
 			"mangro11",
-			"mangro12",
-			"mangro13"
-		]
-	},
-	"wgfWaterLakeOnLava" : {
-		"biome" : {
-			"terrain" : "lava",
-			"level" : "surface",
-			"objectType" : "lake"
-		},
-		"templates" : [
-			"Zdec0016",
-			"Zdec0017"
-		]
-	},
-	"wgfSnowOutcropping" : {
-		"biome" : {
-			"terrain" : "snow",
-			"objectType" : "other"
-		},
-		"templates" : [
-			"AVLo1sn0",
-			"AVLo2sn0",
-			"AVLo3sn0"
+			"mangro12"
 		]
 	},
 	"wgfLavaOutcropping" : {
@@ -1332,28 +538,6 @@
 			"avlocLV1",
 			"avlocLV2",
 			"avlocLV3"
-		]
-	},
-	"wgfRuins" : {
-		"biome" : {
-			"terrain" : [
-				"grass",
-				"dirt"
-			],
-			"level" : "surface",
-			"objectType" : "structure"
-		},
-		"templates" : [
-			"WFdest05",
-			"WFdest06",
-			"WFdest07",
-			"WFdest08",
-			"WFdest09",
-			"WFdest10",
-			"WFdest11",
-			"WFdest12",
-			"WFdest13",
-			"WFdest14"
 		]
 	},
 	"wgfBurnedHouses" : {
@@ -1376,13 +560,338 @@
 			"objectType" : "rock"
 		},
 		"templates" : [
-			"AVLmd1l0",
 			"AVLmd2l0",
 			"AVLmd3l0",
 			"AVLmd4l0",
 			"AVLmd5l0",
 			"AVLmd6l0"
 		]
+	},
+	"core:cactus" : {
+		"templates" : {
+			"appendItems" : [
+				"CactW00",
+				"CactW01",
+				"CactW02",
+				"wcac02",
+				"wcac03",
+				"wcac04",
+				"wcac07"
+			]
+		}
+	},
+	"core:roughCraters" : {
+		"templates" : {
+			"append" : "avlglly1"
+		}
+	},
+	"core:templateSet17" : {
+		"templates" : {
+			"appendItems" : [
+				"avlxdt12",
+				"avlxdt13",
+				"avlxdt14",
+				"avlxdt15"
+			]
+		}
+	},
+	"core:templateSet34" : {
+		"templates" : {
+			"appendItems" : [
+				"avldun31",
+				"avldun32",
+				"avldun33",
+				"avldun34",
+				"avldun35"
+			]
+		}
+	},
+	"core:sandPalms" : {
+		"templates" : {
+			"appendItems" : [
+				"WFplm00",
+				"WFplm04",
+				"WFplm08",
+				"WFplm13"
+			]
+		}
+	},
+	"core:templateSet59" : {
+		"templates" : {
+			"appendItems" : [
+				"pin01",
+				"pin09",
+				"pin13",
+				"avlpntr10",
+				"avlspt11"
+			]
+		}
+	},
+	"core:templateSet83" : {
+		"templates" : {
+			"appendItems" : [
+				"wfpsn00",
+				"wfpsn02",
+				"wfpsn06",
+				"avlsntr10",
+				"avlsnt11"
+			]
+		}
+	},
+	"core:swampTrees2" : {
+		"templates" : {
+			"appendItems" : [
+				"AVLwlw00",
+				"AVLwlw04",
+				"avlwlw40",
+				"avlwlw50"
+			]
+		}
+	},
+	"core:templateSet77" : {
+		"templates" : {
+			"appendItems" : [
+				"avlctsn1",
+				"avlctsn2",
+				"avlctsn3",
+				"avlctsn4",
+				"avlctsn5",
+				"avlctsn6"
+			]
+		}
+	},
+	"core:templateSet86" : {
+		"templates" : {
+			"appendItems" : [
+				"AVLs0sn0",
+				"AVLs4sn0",
+				"AVLs5sn0"
+			]
+		}
+	},
+	"core:templateSet134" : {
+		"templates" : {
+			"appendItems" : [
+				"AVLSHR90",
+				"wgfavlsh9x0",
+				"avlsh9r1",
+				"avlsh9r2",
+				"avlsh9r3"
+			]
+		}
+	},
+	"core:templateSet62" : {
+		"templates" : {
+			"appendItems" : [
+				"whwp01",
+				"whwp02",
+				"whwp03",
+				"whwp04"
+			]
+		}
+	},
+	"core:templateSet109" : {
+		"templates" : {
+			"appendItems" : [
+				"avls02s1",
+				"AVLswp80",
+				"AVLswp90",
+				"AVLswp91",
+				"wcattail00",
+				"wcattail01",
+				"wctail0",
+				"wctail1"
+			]
+		}
+	},
+	"core:grassRedFlowers" : {
+		"templates" : {
+			"appendItems" : [
+				"wfflw00",
+				"wfflw01",
+				"wfflw08"
+			]
+		}
+	},
+	"core:grassWhiteFlowers" : {
+		"templates" : {
+			"appendItems" : [
+				"wfflw02",
+				"avlf15g0"
+			]
+		}
+	},
+	"core:grassYellowFlowers" : {
+		"templates" : {
+			"appendItems" : [
+				"WFsunf0",
+				"WFsunf1"
+			]
+		}
+	},
+	"core:templateSet13" : {
+		"templates" : {
+			"appendItems" : [
+				"avlrk0d0",
+				"avlrk1d0",
+				"avlrk2d0",
+				"avlrk4d0"
+			]
+		}
+	},
+	"core:templateSet133" : {
+		"templates" : {
+			"appendItems" : [
+				"AVLbuzr1",
+				"AVLbuzr2"
+			]
+		}
+	},
+	"core:templateSet85" : {
+		"templates" : {
+			"appendItems" : [
+				"zdec00",
+				"zdec01",
+				"zdec02"
+			]
+		}
+	},
+	"core:templateSet108" : {
+		"templates" : {
+			"appendItems" : [
+				"avlrk7s0",
+				"avlrk8s0",
+				"avlrk9s0"
+			]
+		}
+	},
+	"core:templateSet87" : {
+		"templates" : {
+			"appendItems" : [
+				"avlp3sn0",
+				"avlp4sn0"
+			]
+		}
+	},
+	"core:templateSet130" : {
+		"templates" : {
+			"appendItems" : [
+				"RKMN1",
+				"RKMN3",
+				"RKMN6",
+				"RKWF1"
+			]
+		}
+	},
+	"core:templateSet8" : {
+		"templates" : {
+			"appendItems" : [
+				"wfdirt01",
+				"wfdirt04",
+				"wfdirt08",
+				"WFDirS1",
+				"WFDirS4",
+				"WFDirS6"
+			]
+		}
+	},
+	"core:templateSet32" : {
+		"templates" : {
+			"appendItems" : [
+				"wfdn01",
+				"wfdn04",
+				"wfdn06"
+			]
+		}
+	},
+	"core:templateSet81" : {
+		"templates" : {
+			"appendItems" : [
+				"wfsnmt01",
+				"wfsnmt04",
+				"wfsnmt06"
+			]
+		}
+	},
+	"core:templateSet105" : {
+		"templates" : {
+			"appendItems" : [
+				"SWMN01",
+				"SWMN04",
+				"SWMN06",
+				"swmn07",
+				"swwt0",
+				"swwt2"
+			]
+		}
+	},
+	"core:templateSet159" : {
+		"templates" : {
+			"appendItems" : [
+				"wfsbmn00",
+				"wfsbmn03",
+				"wfsbmn05",
+				"wfsbmn10"
+			]
+		}
+	},
+	"core:templateSet162" : {
+		"templates" : {
+			"appendItems" : [
+				"wfsbrk00",
+				"wfsbrk03",
+				"wfsbrk05"
+			]
+		}
+	},
+	"core:templateSet180" : {
+		"templates" : {
+			"appendItems" : [
+				"WFlv01",
+				"WFlv04",
+				"WFlv06",
+				"ZLRmnt00",
+				"ZLRmnt03",
+				"ZLRmnt05"
+			]
+		}
+	},
+	"core:roughLake" : {
+		"templates" : {
+			"appendItems" : [
+				"RLAKE00",
+				"rlake01",
+				"rlake02"
+			]
+		}
+	},
+	"core:templateSet36" : {
+		"templates" : {
+			"appendItems" : [
+				"bone00",
+				"bone02",
+				"jaws00"
+			]
+		}
+	},
+	"core:templateSet135" : {
+		"templates" : {
+			"appendItems" : [
+				"bone00",
+				"bone02",
+				"jaws00"
+			]
+		}
+	},
+	"core:templateSet158" : {
+		"templates" : {
+			"appendItems" : [
+				"wmshr07",
+				"wmshr09",
+				"wmshrx00",
+				"wmshrx05"
+			]
+		}
 	}
 	//Logs generate too often at random maps, look bad. Disabled for now.
 

@@ -1,7 +1,7 @@
 {
-	"name" : "Lava Lake Compatibility",
-	"description" : "Adds the optional WoG lava-terrain water lake template when Map Decorations is active.",
-	"modType" : "Compatibility",
+	"name" : "Water Lakes on Lava (optional)",
+	"description" : "Optional decorative water lakes on Lava. Enable manually if desired; the default RMG preserves native lava lakes and chasms.",
+	"modType" : "Objects",
 	"author" : "WoG Team",
 	"version" : "1.0",
 	"depends" : [
@@ -9,5 +9,6 @@
 	],
 	"biomes" : [
 		"config/lavaLake"
-	]
+	],
+	"keepDisabled" : true
 }
