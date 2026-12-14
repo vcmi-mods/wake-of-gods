@@ -295,6 +295,7 @@
 							"BBB"
 						],
 						"allowedTerrains" : [
+							"grass",
 							"swamp"
 						]
 					},
@@ -305,6 +306,7 @@
 							"BB"
 						],
 						"allowedTerrains" : [
+							"grass",
 							"swamp"
 						]
 					},
@@ -315,6 +317,7 @@
 							"VB"
 						],
 						"allowedTerrains" : [
+							"grass",
 							"swamp"
 						]
 					},
@@ -325,6 +328,7 @@
 							"VB"
 						],
 						"allowedTerrains" : [
+							"grass",
 							"swamp"
 						]
 					},

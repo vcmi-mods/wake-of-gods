@@ -3,7 +3,7 @@
 		"types" : {
 			"object" : {
 				"templates" : {
-					"AVLLV180" : {
+					"wgfLavaFlow180" : {
 						"animation" : "lavaFlow/AVLLV180",
 						"mask" : [
 							"VV",

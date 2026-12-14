@@ -1,7 +1,14 @@
 {
-	"wake-of-gods.woggraphicfix.wf_mapobjects:wgfWaterLakeOnLava" : {
-		"templates" : {
-			"insert@1" : "zdec0013"
-		}
+	"wgfWaterLakeOnLava" : {
+		"biome" : {
+			"terrain" : "lava",
+			"level" : "surface",
+			"objectType" : "lake"
+		},
+		"templates" : [
+			"Zdec0016",
+			"zdec0013",
+			"Zdec0017"
+		]
 	}
 }

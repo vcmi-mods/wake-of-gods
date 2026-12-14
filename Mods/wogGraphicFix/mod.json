@@ -4,8 +4,12 @@
 	"modType" : "Graphical",
 	"author" : "Grossmaster",
 	"contact" : "http://wforum.heroes35.net/showthread.php?tid=5352",
-	"version" : "2.30.0",
+	"version" : "2.30.1",
 	"changelog" : {
+		"2.30.1" : [
+			"Preserve native RMG biomes; curate land, lava, water and Highlands decorations while keeping map object assets.",
+			"Make decorative water lakes on Lava opt-in and surface-only."
+		],
 		"2.30.0" : [
 			"WoG Graphics fix files base updated to 2.30"
 		],
