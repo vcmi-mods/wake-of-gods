@@ -75,7 +75,7 @@
 	],
 	"english" : {
 		"translations" : [
-			"config/translations/english.json"
+			"config/translations/runtimeEnglish.json"
 		]
 	},
 	"changelog" : {

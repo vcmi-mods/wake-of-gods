@@ -40,7 +40,7 @@
 		"description" : "Mô-đun này bật các đối tượng mới trên bản đồ."
 	},
 	"translations" : [
-		"translations/english.json",
+		"translations/runtimeEnglish.json",
 		"config/translations/wikiEnglish.json"
 	]
 }
