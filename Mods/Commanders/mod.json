@@ -63,7 +63,7 @@
 		"config/commanders/combatAbilities.json"
 	],
 	"translations" : [
-		"config/translations/english.json"
+		"config/translations/runtimeEnglish.json"
 	],
 	"polish" : {
 		"name" : "Dowódcy",

@@ -12,7 +12,7 @@
 		"config/mysteriousCreatureDwelling.json"
 	],
 	"translations" : [
-		"translations/english.json",
+		"translations/runtimeEnglish.json",
 		"config/translations/wikiEnglish.json"
 	],
 	"polish" : {

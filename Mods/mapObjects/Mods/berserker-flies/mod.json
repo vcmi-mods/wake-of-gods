@@ -7,7 +7,7 @@
 		"config/flies.json"
 	],
 	"translations" : [
-		"config/english.json",
+		"translation/english.json",
 		"config/translations/wikiEnglish.json"
 	],
 	"polish" : {
