@@ -41,7 +41,7 @@
 	},
 	"english" : {
 		"translations" : [
-			"translation/english.json"
+			"translation/runtimeEnglish.json"
 		]
 	},
 	"translations" : [

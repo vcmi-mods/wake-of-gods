@@ -33,12 +33,16 @@ jobs:
         id: validate
         run: python3 .github/validate_json.py
 
+      - name: Test localization integrity helper
+        run: python3 -m unittest discover -s .github -p test_localization_integrity.py
+
   validate-startup:
     name: Build & validate mod
     needs: [validate-json]
     runs-on: ubuntu-latest
     outputs:
       vcmi_detected: ${{ steps.detect.outputs.vcmi_detected }}
+      localization_valid: ${{ steps.localization.outputs.valid }}
     permissions:
       contents: write
     defaults:
@@ -128,8 +132,7 @@ jobs:
       - name: Refresh translation files
         if: steps.check.outputs.translations_present == 'true' && github.event_name != 'pull_request'
         run: |
-          find . -iname english.json -delete
-          python3 .github/merge_dirs.py "$HOME/.cache/vcmi/extracted/translationFull/${MOD_NAME}" .
+          python3 .github/localization_integrity.py refresh --root . --export "$HOME/.cache/vcmi/extracted/translationFull/${MOD_NAME}"
 
       # Generation must finish before the commit and before the dummy-run, so the
       # commit captures every generated file and the dummy-run validates the final state.
@@ -150,6 +153,13 @@ jobs:
 
       - name: Wire up translation files in mod.json
         run: python3 .github/mod_metadata.py wire
+
+      - name: Synchronize scoped runtime English and validate translation references
+        id: localization
+        run: |
+          python3 .github/localization_integrity.py sync --root .
+          python3 .github/localization_integrity.py check --root .
+          echo "valid=true" >> "$GITHUB_OUTPUT"
 
       # Format after generation so the committed mod.json is already normalized and
       # does not churn on the next run. Push-only: PRs are validated, not committed.
@@ -179,21 +189,28 @@ jobs:
       - name: Run VCMI
         if: env.VCMI_VERSION != ''
         run: |
-          PYTHONPATH=.github python3 .github/write_mod_preset.py "$MOD_NAME"
-          vcmiserver --dummy-run 2> >(tee error.log)
-          if [ ! -s error.log ]; then
-              echo "Validation OK!"
-              exit 0
-          else
-              echo "Validation failed!"
-              exit 1
-          fi
+          failed=0
+          for PROFILE in hpp-hota ultimate-dungeon; do
+            echo "=== WoG CI profile: $PROFILE ==="
+            PYTHONPATH=.github python3 .github/write_mod_preset.py "$MOD_NAME"
+            python3 .github/wog_ci_profiles.py "$PROFILE"
+            status=0
+            vcmiserver --dummy-run 2> "error-$PROFILE.log" || status=$?
+            cat "error-$PROFILE.log"
+            if [ "$status" -ne 0 ] || [ -s "error-$PROFILE.log" ]; then
+              echo "Validation failed: $PROFILE"
+              failed=1
+            else
+              echo "Validation OK: $PROFILE"
+            fi
+          done
+          exit "$failed"
 
       # Single commit so generated translations, exported metadata and migrated
-      # descriptions all persist. always() so they are committed even if the
-      # dummy-run above fails. add-and-commit is a no-op when nothing changed.
+      # descriptions all persist, but only after localization and startup validation.
+      # Never commit a failed automatic refresh. add-and-commit is a no-op if unchanged.
       - name: Commit generated changes if needed
-        if: ${{ always() && github.event_name != 'pull_request' }}
+        if: ${{ success() && github.event_name != 'pull_request' }}
         uses: EndBug/add-and-commit@v10
         with:
           default_author: github_actions
@@ -207,12 +224,13 @@ jobs:
     name: Create release
     needs: [validate-startup]
     # Release even when validate-startup failed: the dummy-run is pedantic and its
-    # failures are not release-blocking. Only a skipped/cancelled run (e.g. invalid
-    # JSON upstream) suppresses the release.
+    # failures are not release-blocking, but failed localization validation is.
+    # A skipped/cancelled run also suppresses the release.
     if: >-
       ${{
         !cancelled() &&
         needs.validate-startup.result != 'skipped' &&
+        needs.validate-startup.outputs.localization_valid == 'true' &&
         github.event_name != 'pull_request' &&
         startsWith(github.ref_name, 'vcmi-')
       }}
@@ -239,6 +257,9 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y python3-jstyleson
+
+      - name: Validate committed localization before packaging
+        run: python3 .github/localization_integrity.py check --root .
 
       # Fold translated name/description into the published mod.json. Must run before
       # content/ is zipped away, since it reads content/translation/<lang>.json.

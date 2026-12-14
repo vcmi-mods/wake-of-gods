@@ -20,7 +20,7 @@
 		"config/scripts.json"
 	],
 	"translations" : [
-		"translations/english.json"
+		"translations/runtimeEnglish.json"
 	],
 	"polish" : {
 		"translations" : [
