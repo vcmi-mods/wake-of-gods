@@ -18,10 +18,7 @@
 	},
 	"polish" : {
 		"name" : "Rzemieślnik (Script 26)",
-		"description" : "Dodaje Rzemieślnika.",
-		"translations" : [
-			"translations/polish.json"
-		]
+		"description" : "Dodaje Rzemieślnika."
 	},
 	"portuguese" : {
 		"name" : "Objetos do Mapa",
@@ -43,7 +40,6 @@
 		"min" : "1.8.0"
 	},
 	"translations" : [
-		"translations/runtimeEnglish.json",
 		"config/translations/wikiEnglish.json"
 	]
 }
