@@ -1,20 +1,20 @@
 {
-	"name": "WoG Artifacts Compatibility",
-	"description": "Adds two permanent fusion recipes for existing WoG combination artifacts.",
-	"author": "WoG Team & contributors",
-	"modType": "Compatibility",
-	"version": "0.0.3",
-	"keepDisabled": false,
-	"compatibility": {
-		"min": "1.8.0"
+	"name" : "WoG Artifacts Compatibility",
+	"description" : "Adds two permanent fusion recipes for existing WoG combination artifacts.",
+	"author" : "WoG Team & contributors",
+	"modType" : "Compatibility",
+	"version" : "0.0.3",
+	"keepDisabled" : false,
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"depends": [
+	"depends" : [
 		"wake-of-gods.artifacts"
 	],
-	"artifacts": [
+	"artifacts" : [
 		"config/artifacts.json"
 	],
-	"objects": [
+	"objects" : [
 		"config/recipes.json"
 	]
 }

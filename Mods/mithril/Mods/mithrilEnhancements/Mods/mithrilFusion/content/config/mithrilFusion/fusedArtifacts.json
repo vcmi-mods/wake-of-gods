@@ -1,509 +1,509 @@
 {
-	"mithrilFusedWizardsWell": {
-		"type": [
+	"mithrilFusedWizardsWell" : {
+		"type" : [
 			"HERO"
 		],
-		"class": "SPECIAL",
-		"value": 3000,
-		"slot": "MISC",
-		"text": {
-			"name": "Fused Wizard's Well",
-			"description": "{Fused Wizard's Well}\n\nArcane Foundry fee: 5 Mithril.\nSlot: Miscellaneous. Frees 2 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nRestores spell points each day (100% mana regeneration) and retains the +6 daily spell points from its components.",
-			"event": "The foundry's mithril flame seals the Wizard's Well into a single artifact."
+		"class" : "SPECIAL",
+		"value" : 3000,
+		"slot" : "MISC",
+		"text" : {
+			"name" : "Fused Wizard's Well",
+			"description" : "{Fused Wizard's Well}\n\nArcane Foundry fee: 5 Mithril.\nSlot: Miscellaneous. Frees 2 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nRestores spell points each day (100% mana regeneration) and retains the +6 daily spell points from its components.",
+			"event" : "The foundry's mithril flame seals the Wizard's Well into a single artifact."
 		},
-		"graphics": {
-			"image": "artifacts/mithrilFusion/mithrilFusedWizardsWell",
-			"scenarioBonus": "artifacts/mithrilFusion/mithrilFusedWizardsWellLarge",
-			"map": "artifacts/zart156.def"
+		"graphics" : {
+			"image" : "artifacts/mithrilFusion/mithrilFusedWizardsWell",
+			"scenarioBonus" : "artifacts/mithrilFusion/mithrilFusedWizardsWellLarge",
+			"map" : "artifacts/zart156.def"
 		},
-		"bonuses": {
-			"wizardsWell_mana": {
-				"type": "MANA_PERCENTAGE_REGENERATION",
-				"val": 100,
-				"valueType": "BASE_NUMBER",
-				"limiters": [
+		"bonuses" : {
+			"wizardsWell_mana" : {
+				"type" : "MANA_PERCENTAGE_REGENERATION",
+				"val" : 100,
+				"valueType" : "BASE_NUMBER",
+				"limiters" : [
 					"noneOf",
 					{
-						"type": "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType": "MANA_PERCENTAGE_REGENERATION",
-						"bonusSourceType": "ARTIFACT",
-						"bonusSourceID": "core:wizardsWell"
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "MANA_PERCENTAGE_REGENERATION",
+						"bonusSourceType" : "ARTIFACT",
+						"bonusSourceID" : "core:wizardsWell"
 					}
 				],
-				"stacking": "mithrilFusion.wizardsWell_mana"
+				"stacking" : "mithrilFusion.wizardsWell_mana"
 			},
-			"charmOfMana_mana": {
-				"type": "MANA_REGENERATION",
-				"val": 1,
-				"valueType": "BASE_NUMBER",
-				"limiters": [
+			"charmOfMana_mana" : {
+				"type" : "MANA_REGENERATION",
+				"val" : 1,
+				"valueType" : "BASE_NUMBER",
+				"limiters" : [
 					"noneOf",
 					{
-						"type": "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType": "MANA_PERCENTAGE_REGENERATION",
-						"bonusSourceType": "ARTIFACT",
-						"bonusSourceID": "core:wizardsWell"
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "MANA_PERCENTAGE_REGENERATION",
+						"bonusSourceType" : "ARTIFACT",
+						"bonusSourceID" : "core:wizardsWell"
 					}
 				],
-				"stacking": "mithrilFusion.charmOfMana_mana"
+				"stacking" : "mithrilFusion.charmOfMana_mana"
 			},
-			"talismanOfMana_mana": {
-				"type": "MANA_REGENERATION",
-				"val": 2,
-				"valueType": "BASE_NUMBER",
-				"limiters": [
+			"talismanOfMana_mana" : {
+				"type" : "MANA_REGENERATION",
+				"val" : 2,
+				"valueType" : "BASE_NUMBER",
+				"limiters" : [
 					"noneOf",
 					{
-						"type": "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType": "MANA_PERCENTAGE_REGENERATION",
-						"bonusSourceType": "ARTIFACT",
-						"bonusSourceID": "core:wizardsWell"
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "MANA_PERCENTAGE_REGENERATION",
+						"bonusSourceType" : "ARTIFACT",
+						"bonusSourceID" : "core:wizardsWell"
 					}
 				],
-				"stacking": "mithrilFusion.talismanOfMana_mana"
+				"stacking" : "mithrilFusion.talismanOfMana_mana"
 			},
-			"mysticOrbOfMana_mana": {
-				"type": "MANA_REGENERATION",
-				"val": 3,
-				"valueType": "BASE_NUMBER",
-				"limiters": [
+			"mysticOrbOfMana_mana" : {
+				"type" : "MANA_REGENERATION",
+				"val" : 3,
+				"valueType" : "BASE_NUMBER",
+				"limiters" : [
 					"noneOf",
 					{
-						"type": "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType": "MANA_PERCENTAGE_REGENERATION",
-						"bonusSourceType": "ARTIFACT",
-						"bonusSourceID": "core:wizardsWell"
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "MANA_PERCENTAGE_REGENERATION",
+						"bonusSourceType" : "ARTIFACT",
+						"bonusSourceID" : "core:wizardsWell"
 					}
 				],
-				"stacking": "mithrilFusion.mysticOrbOfMana_mana"
+				"stacking" : "mithrilFusion.mysticOrbOfMana_mana"
 			}
 		}
 	},
-	"mithrilFusedRingOfTheMagi": {
-		"type": [
+	"mithrilFusedRingOfTheMagi" : {
+		"type" : [
 			"HERO"
 		],
-		"class": "SPECIAL",
-		"value": 3000,
-		"slot": "RING",
-		"text": {
-			"name": "Fused Ring of the Magi",
-			"description": "{Fused Ring of the Magi}\n\nArcane Foundry fee: 5 Mithril.\nSlot: Ring. Frees 2 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nIncreases the duration of applicable spells by 56 rounds.",
-			"event": "The foundry's mithril flame seals the Ring of the Magi into a single artifact."
+		"class" : "SPECIAL",
+		"value" : 3000,
+		"slot" : "RING",
+		"text" : {
+			"name" : "Fused Ring of the Magi",
+			"description" : "{Fused Ring of the Magi}\n\nArcane Foundry fee: 5 Mithril.\nSlot: Ring. Frees 2 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nIncreases the duration of applicable spells by 56 rounds.",
+			"event" : "The foundry's mithril flame seals the Ring of the Magi into a single artifact."
 		},
-		"graphics": {
-			"image": "artifacts/mithrilFusion/mithrilFusedRingOfTheMagi",
-			"scenarioBonus": "artifacts/mithrilFusion/mithrilFusedRingOfTheMagiLarge",
-			"map": "artifacts/zart156.def"
+		"graphics" : {
+			"image" : "artifacts/mithrilFusion/mithrilFusedRingOfTheMagi",
+			"scenarioBonus" : "artifacts/mithrilFusion/mithrilFusedRingOfTheMagiLarge",
+			"map" : "artifacts/zart156.def"
 		},
-		"bonuses": {
-			"ringOfTheMagi_duration": {
-				"type": "SPELL_DURATION",
-				"val": 50,
-				"valueType": "BASE_NUMBER",
-				"limiters": [
+		"bonuses" : {
+			"ringOfTheMagi_duration" : {
+				"type" : "SPELL_DURATION",
+				"val" : 50,
+				"valueType" : "BASE_NUMBER",
+				"limiters" : [
 					"noneOf",
 					{
-						"type": "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType": "SPELL_DURATION",
-						"bonusSourceType": "ARTIFACT",
-						"bonusSourceID": "core:ringOfTheMagi"
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "SPELL_DURATION",
+						"bonusSourceType" : "ARTIFACT",
+						"bonusSourceID" : "core:ringOfTheMagi"
 					}
 				],
-				"stacking": "mithrilFusion.ringOfTheMagi_duration"
+				"stacking" : "mithrilFusion.ringOfTheMagi_duration"
 			},
-			"collarOfConjuring_duration": {
-				"type": "SPELL_DURATION",
-				"val": 1,
-				"valueType": "BASE_NUMBER",
-				"limiters": [
+			"collarOfConjuring_duration" : {
+				"type" : "SPELL_DURATION",
+				"val" : 1,
+				"valueType" : "BASE_NUMBER",
+				"limiters" : [
 					"noneOf",
 					{
-						"type": "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType": "SPELL_DURATION",
-						"bonusSourceType": "ARTIFACT",
-						"bonusSourceID": "core:ringOfTheMagi"
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "SPELL_DURATION",
+						"bonusSourceType" : "ARTIFACT",
+						"bonusSourceID" : "core:ringOfTheMagi"
 					}
 				],
-				"stacking": "mithrilFusion.collarOfConjuring_duration"
+				"stacking" : "mithrilFusion.collarOfConjuring_duration"
 			},
-			"ringOfConjuring_duration": {
-				"type": "SPELL_DURATION",
-				"val": 2,
-				"valueType": "BASE_NUMBER",
-				"limiters": [
+			"ringOfConjuring_duration" : {
+				"type" : "SPELL_DURATION",
+				"val" : 2,
+				"valueType" : "BASE_NUMBER",
+				"limiters" : [
 					"noneOf",
 					{
-						"type": "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType": "SPELL_DURATION",
-						"bonusSourceType": "ARTIFACT",
-						"bonusSourceID": "core:ringOfTheMagi"
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "SPELL_DURATION",
+						"bonusSourceType" : "ARTIFACT",
+						"bonusSourceID" : "core:ringOfTheMagi"
 					}
 				],
-				"stacking": "mithrilFusion.ringOfConjuring_duration"
+				"stacking" : "mithrilFusion.ringOfConjuring_duration"
 			},
-			"capeOfConjuring_duration": {
-				"type": "SPELL_DURATION",
-				"val": 3,
-				"valueType": "BASE_NUMBER",
-				"limiters": [
+			"capeOfConjuring_duration" : {
+				"type" : "SPELL_DURATION",
+				"val" : 3,
+				"valueType" : "BASE_NUMBER",
+				"limiters" : [
 					"noneOf",
 					{
-						"type": "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType": "SPELL_DURATION",
-						"bonusSourceType": "ARTIFACT",
-						"bonusSourceID": "core:ringOfTheMagi"
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "SPELL_DURATION",
+						"bonusSourceType" : "ARTIFACT",
+						"bonusSourceID" : "core:ringOfTheMagi"
 					}
 				],
-				"stacking": "mithrilFusion.capeOfConjuring_duration"
+				"stacking" : "mithrilFusion.capeOfConjuring_duration"
 			}
 		}
 	},
-	"mithrilFusedAdmiralsHat": {
-		"type": [
+	"mithrilFusedAdmiralsHat" : {
+		"type" : [
 			"HERO"
 		],
-		"class": "SPECIAL",
-		"value": 25000,
-		"slot": "HEAD",
-		"text": {
-			"name": "Fused Admiral's Hat",
-			"description": "{Fused Admiral's Hat}\n\nArcane Foundry fee: 6 Mithril.\nSlot: Head. Frees 1 equipment slot.\nPermanent fusion; cannot be disassembled.\n\nAdds 1500 sea movement points, grants Summon Boat and Scuttle Boat at expert level, protects from whirlpool losses and allows boarding and disembarking without the usual movement penalty.",
-			"event": "The foundry's mithril flame seals the Admiral's Hat into a single artifact."
+		"class" : "SPECIAL",
+		"value" : 25000,
+		"slot" : "HEAD",
+		"text" : {
+			"name" : "Fused Admiral's Hat",
+			"description" : "{Fused Admiral's Hat}\n\nArcane Foundry fee: 6 Mithril.\nSlot: Head. Frees 1 equipment slot.\nPermanent fusion; cannot be disassembled.\n\nAdds 1500 sea movement points, grants Summon Boat and Scuttle Boat at expert level, protects from whirlpool losses and allows boarding and disembarking without the usual movement penalty.",
+			"event" : "The foundry's mithril flame seals the Admiral's Hat into a single artifact."
 		},
-		"graphics": {
-			"image": "artifacts/mithrilFusion/mithrilFusedAdmiralsHat",
-			"scenarioBonus": "artifacts/mithrilFusion/mithrilFusedAdmiralsHatLarge",
-			"map": "artifacts/zart156.def"
+		"graphics" : {
+			"image" : "artifacts/mithrilFusion/mithrilFusedAdmiralsHat",
+			"scenarioBonus" : "artifacts/mithrilFusion/mithrilFusedAdmiralsHatLarge",
+			"map" : "artifacts/zart156.def"
 		},
-		"onlyOnWaterMap": true,
-		"bonuses": {
-			"admiralsHat_boarding": {
-				"type": "FREE_SHIP_BOARDING",
-				"subtype": "shipBoardingSail",
-				"val": 0,
-				"valueType": "BASE_NUMBER"
+		"onlyOnWaterMap" : true,
+		"bonuses" : {
+			"admiralsHat_boarding" : {
+				"type" : "FREE_SHIP_BOARDING",
+				"subtype" : "shipBoardingSail",
+				"val" : 0,
+				"valueType" : "BASE_NUMBER"
 			},
-			"necklaceOfOceanGuidance_movement": {
-				"type": "MOVEMENT",
-				"subtype": "heroMovementSea",
-				"val": 1000,
-				"valueType": "ADDITIVE_VALUE"
+			"necklaceOfOceanGuidance_movement" : {
+				"type" : "MOVEMENT",
+				"subtype" : "heroMovementSea",
+				"val" : 1000,
+				"valueType" : "ADDITIVE_VALUE"
 			},
-			"seaCaptainsHat_whirlpool": {
-				"type": "WHIRLPOOL_PROTECTION",
-				"val": 0,
-				"valueType": "BASE_NUMBER"
+			"seaCaptainsHat_whirlpool" : {
+				"type" : "WHIRLPOOL_PROTECTION",
+				"val" : 0,
+				"valueType" : "BASE_NUMBER"
 			},
-			"seaCaptainsHat_movement": {
-				"type": "MOVEMENT",
-				"subtype": "heroMovementSea",
-				"val": 500,
-				"valueType": "ADDITIVE_VALUE"
+			"seaCaptainsHat_movement" : {
+				"type" : "MOVEMENT",
+				"subtype" : "heroMovementSea",
+				"val" : 500,
+				"valueType" : "ADDITIVE_VALUE"
 			},
-			"seaCaptainsHat_summonBoat": {
-				"subtype": "summonBoat",
-				"type": "SPELL",
-				"val": 3,
-				"valueType": "AT_LEAST"
+			"seaCaptainsHat_summonBoat" : {
+				"subtype" : "summonBoat",
+				"type" : "SPELL",
+				"val" : 3,
+				"valueType" : "AT_LEAST"
 			},
-			"seaCaptainsHat_scuttleBoat": {
-				"subtype": "scuttleBoat",
-				"type": "SPELL",
-				"val": 3,
-				"valueType": "AT_LEAST"
+			"seaCaptainsHat_scuttleBoat" : {
+				"subtype" : "scuttleBoat",
+				"type" : "SPELL",
+				"val" : 3,
+				"valueType" : "AT_LEAST"
 			}
 		}
 	},
-	"mithrilFusedCornucopia": {
-		"type": [
+	"mithrilFusedCornucopia" : {
+		"type" : [
 			"HERO"
 		],
-		"class": "SPECIAL",
-		"value": 20000,
-		"slot": "MISC",
-		"text": {
-			"name": "Fused Cornucopia",
-			"description": "{Fused Cornucopia}\n\nArcane Foundry fee: 12 Mithril.\nSlot: Miscellaneous. Frees 3 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nProduces 5 Mercury, 5 Sulfur, 5 Crystal and 5 Gems per day.",
-			"event": "The foundry's mithril flame seals the Cornucopia into a single artifact."
+		"class" : "SPECIAL",
+		"value" : 20000,
+		"slot" : "MISC",
+		"text" : {
+			"name" : "Fused Cornucopia",
+			"description" : "{Fused Cornucopia}\n\nArcane Foundry fee: 12 Mithril.\nSlot: Miscellaneous. Frees 3 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nProduces 5 Mercury, 5 Sulfur, 5 Crystal and 5 Gems per day.",
+			"event" : "The foundry's mithril flame seals the Cornucopia into a single artifact."
 		},
-		"graphics": {
-			"image": "artifacts/mithrilFusion/mithrilFusedCornucopia",
-			"scenarioBonus": "artifacts/mithrilFusion/mithrilFusedCornucopiaLarge",
-			"map": "artifacts/zart156.def"
+		"graphics" : {
+			"image" : "artifacts/mithrilFusion/mithrilFusedCornucopia",
+			"scenarioBonus" : "artifacts/mithrilFusion/mithrilFusedCornucopiaLarge",
+			"map" : "artifacts/zart156.def"
 		},
-		"instanceBonuses": {
-			"cornucopia_crystal": {
-				"subtype": "crystal",
-				"type": "GENERATE_RESOURCE",
-				"val": 4,
-				"valueType": "BASE_NUMBER",
-				"limiters": [
+		"instanceBonuses" : {
+			"cornucopia_crystal" : {
+				"subtype" : "crystal",
+				"type" : "GENERATE_RESOURCE",
+				"val" : 4,
+				"valueType" : "BASE_NUMBER",
+				"limiters" : [
 					"noneOf",
 					{
-						"type": "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType": "GENERATE_RESOURCE",
-						"bonusSubtype": "mercury",
-						"bonusSourceType": "ARTIFACT",
-						"bonusSourceID": "core:cornucopia"
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "GENERATE_RESOURCE",
+						"bonusSubtype" : "mercury",
+						"bonusSourceType" : "ARTIFACT",
+						"bonusSourceID" : "core:cornucopia"
 					}
 				],
-				"stacking": "mithrilFusion.cornucopia_crystal"
+				"stacking" : "mithrilFusion.cornucopia_crystal"
 			},
-			"cornucopia_gems": {
-				"subtype": "gems",
-				"type": "GENERATE_RESOURCE",
-				"val": 4,
-				"valueType": "BASE_NUMBER",
-				"limiters": [
+			"cornucopia_gems" : {
+				"subtype" : "gems",
+				"type" : "GENERATE_RESOURCE",
+				"val" : 4,
+				"valueType" : "BASE_NUMBER",
+				"limiters" : [
 					"noneOf",
 					{
-						"type": "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType": "GENERATE_RESOURCE",
-						"bonusSubtype": "mercury",
-						"bonusSourceType": "ARTIFACT",
-						"bonusSourceID": "core:cornucopia"
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "GENERATE_RESOURCE",
+						"bonusSubtype" : "mercury",
+						"bonusSourceType" : "ARTIFACT",
+						"bonusSourceID" : "core:cornucopia"
 					}
 				],
-				"stacking": "mithrilFusion.cornucopia_gems"
+				"stacking" : "mithrilFusion.cornucopia_gems"
 			},
-			"cornucopia_mercury": {
-				"subtype": "mercury",
-				"type": "GENERATE_RESOURCE",
-				"val": 4,
-				"valueType": "BASE_NUMBER",
-				"limiters": [
+			"cornucopia_mercury" : {
+				"subtype" : "mercury",
+				"type" : "GENERATE_RESOURCE",
+				"val" : 4,
+				"valueType" : "BASE_NUMBER",
+				"limiters" : [
 					"noneOf",
 					{
-						"type": "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType": "GENERATE_RESOURCE",
-						"bonusSubtype": "mercury",
-						"bonusSourceType": "ARTIFACT",
-						"bonusSourceID": "core:cornucopia"
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "GENERATE_RESOURCE",
+						"bonusSubtype" : "mercury",
+						"bonusSourceType" : "ARTIFACT",
+						"bonusSourceID" : "core:cornucopia"
 					}
 				],
-				"stacking": "mithrilFusion.cornucopia_mercury"
+				"stacking" : "mithrilFusion.cornucopia_mercury"
 			},
-			"cornucopia_sulfur": {
-				"subtype": "sulfur",
-				"type": "GENERATE_RESOURCE",
-				"val": 4,
-				"valueType": "BASE_NUMBER",
-				"limiters": [
+			"cornucopia_sulfur" : {
+				"subtype" : "sulfur",
+				"type" : "GENERATE_RESOURCE",
+				"val" : 4,
+				"valueType" : "BASE_NUMBER",
+				"limiters" : [
 					"noneOf",
 					{
-						"type": "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType": "GENERATE_RESOURCE",
-						"bonusSubtype": "mercury",
-						"bonusSourceType": "ARTIFACT",
-						"bonusSourceID": "core:cornucopia"
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "GENERATE_RESOURCE",
+						"bonusSubtype" : "mercury",
+						"bonusSourceType" : "ARTIFACT",
+						"bonusSourceID" : "core:cornucopia"
 					}
 				],
-				"stacking": "mithrilFusion.cornucopia_sulfur"
+				"stacking" : "mithrilFusion.cornucopia_sulfur"
 			},
-			"everflowingCrystalCloak_crystal": {
-				"subtype": "crystal",
-				"type": "GENERATE_RESOURCE",
-				"val": 1,
-				"valueType": "BASE_NUMBER",
-				"stacking": "mithrilFusion.everflowingCrystalCloak_crystal",
-				"limiters": [
+			"everflowingCrystalCloak_crystal" : {
+				"subtype" : "crystal",
+				"type" : "GENERATE_RESOURCE",
+				"val" : 1,
+				"valueType" : "BASE_NUMBER",
+				"stacking" : "mithrilFusion.everflowingCrystalCloak_crystal",
+				"limiters" : [
 					"noneOf",
 					{
-						"type": "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType": "GENERATE_RESOURCE",
-						"bonusSubtype": "mercury",
-						"bonusSourceType": "ARTIFACT",
-						"bonusSourceID": "core:cornucopia"
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "GENERATE_RESOURCE",
+						"bonusSubtype" : "mercury",
+						"bonusSourceType" : "ARTIFACT",
+						"bonusSourceID" : "core:cornucopia"
 					}
 				]
 			},
-			"ringOfInfiniteGems_gems": {
-				"subtype": "gems",
-				"type": "GENERATE_RESOURCE",
-				"val": 1,
-				"valueType": "BASE_NUMBER",
-				"stacking": "mithrilFusion.ringOfInfiniteGems_gems",
-				"limiters": [
+			"ringOfInfiniteGems_gems" : {
+				"subtype" : "gems",
+				"type" : "GENERATE_RESOURCE",
+				"val" : 1,
+				"valueType" : "BASE_NUMBER",
+				"stacking" : "mithrilFusion.ringOfInfiniteGems_gems",
+				"limiters" : [
 					"noneOf",
 					{
-						"type": "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType": "GENERATE_RESOURCE",
-						"bonusSubtype": "mercury",
-						"bonusSourceType": "ARTIFACT",
-						"bonusSourceID": "core:cornucopia"
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "GENERATE_RESOURCE",
+						"bonusSubtype" : "mercury",
+						"bonusSourceType" : "ARTIFACT",
+						"bonusSourceID" : "core:cornucopia"
 					}
 				]
 			},
-			"everpouringVialOfMercury_mercury": {
-				"subtype": "mercury",
-				"type": "GENERATE_RESOURCE",
-				"val": 1,
-				"valueType": "BASE_NUMBER",
-				"stacking": "mithrilFusion.everpouringVialOfMercury_mercury",
-				"limiters": [
+			"everpouringVialOfMercury_mercury" : {
+				"subtype" : "mercury",
+				"type" : "GENERATE_RESOURCE",
+				"val" : 1,
+				"valueType" : "BASE_NUMBER",
+				"stacking" : "mithrilFusion.everpouringVialOfMercury_mercury",
+				"limiters" : [
 					"noneOf",
 					{
-						"type": "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType": "GENERATE_RESOURCE",
-						"bonusSubtype": "mercury",
-						"bonusSourceType": "ARTIFACT",
-						"bonusSourceID": "core:cornucopia"
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "GENERATE_RESOURCE",
+						"bonusSubtype" : "mercury",
+						"bonusSourceType" : "ARTIFACT",
+						"bonusSourceID" : "core:cornucopia"
 					}
 				]
 			},
-			"eversmokingRingOfSulfur_sulfur": {
-				"subtype": "sulfur",
-				"type": "GENERATE_RESOURCE",
-				"val": 1,
-				"valueType": "BASE_NUMBER",
-				"stacking": "mithrilFusion.eversmokingRingOfSulfur_sulfur",
-				"limiters": [
+			"eversmokingRingOfSulfur_sulfur" : {
+				"subtype" : "sulfur",
+				"type" : "GENERATE_RESOURCE",
+				"val" : 1,
+				"valueType" : "BASE_NUMBER",
+				"stacking" : "mithrilFusion.eversmokingRingOfSulfur_sulfur",
+				"limiters" : [
 					"noneOf",
 					{
-						"type": "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType": "GENERATE_RESOURCE",
-						"bonusSubtype": "mercury",
-						"bonusSourceType": "ARTIFACT",
-						"bonusSourceID": "core:cornucopia"
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "GENERATE_RESOURCE",
+						"bonusSubtype" : "mercury",
+						"bonusSourceType" : "ARTIFACT",
+						"bonusSourceID" : "core:cornucopia"
 					}
 				]
 			}
 		}
 	},
-	"mithrilFusedElixirOfLife": {
-		"type": [
+	"mithrilFusedElixirOfLife" : {
+		"type" : [
 			"HERO"
 		],
-		"class": "SPECIAL",
-		"value": 20000,
-		"slot": "MISC",
-		"text": {
-			"name": "Fused Elixir of Life",
-			"description": "{Fused Elixir of Life}\n\nArcane Foundry fee: 10 Mithril.\nSlot: Miscellaneous. Frees 2 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nAdds 4 health to creatures. Eligible living creatures also gain 25% base health and regenerate up to 50 health per round, with the original exclusions preserved.",
-			"event": "The foundry's mithril flame seals the Elixir of Life into a single artifact."
+		"class" : "SPECIAL",
+		"value" : 20000,
+		"slot" : "MISC",
+		"text" : {
+			"name" : "Fused Elixir of Life",
+			"description" : "{Fused Elixir of Life}\n\nArcane Foundry fee: 10 Mithril.\nSlot: Miscellaneous. Frees 2 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nAdds 4 health to creatures. Eligible living creatures also gain 25% base health and regenerate up to 50 health per round, with the original exclusions preserved.",
+			"event" : "The foundry's mithril flame seals the Elixir of Life into a single artifact."
 		},
-		"graphics": {
-			"image": "artifacts/mithrilFusion/mithrilFusedElixirOfLife",
-			"scenarioBonus": "artifacts/mithrilFusion/mithrilFusedElixirOfLifeLarge",
-			"map": "artifacts/zart156.def"
+		"graphics" : {
+			"image" : "artifacts/mithrilFusion/mithrilFusedElixirOfLife",
+			"scenarioBonus" : "artifacts/mithrilFusion/mithrilFusedElixirOfLifeLarge",
+			"map" : "artifacts/zart156.def"
 		},
-		"bonuses": {
-			"elixirOfLife_health": {
-				"type": "STACK_HEALTH",
-				"val": 25,
-				"valueType": "PERCENT_TO_BASE",
-				"limiters": [
+		"bonuses" : {
+			"elixirOfLife_health" : {
+				"type" : "STACK_HEALTH",
+				"val" : 25,
+				"valueType" : "PERCENT_TO_BASE",
+				"limiters" : [
 					"allOf",
 					[
 						{
-							"type": "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType": "LIVING"
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "LIVING"
 						}
 					],
 					[
 						"noneOf",
 						{
-							"type": "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType": "STACK_HEALTH",
-							"bonusSourceType": "ARTIFACT",
-							"bonusSourceID": "core:elixirOfLife"
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "STACK_HEALTH",
+							"bonusSourceType" : "ARTIFACT",
+							"bonusSourceID" : "core:elixirOfLife"
 						}
 					]
 				],
-				"stacking": "mithrilFusion.elixirOfLife_health"
+				"stacking" : "mithrilFusion.elixirOfLife_health"
 			},
-			"elixirOfLife_regeneration": {
-				"type": "HP_REGENERATION",
-				"val": 50,
-				"valueType": "BASE_NUMBER",
-				"limiters": [
+			"elixirOfLife_regeneration" : {
+				"type" : "HP_REGENERATION",
+				"val" : 50,
+				"valueType" : "BASE_NUMBER",
+				"limiters" : [
 					"allOf",
 					[
 						{
-							"type": "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType": "LIVING"
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "LIVING"
 						}
 					],
 					[
 						"noneOf",
 						{
-							"type": "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType": "STACK_HEALTH",
-							"bonusSourceType": "ARTIFACT",
-							"bonusSourceID": "core:elixirOfLife"
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "STACK_HEALTH",
+							"bonusSourceType" : "ARTIFACT",
+							"bonusSourceID" : "core:elixirOfLife"
 						}
 					]
 				],
-				"stacking": "mithrilFusion.elixirOfLife_regeneration"
+				"stacking" : "mithrilFusion.elixirOfLife_regeneration"
 			},
-			"ringOfVitality_health": {
-				"type": "STACK_HEALTH",
-				"val": 1,
-				"valueType": "ADDITIVE_VALUE",
-				"limiters": [
+			"ringOfVitality_health" : {
+				"type" : "STACK_HEALTH",
+				"val" : 1,
+				"valueType" : "ADDITIVE_VALUE",
+				"limiters" : [
 					"noneOf",
 					{
-						"type": "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType": "STACK_HEALTH",
-						"bonusSourceType": "ARTIFACT",
-						"bonusSourceID": "core:elixirOfLife"
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "STACK_HEALTH",
+						"bonusSourceType" : "ARTIFACT",
+						"bonusSourceID" : "core:elixirOfLife"
 					}
 				],
-				"stacking": "mithrilFusion.ringOfVitality_health"
+				"stacking" : "mithrilFusion.ringOfVitality_health"
 			},
-			"ringOfLife_health": {
-				"type": "STACK_HEALTH",
-				"val": 1,
-				"valueType": "ADDITIVE_VALUE",
-				"limiters": [
+			"ringOfLife_health" : {
+				"type" : "STACK_HEALTH",
+				"val" : 1,
+				"valueType" : "ADDITIVE_VALUE",
+				"limiters" : [
 					"noneOf",
 					{
-						"type": "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType": "STACK_HEALTH",
-						"bonusSourceType": "ARTIFACT",
-						"bonusSourceID": "core:elixirOfLife"
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "STACK_HEALTH",
+						"bonusSourceType" : "ARTIFACT",
+						"bonusSourceID" : "core:elixirOfLife"
 					}
 				],
-				"stacking": "mithrilFusion.ringOfLife_health"
+				"stacking" : "mithrilFusion.ringOfLife_health"
 			},
-			"vialOfLifeblood_health": {
-				"type": "STACK_HEALTH",
-				"val": 2,
-				"valueType": "ADDITIVE_VALUE",
-				"limiters": [
+			"vialOfLifeblood_health" : {
+				"type" : "STACK_HEALTH",
+				"val" : 2,
+				"valueType" : "ADDITIVE_VALUE",
+				"limiters" : [
 					"noneOf",
 					{
-						"type": "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType": "STACK_HEALTH",
-						"bonusSourceType": "ARTIFACT",
-						"bonusSourceID": "core:elixirOfLife"
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "STACK_HEALTH",
+						"bonusSourceType" : "ARTIFACT",
+						"bonusSourceID" : "core:elixirOfLife"
 					}
 				],
-				"stacking": "mithrilFusion.vialOfLifeblood_health"
+				"stacking" : "mithrilFusion.vialOfLifeblood_health"
 			}
 		}
 	},
-	"mithrilFusedBowOfTheSharpshooter": {
-		"type": [
+	"mithrilFusedBowOfTheSharpshooter" : {
+		"type" : [
 			"HERO"
 		],
-		"class": "SPECIAL",
-		"value": 12000,
-		"slot": "MISC",
-		"text": {
-			"name": "Fused Bow of the Sharpshooter",
-			"description": "{Fused Bow of the Sharpshooter}\n\nArcane Foundry fee: 10 Mithril.\nSlot: Miscellaneous. Frees 2 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nRemoves range and wall penalties and lets shooters fire while adjacent to enemies. Increases ranged damage by 30 percentage points when the hero has Archery.",
-			"event": "The foundry's mithril flame seals the Bow of the Sharpshooter into a single artifact."
+		"class" : "SPECIAL",
+		"value" : 12000,
+		"slot" : "MISC",
+		"text" : {
+			"name" : "Fused Bow of the Sharpshooter",
+			"description" : "{Fused Bow of the Sharpshooter}\n\nArcane Foundry fee: 10 Mithril.\nSlot: Miscellaneous. Frees 2 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nRemoves range and wall penalties and lets shooters fire while adjacent to enemies. Increases ranged damage by 30 percentage points when the hero has Archery.",
+			"event" : "The foundry's mithril flame seals the Bow of the Sharpshooter into a single artifact."
 		},
-		"graphics": {
-			"image": "artifacts/mithrilFusion/mithrilFusedBowOfTheSharpshooter",
-			"scenarioBonus": "artifacts/mithrilFusion/mithrilFusedBowOfTheSharpshooterLarge",
-			"map": "artifacts/zart156.def"
+		"graphics" : {
+			"image" : "artifacts/mithrilFusion/mithrilFusedBowOfTheSharpshooter",
+			"scenarioBonus" : "artifacts/mithrilFusion/mithrilFusedBowOfTheSharpshooterLarge",
+			"map" : "artifacts/zart156.def"
 		},
-		"bonuses": {
-			"bowOfTheSharpshooter_noDistancePenalty": {
-				"limiters": [
+		"bonuses" : {
+			"bowOfTheSharpshooter_noDistancePenalty" : {
+				"limiters" : [
 					"allOf",
 					[
 						"SHOOTER_ONLY"
@@ -511,20 +511,20 @@
 					[
 						"noneOf",
 						{
-							"type": "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType": "NO_DISTANCE_PENALTY",
-							"bonusSourceType": "ARTIFACT",
-							"bonusSourceID": "core:bowOfTheSharpshooter"
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "NO_DISTANCE_PENALTY",
+							"bonusSourceType" : "ARTIFACT",
+							"bonusSourceID" : "core:bowOfTheSharpshooter"
 						}
 					]
 				],
-				"type": "NO_DISTANCE_PENALTY",
-				"val": 0,
-				"valueType": "ADDITIVE_VALUE",
-				"stacking": "mithrilFusion.bowOfTheSharpshooter_noDistancePenalty"
+				"type" : "NO_DISTANCE_PENALTY",
+				"val" : 0,
+				"valueType" : "ADDITIVE_VALUE",
+				"stacking" : "mithrilFusion.bowOfTheSharpshooter_noDistancePenalty"
 			},
-			"bowOfTheSharpshooter_noWallPenalty": {
-				"limiters": [
+			"bowOfTheSharpshooter_noWallPenalty" : {
+				"limiters" : [
 					"allOf",
 					[
 						"SHOOTER_ONLY"
@@ -532,20 +532,20 @@
 					[
 						"noneOf",
 						{
-							"type": "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType": "NO_DISTANCE_PENALTY",
-							"bonusSourceType": "ARTIFACT",
-							"bonusSourceID": "core:bowOfTheSharpshooter"
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "NO_DISTANCE_PENALTY",
+							"bonusSourceType" : "ARTIFACT",
+							"bonusSourceID" : "core:bowOfTheSharpshooter"
 						}
 					]
 				],
-				"type": "NO_WALL_PENALTY",
-				"val": 0,
-				"valueType": "ADDITIVE_VALUE",
-				"stacking": "mithrilFusion.bowOfTheSharpshooter_noWallPenalty"
+				"type" : "NO_WALL_PENALTY",
+				"val" : 0,
+				"valueType" : "ADDITIVE_VALUE",
+				"stacking" : "mithrilFusion.bowOfTheSharpshooter_noWallPenalty"
 			},
-			"bowOfTheSharpshooter_freeShooting": {
-				"limiters": [
+			"bowOfTheSharpshooter_freeShooting" : {
+				"limiters" : [
 					"allOf",
 					[
 						"SHOOTER_ONLY"
@@ -553,709 +553,709 @@
 					[
 						"noneOf",
 						{
-							"type": "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType": "NO_DISTANCE_PENALTY",
-							"bonusSourceType": "ARTIFACT",
-							"bonusSourceID": "core:bowOfTheSharpshooter"
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "NO_DISTANCE_PENALTY",
+							"bonusSourceType" : "ARTIFACT",
+							"bonusSourceID" : "core:bowOfTheSharpshooter"
 						}
 					]
 				],
-				"type": "FREE_SHOOTING",
-				"val": 0,
-				"valueType": "ADDITIVE_VALUE",
-				"stacking": "mithrilFusion.bowOfTheSharpshooter_freeShooting"
+				"type" : "FREE_SHOOTING",
+				"val" : 0,
+				"valueType" : "ADDITIVE_VALUE",
+				"stacking" : "mithrilFusion.bowOfTheSharpshooter_freeShooting"
 			},
-			"bowOfElvenCherrywood_archery": {
-				"type": "PERCENTAGE_DAMAGE_BOOST",
-				"subtype": "damageTypeRanged",
-				"val": 5,
-				"valueType": "ADDITIVE_VALUE",
-				"limiters": [
+			"bowOfElvenCherrywood_archery" : {
+				"type" : "PERCENTAGE_DAMAGE_BOOST",
+				"subtype" : "damageTypeRanged",
+				"val" : 5,
+				"valueType" : "ADDITIVE_VALUE",
+				"limiters" : [
 					"allOf",
 					[
 						{
-							"type": "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType": "PERCENTAGE_DAMAGE_BOOST",
-							"bonusSubtype": "damageTypeRanged",
-							"bonusSourceType": "SECONDARY_SKILL",
-							"bonusSourceID": "archery"
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "PERCENTAGE_DAMAGE_BOOST",
+							"bonusSubtype" : "damageTypeRanged",
+							"bonusSourceType" : "SECONDARY_SKILL",
+							"bonusSourceID" : "archery"
 						}
 					],
 					[
 						"noneOf",
 						{
-							"type": "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType": "NO_DISTANCE_PENALTY",
-							"bonusSourceType": "ARTIFACT",
-							"bonusSourceID": "core:bowOfTheSharpshooter"
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "NO_DISTANCE_PENALTY",
+							"bonusSourceType" : "ARTIFACT",
+							"bonusSourceID" : "core:bowOfTheSharpshooter"
 						}
 					]
 				],
-				"stacking": "mithrilFusion.bowOfElvenCherrywood_archery"
+				"stacking" : "mithrilFusion.bowOfElvenCherrywood_archery"
 			},
-			"bowstringOfTheUnicornsMane_archery": {
-				"type": "PERCENTAGE_DAMAGE_BOOST",
-				"subtype": "damageTypeRanged",
-				"val": 10,
-				"valueType": "ADDITIVE_VALUE",
-				"limiters": [
+			"bowstringOfTheUnicornsMane_archery" : {
+				"type" : "PERCENTAGE_DAMAGE_BOOST",
+				"subtype" : "damageTypeRanged",
+				"val" : 10,
+				"valueType" : "ADDITIVE_VALUE",
+				"limiters" : [
 					"allOf",
 					[
 						{
-							"type": "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType": "PERCENTAGE_DAMAGE_BOOST",
-							"bonusSubtype": "damageTypeRanged",
-							"bonusSourceType": "SECONDARY_SKILL",
-							"bonusSourceID": "archery"
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "PERCENTAGE_DAMAGE_BOOST",
+							"bonusSubtype" : "damageTypeRanged",
+							"bonusSourceType" : "SECONDARY_SKILL",
+							"bonusSourceID" : "archery"
 						}
 					],
 					[
 						"noneOf",
 						{
-							"type": "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType": "NO_DISTANCE_PENALTY",
-							"bonusSourceType": "ARTIFACT",
-							"bonusSourceID": "core:bowOfTheSharpshooter"
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "NO_DISTANCE_PENALTY",
+							"bonusSourceType" : "ARTIFACT",
+							"bonusSourceID" : "core:bowOfTheSharpshooter"
 						}
 					]
 				],
-				"stacking": "mithrilFusion.bowstringOfTheUnicornsMane_archery"
+				"stacking" : "mithrilFusion.bowstringOfTheUnicornsMane_archery"
 			},
-			"angelFeatherArrows_archery": {
-				"type": "PERCENTAGE_DAMAGE_BOOST",
-				"subtype": "damageTypeRanged",
-				"val": 15,
-				"valueType": "ADDITIVE_VALUE",
-				"limiters": [
+			"angelFeatherArrows_archery" : {
+				"type" : "PERCENTAGE_DAMAGE_BOOST",
+				"subtype" : "damageTypeRanged",
+				"val" : 15,
+				"valueType" : "ADDITIVE_VALUE",
+				"limiters" : [
 					"allOf",
 					[
 						{
-							"type": "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType": "PERCENTAGE_DAMAGE_BOOST",
-							"bonusSubtype": "damageTypeRanged",
-							"bonusSourceType": "SECONDARY_SKILL",
-							"bonusSourceID": "archery"
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "PERCENTAGE_DAMAGE_BOOST",
+							"bonusSubtype" : "damageTypeRanged",
+							"bonusSourceType" : "SECONDARY_SKILL",
+							"bonusSourceID" : "archery"
 						}
 					],
 					[
 						"noneOf",
 						{
-							"type": "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType": "NO_DISTANCE_PENALTY",
-							"bonusSourceType": "ARTIFACT",
-							"bonusSourceID": "core:bowOfTheSharpshooter"
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "NO_DISTANCE_PENALTY",
+							"bonusSourceType" : "ARTIFACT",
+							"bonusSourceID" : "core:bowOfTheSharpshooter"
 						}
 					]
 				],
-				"stacking": "mithrilFusion.angelFeatherArrows_archery"
+				"stacking" : "mithrilFusion.angelFeatherArrows_archery"
 			}
 		}
 	},
-	"mithrilFusedTitansThunder": {
-		"type": [
+	"mithrilFusedTitansThunder" : {
+		"type" : [
 			"HERO"
 		],
-		"class": "SPECIAL",
-		"value": 40000,
-		"slot": "RIGHT_HAND",
-		"text": {
-			"name": "Fused Titan's Thunder",
-			"description": "{Fused Titan's Thunder}\n\nArcane Foundry fee: 15 Mithril.\nSlot: Right hand. Frees 3 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nGrants +9 Attack, +9 Defense, +8 Spell Power and +8 Knowledge. Grants Titan's Lightning Bolt and a spellbook.",
-			"event": "The foundry's mithril flame seals the Titan's Thunder into a single artifact."
+		"class" : "SPECIAL",
+		"value" : 40000,
+		"slot" : "RIGHT_HAND",
+		"text" : {
+			"name" : "Fused Titan's Thunder",
+			"description" : "{Fused Titan's Thunder}\n\nArcane Foundry fee: 15 Mithril.\nSlot: Right hand. Frees 3 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nGrants +9 Attack, +9 Defense, +8 Spell Power and +8 Knowledge. Grants Titan's Lightning Bolt and a spellbook.",
+			"event" : "The foundry's mithril flame seals the Titan's Thunder into a single artifact."
 		},
-		"graphics": {
-			"image": "artifacts/mithrilFusion/mithrilFusedTitansThunder",
-			"scenarioBonus": "artifacts/mithrilFusion/mithrilFusedTitansThunderLarge",
-			"map": "artifacts/zart156.def"
+		"graphics" : {
+			"image" : "artifacts/mithrilFusion/mithrilFusedTitansThunder",
+			"scenarioBonus" : "artifacts/mithrilFusion/mithrilFusedTitansThunderLarge",
+			"map" : "artifacts/zart156.def"
 		},
-		"bonuses": {
-			"titansThunder_titanBolt": {
-				"subtype": "titanBolt",
-				"type": "SPELL",
-				"val": 3,
-				"valueType": "BASE_NUMBER"
+		"bonuses" : {
+			"titansThunder_titanBolt" : {
+				"subtype" : "titanBolt",
+				"type" : "SPELL",
+				"val" : 3,
+				"valueType" : "BASE_NUMBER"
 			},
-			"titansThunder_grantsSpellBook": {
-				"type": "GRANTS_SPELLBOOK"
+			"titansThunder_grantsSpellBook" : {
+				"type" : "GRANTS_SPELLBOOK"
 			},
-			"titansGladius_attack": {
-				"subtype": "attack",
-				"type": "PRIMARY_SKILL",
-				"val": 12,
-				"valueType": "BASE_NUMBER"
+			"titansGladius_attack" : {
+				"subtype" : "attack",
+				"type" : "PRIMARY_SKILL",
+				"val" : 12,
+				"valueType" : "BASE_NUMBER"
 			},
-			"titansGladius_defence": {
-				"subtype": "defence",
-				"type": "PRIMARY_SKILL",
-				"val": -3,
-				"valueType": "BASE_NUMBER"
+			"titansGladius_defence" : {
+				"subtype" : "defence",
+				"type" : "PRIMARY_SKILL",
+				"val" : -3,
+				"valueType" : "BASE_NUMBER"
 			},
-			"sentinelsShield_defence": {
-				"subtype": "defence",
-				"type": "PRIMARY_SKILL",
-				"val": 12,
-				"valueType": "BASE_NUMBER"
+			"sentinelsShield_defence" : {
+				"subtype" : "defence",
+				"type" : "PRIMARY_SKILL",
+				"val" : 12,
+				"valueType" : "BASE_NUMBER"
 			},
-			"sentinelsShield_attack": {
-				"subtype": "attack",
-				"type": "PRIMARY_SKILL",
-				"val": -3,
-				"valueType": "BASE_NUMBER"
+			"sentinelsShield_attack" : {
+				"subtype" : "attack",
+				"type" : "PRIMARY_SKILL",
+				"val" : -3,
+				"valueType" : "BASE_NUMBER"
 			},
-			"thunderHelmet_knowledge": {
-				"subtype": "knowledge",
-				"type": "PRIMARY_SKILL",
-				"val": 10,
-				"valueType": "BASE_NUMBER"
+			"thunderHelmet_knowledge" : {
+				"subtype" : "knowledge",
+				"type" : "PRIMARY_SKILL",
+				"val" : 10,
+				"valueType" : "BASE_NUMBER"
 			},
-			"thunderHelmet_spellpower": {
-				"subtype": "spellpower",
-				"type": "PRIMARY_SKILL",
-				"val": -2,
-				"valueType": "BASE_NUMBER"
+			"thunderHelmet_spellpower" : {
+				"subtype" : "spellpower",
+				"type" : "PRIMARY_SKILL",
+				"val" : -2,
+				"valueType" : "BASE_NUMBER"
 			},
-			"titansCuirass_spellpower": {
-				"subtype": "spellpower",
-				"type": "PRIMARY_SKILL",
-				"val": 10,
-				"valueType": "BASE_NUMBER"
+			"titansCuirass_spellpower" : {
+				"subtype" : "spellpower",
+				"type" : "PRIMARY_SKILL",
+				"val" : 10,
+				"valueType" : "BASE_NUMBER"
 			},
-			"titansCuirass_knowledge": {
-				"subtype": "knowledge",
-				"type": "PRIMARY_SKILL",
-				"val": -2,
-				"valueType": "BASE_NUMBER"
+			"titansCuirass_knowledge" : {
+				"subtype" : "knowledge",
+				"type" : "PRIMARY_SKILL",
+				"val" : -2,
+				"valueType" : "BASE_NUMBER"
 			}
 		}
 	},
-	"mithrilFusedStatueOfLegion": {
-		"type": [
+	"mithrilFusedStatueOfLegion" : {
+		"type" : [
 			"HERO"
 		],
-		"class": "SPECIAL",
-		"value": 25000,
-		"slot": "MISC5",
-		"text": {
-			"name": "Fused Statue of Legion",
-			"description": "{Fused Statue of Legion}\n\nArcane Foundry fee: 20 Mithril.\nSlot: Fifth miscellaneous slot. Frees 4 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nIncreases global creature growth by 50%. In the hero's town, adds 5 level-2, 4 level-3, 3 level-4, 2 level-5 and 1 level-6 creatures to growth.",
-			"event": "The foundry's mithril flame seals the Statue of Legion into a single artifact."
+		"class" : "SPECIAL",
+		"value" : 25000,
+		"slot" : "MISC5",
+		"text" : {
+			"name" : "Fused Statue of Legion",
+			"description" : "{Fused Statue of Legion}\n\nArcane Foundry fee: 20 Mithril.\nSlot: Fifth miscellaneous slot. Frees 4 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nIncreases global creature growth by 50%. In the hero's town, adds 5 level-2, 4 level-3, 3 level-4, 2 level-5 and 1 level-6 creatures to growth.",
+			"event" : "The foundry's mithril flame seals the Statue of Legion into a single artifact."
 		},
-		"graphics": {
-			"image": "artifacts/mithrilFusion/mithrilFusedStatueOfLegion",
-			"scenarioBonus": "artifacts/mithrilFusion/mithrilFusedStatueOfLegionLarge",
-			"map": "artifacts/zart156.def"
+		"graphics" : {
+			"image" : "artifacts/mithrilFusion/mithrilFusedStatueOfLegion",
+			"scenarioBonus" : "artifacts/mithrilFusion/mithrilFusedStatueOfLegionLarge",
+			"map" : "artifacts/zart156.def"
 		},
-		"bonuses": {
-			"statueOfLegion_growth": {
-				"type": "CREATURE_GROWTH_PERCENT",
-				"val": 50,
-				"propagator": "PLAYER",
-				"limiters": [
+		"bonuses" : {
+			"statueOfLegion_growth" : {
+				"type" : "CREATURE_GROWTH_PERCENT",
+				"val" : 50,
+				"propagator" : "PLAYER",
+				"limiters" : [
 					"noneOf",
 					{
-						"type": "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType": "CREATURE_GROWTH_PERCENT",
-						"bonusSourceType": "ARTIFACT",
-						"bonusSourceID": "core:statueOfLegion"
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "CREATURE_GROWTH_PERCENT",
+						"bonusSourceType" : "ARTIFACT",
+						"bonusSourceID" : "core:statueOfLegion"
 					}
 				],
-				"stacking": "mithrilFusion.statueOfLegion_growth"
+				"stacking" : "mithrilFusion.statueOfLegion_growth"
 			}
 		},
-		"instanceBonuses": {
-			"legsOfLegion_creatureLevel2": {
-				"type": "CREATURE_GROWTH",
-				"subtype": "creatureLevel2",
-				"val": 5,
-				"propagator": "TOWN_AND_VISITOR"
+		"instanceBonuses" : {
+			"legsOfLegion_creatureLevel2" : {
+				"type" : "CREATURE_GROWTH",
+				"subtype" : "creatureLevel2",
+				"val" : 5,
+				"propagator" : "TOWN_AND_VISITOR"
 			},
-			"loinsOfLegion_creatureLevel3": {
-				"type": "CREATURE_GROWTH",
-				"subtype": "creatureLevel3",
-				"val": 4,
-				"propagator": "TOWN_AND_VISITOR"
+			"loinsOfLegion_creatureLevel3" : {
+				"type" : "CREATURE_GROWTH",
+				"subtype" : "creatureLevel3",
+				"val" : 4,
+				"propagator" : "TOWN_AND_VISITOR"
 			},
-			"torsoOfLegion_creatureLevel4": {
-				"type": "CREATURE_GROWTH",
-				"subtype": "creatureLevel4",
-				"val": 3,
-				"propagator": "TOWN_AND_VISITOR"
+			"torsoOfLegion_creatureLevel4" : {
+				"type" : "CREATURE_GROWTH",
+				"subtype" : "creatureLevel4",
+				"val" : 3,
+				"propagator" : "TOWN_AND_VISITOR"
 			},
-			"armsOfLegion_creatureLevel5": {
-				"type": "CREATURE_GROWTH",
-				"subtype": "creatureLevel5",
-				"val": 2,
-				"propagator": "TOWN_AND_VISITOR"
+			"armsOfLegion_creatureLevel5" : {
+				"type" : "CREATURE_GROWTH",
+				"subtype" : "creatureLevel5",
+				"val" : 2,
+				"propagator" : "TOWN_AND_VISITOR"
 			},
-			"headOfLegion_creatureLevel6": {
-				"type": "CREATURE_GROWTH",
-				"subtype": "creatureLevel6",
-				"val": 1,
-				"propagator": "TOWN_AND_VISITOR"
-			}
-		}
-	},
-	"mithrilFusedArmorOfTheDamned": {
-		"type": [
-			"HERO"
-		],
-		"class": "SPECIAL",
-		"value": 12000,
-		"slot": "TORSO",
-		"text": {
-			"name": "Fused Armor of the Damned",
-			"description": "{Fused Armor of the Damned}\n\nArcane Foundry fee: 15 Mithril.\nSlot: Torso. Frees 3 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nGrants +3 Attack, +3 Defense, +2 Spell Power and +2 Knowledge. Casts Slow, Curse, Weakness and Misfortune on enemies at the start of battle for 50 rounds.",
-			"event": "The foundry's mithril flame seals the Armor of the Damned into a single artifact."
-		},
-		"graphics": {
-			"image": "artifacts/mithrilFusion/mithrilFusedArmorOfTheDamned",
-			"scenarioBonus": "artifacts/mithrilFusion/mithrilFusedArmorOfTheDamnedLarge",
-			"map": "artifacts/zart156.def"
-		},
-		"bonuses": {
-			"armorOfTheDamned_slow": {
-				"subtype": "slow",
-				"type": "OPENING_BATTLE_SPELL",
-				"val": 50,
-				"valueType": "BASE_NUMBER"
-			},
-			"armorOfTheDamned_curse": {
-				"subtype": "curse",
-				"type": "OPENING_BATTLE_SPELL",
-				"val": 50,
-				"valueType": "BASE_NUMBER"
-			},
-			"armorOfTheDamned_weakness": {
-				"subtype": "weakness",
-				"type": "OPENING_BATTLE_SPELL",
-				"val": 50,
-				"valueType": "BASE_NUMBER"
-			},
-			"armorOfTheDamned_misfortune": {
-				"subtype": "misfortune",
-				"type": "OPENING_BATTLE_SPELL",
-				"val": 50,
-				"valueType": "BASE_NUMBER"
-			},
-			"blackshardOfTheDeadKnight_attack": {
-				"subtype": "attack",
-				"type": "PRIMARY_SKILL",
-				"val": 3,
-				"valueType": "BASE_NUMBER"
-			},
-			"shieldOfTheYawningDead_defence": {
-				"subtype": "defence",
-				"type": "PRIMARY_SKILL",
-				"val": 3,
-				"valueType": "BASE_NUMBER"
-			},
-			"skullHelmet_knowledge": {
-				"subtype": "knowledge",
-				"type": "PRIMARY_SKILL",
-				"val": 2,
-				"valueType": "BASE_NUMBER"
-			},
-			"ribCage_spellpower": {
-				"subtype": "spellpower",
-				"type": "PRIMARY_SKILL",
-				"val": 2,
-				"valueType": "BASE_NUMBER"
+			"headOfLegion_creatureLevel6" : {
+				"type" : "CREATURE_GROWTH",
+				"subtype" : "creatureLevel6",
+				"val" : 1,
+				"propagator" : "TOWN_AND_VISITOR"
 			}
 		}
 	},
-	"mithrilFusedCloakOfTheUndeadKing": {
-		"type": [
+	"mithrilFusedArmorOfTheDamned" : {
+		"type" : [
 			"HERO"
 		],
-		"class": "SPECIAL",
-		"value": 12000,
-		"slot": "SHOULDERS",
-		"text": {
-			"name": "Fused Cloak of the Undead King",
-			"description": "{Fused Cloak of the Undead King}\n\nArcane Foundry fee: 20 Mithril.\nSlot: Shoulders. Frees 2 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nAdds 30 percentage points to Necromancy and allows raising Skeletons, Walking Dead, Wights or Liches according to the hero's Necromancy level.",
-			"event": "The foundry's mithril flame seals the Cloak of the Undead King into a single artifact."
+		"class" : "SPECIAL",
+		"value" : 12000,
+		"slot" : "TORSO",
+		"text" : {
+			"name" : "Fused Armor of the Damned",
+			"description" : "{Fused Armor of the Damned}\n\nArcane Foundry fee: 15 Mithril.\nSlot: Torso. Frees 3 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nGrants +3 Attack, +3 Defense, +2 Spell Power and +2 Knowledge. Casts Slow, Curse, Weakness and Misfortune on enemies at the start of battle for 50 rounds.",
+			"event" : "The foundry's mithril flame seals the Armor of the Damned into a single artifact."
 		},
-		"graphics": {
-			"image": "artifacts/mithrilFusion/mithrilFusedCloakOfTheUndeadKing",
-			"scenarioBonus": "artifacts/mithrilFusion/mithrilFusedCloakOfTheUndeadKingLarge",
-			"map": "artifacts/zart156.def"
+		"graphics" : {
+			"image" : "artifacts/mithrilFusion/mithrilFusedArmorOfTheDamned",
+			"scenarioBonus" : "artifacts/mithrilFusion/mithrilFusedArmorOfTheDamnedLarge",
+			"map" : "artifacts/zart156.def"
 		},
-		"bonuses": {
-			"cloakOfTheUndeadKing_skeleton": {
-				"type": "IMPROVED_NECROMANCY",
-				"subtype": "skeleton",
-				"addInfo": 0
+		"bonuses" : {
+			"armorOfTheDamned_slow" : {
+				"subtype" : "slow",
+				"type" : "OPENING_BATTLE_SPELL",
+				"val" : 50,
+				"valueType" : "BASE_NUMBER"
 			},
-			"cloakOfTheUndeadKing_walkingDead": {
-				"type": "IMPROVED_NECROMANCY",
-				"subtype": "walkingDead",
-				"addInfo": 1
+			"armorOfTheDamned_curse" : {
+				"subtype" : "curse",
+				"type" : "OPENING_BATTLE_SPELL",
+				"val" : 50,
+				"valueType" : "BASE_NUMBER"
 			},
-			"cloakOfTheUndeadKing_wight": {
-				"type": "IMPROVED_NECROMANCY",
-				"subtype": "wight",
-				"addInfo": 2
+			"armorOfTheDamned_weakness" : {
+				"subtype" : "weakness",
+				"type" : "OPENING_BATTLE_SPELL",
+				"val" : 50,
+				"valueType" : "BASE_NUMBER"
 			},
-			"cloakOfTheUndeadKing_lich": {
-				"type": "IMPROVED_NECROMANCY",
-				"subtype": "lich",
-				"addInfo": 3
+			"armorOfTheDamned_misfortune" : {
+				"subtype" : "misfortune",
+				"type" : "OPENING_BATTLE_SPELL",
+				"val" : 50,
+				"valueType" : "BASE_NUMBER"
 			},
-			"amuletOfTheUndertaker_necromancy": {
-				"type": "UNDEAD_RAISE_PERCENTAGE",
-				"val": 5,
-				"valueType": "ADDITIVE_VALUE"
+			"blackshardOfTheDeadKnight_attack" : {
+				"subtype" : "attack",
+				"type" : "PRIMARY_SKILL",
+				"val" : 3,
+				"valueType" : "BASE_NUMBER"
 			},
-			"vampiresCowl_necromancy": {
-				"type": "UNDEAD_RAISE_PERCENTAGE",
-				"val": 10,
-				"valueType": "ADDITIVE_VALUE"
+			"shieldOfTheYawningDead_defence" : {
+				"subtype" : "defence",
+				"type" : "PRIMARY_SKILL",
+				"val" : 3,
+				"valueType" : "BASE_NUMBER"
 			},
-			"deadMansBoots_necromancy": {
-				"type": "UNDEAD_RAISE_PERCENTAGE",
-				"val": 15,
-				"valueType": "ADDITIVE_VALUE"
+			"skullHelmet_knowledge" : {
+				"subtype" : "knowledge",
+				"type" : "PRIMARY_SKILL",
+				"val" : 2,
+				"valueType" : "BASE_NUMBER"
+			},
+			"ribCage_spellpower" : {
+				"subtype" : "spellpower",
+				"type" : "PRIMARY_SKILL",
+				"val" : 2,
+				"valueType" : "BASE_NUMBER"
 			}
 		}
 	},
-	"mithrilFusedAngelicAlliance": {
-		"type": [
+	"mithrilFusedCloakOfTheUndeadKing" : {
+		"type" : [
 			"HERO"
 		],
-		"class": "SPECIAL",
-		"value": 84000,
-		"slot": "RIGHT_HAND",
-		"text": {
-			"name": "Fused Angelic Alliance",
-			"description": "{Fused Angelic Alliance}\n\nArcane Foundry fee: 30 Mithril.\nSlot: Right hand. Frees 5 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nGrants +21 to all four primary skills, allows mixing good and neutral creatures without the usual alignment penalty, and casts Prayer at the start of combat for 10 rounds.",
-			"event": "The foundry's mithril flame seals the Angelic Alliance into a single artifact."
+		"class" : "SPECIAL",
+		"value" : 12000,
+		"slot" : "SHOULDERS",
+		"text" : {
+			"name" : "Fused Cloak of the Undead King",
+			"description" : "{Fused Cloak of the Undead King}\n\nArcane Foundry fee: 20 Mithril.\nSlot: Shoulders. Frees 2 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nAdds 30 percentage points to Necromancy and allows raising Skeletons, Walking Dead, Wights or Liches according to the hero's Necromancy level.",
+			"event" : "The foundry's mithril flame seals the Cloak of the Undead King into a single artifact."
 		},
-		"graphics": {
-			"image": "artifacts/mithrilFusion/mithrilFusedAngelicAlliance",
-			"scenarioBonus": "artifacts/mithrilFusion/mithrilFusedAngelicAllianceLarge",
-			"map": "artifacts/zart156.def"
+		"graphics" : {
+			"image" : "artifacts/mithrilFusion/mithrilFusedCloakOfTheUndeadKing",
+			"scenarioBonus" : "artifacts/mithrilFusion/mithrilFusedCloakOfTheUndeadKingLarge",
+			"map" : "artifacts/zart156.def"
 		},
-		"bonuses": {
-			"angelicAlliance_alignmentMixGood": {
-				"type": "ALIGNMENT_MIX",
-				"subtype": "alignmentGood",
-				"propagator": "PLAYER",
-				"val": 0,
-				"valueType": "BASE_NUMBER"
+		"bonuses" : {
+			"cloakOfTheUndeadKing_skeleton" : {
+				"type" : "IMPROVED_NECROMANCY",
+				"subtype" : "skeleton",
+				"addInfo" : 0
 			},
-			"angelicAlliance_alignmentMixNeutral": {
-				"type": "ALIGNMENT_MIX",
-				"subtype": "alignmentNeutral",
-				"propagator": "PLAYER",
-				"val": 0,
-				"valueType": "BASE_NUMBER"
+			"cloakOfTheUndeadKing_walkingDead" : {
+				"type" : "IMPROVED_NECROMANCY",
+				"subtype" : "walkingDead",
+				"addInfo" : 1
 			},
-			"angelicAlliance_prayer": {
-				"subtype": "prayer",
-				"type": "OPENING_BATTLE_SPELL",
-				"val": 10,
-				"valueType": "BASE_NUMBER"
+			"cloakOfTheUndeadKing_wight" : {
+				"type" : "IMPROVED_NECROMANCY",
+				"subtype" : "wight",
+				"addInfo" : 2
 			},
-			"armorOfWonder_attack": {
-				"subtype": "attack",
-				"type": "PRIMARY_SKILL",
-				"val": 1,
-				"valueType": "BASE_NUMBER"
+			"cloakOfTheUndeadKing_lich" : {
+				"type" : "IMPROVED_NECROMANCY",
+				"subtype" : "lich",
+				"addInfo" : 3
 			},
-			"armorOfWonder_defence": {
-				"subtype": "defence",
-				"type": "PRIMARY_SKILL",
-				"val": 1,
-				"valueType": "BASE_NUMBER"
+			"amuletOfTheUndertaker_necromancy" : {
+				"type" : "UNDEAD_RAISE_PERCENTAGE",
+				"val" : 5,
+				"valueType" : "ADDITIVE_VALUE"
 			},
-			"armorOfWonder_spellpower": {
-				"subtype": "spellpower",
-				"type": "PRIMARY_SKILL",
-				"val": 1,
-				"valueType": "BASE_NUMBER"
+			"vampiresCowl_necromancy" : {
+				"type" : "UNDEAD_RAISE_PERCENTAGE",
+				"val" : 10,
+				"valueType" : "ADDITIVE_VALUE"
 			},
-			"armorOfWonder_knowledge": {
-				"subtype": "knowledge",
-				"type": "PRIMARY_SKILL",
-				"val": 1,
-				"valueType": "BASE_NUMBER"
-			},
-			"sandalsOfTheSaint_attack": {
-				"subtype": "attack",
-				"type": "PRIMARY_SKILL",
-				"val": 2,
-				"valueType": "BASE_NUMBER"
-			},
-			"sandalsOfTheSaint_defence": {
-				"subtype": "defence",
-				"type": "PRIMARY_SKILL",
-				"val": 2,
-				"valueType": "BASE_NUMBER"
-			},
-			"sandalsOfTheSaint_spellpower": {
-				"subtype": "spellpower",
-				"type": "PRIMARY_SKILL",
-				"val": 2,
-				"valueType": "BASE_NUMBER"
-			},
-			"sandalsOfTheSaint_knowledge": {
-				"subtype": "knowledge",
-				"type": "PRIMARY_SKILL",
-				"val": 2,
-				"valueType": "BASE_NUMBER"
-			},
-			"celestialNecklaceOfBliss_attack": {
-				"subtype": "attack",
-				"type": "PRIMARY_SKILL",
-				"val": 3,
-				"valueType": "BASE_NUMBER"
-			},
-			"celestialNecklaceOfBliss_defence": {
-				"subtype": "defence",
-				"type": "PRIMARY_SKILL",
-				"val": 3,
-				"valueType": "BASE_NUMBER"
-			},
-			"celestialNecklaceOfBliss_spellpower": {
-				"subtype": "spellpower",
-				"type": "PRIMARY_SKILL",
-				"val": 3,
-				"valueType": "BASE_NUMBER"
-			},
-			"celestialNecklaceOfBliss_knowledge": {
-				"subtype": "knowledge",
-				"type": "PRIMARY_SKILL",
-				"val": 3,
-				"valueType": "BASE_NUMBER"
-			},
-			"lionsShieldOfCourage_attack": {
-				"subtype": "attack",
-				"type": "PRIMARY_SKILL",
-				"val": 4,
-				"valueType": "BASE_NUMBER"
-			},
-			"lionsShieldOfCourage_defence": {
-				"subtype": "defence",
-				"type": "PRIMARY_SKILL",
-				"val": 4,
-				"valueType": "BASE_NUMBER"
-			},
-			"lionsShieldOfCourage_spellpower": {
-				"subtype": "spellpower",
-				"type": "PRIMARY_SKILL",
-				"val": 4,
-				"valueType": "BASE_NUMBER"
-			},
-			"lionsShieldOfCourage_knowledge": {
-				"subtype": "knowledge",
-				"type": "PRIMARY_SKILL",
-				"val": 4,
-				"valueType": "BASE_NUMBER"
-			},
-			"swordOfJudgement_attack": {
-				"subtype": "attack",
-				"type": "PRIMARY_SKILL",
-				"val": 5,
-				"valueType": "BASE_NUMBER"
-			},
-			"swordOfJudgement_defence": {
-				"subtype": "defence",
-				"type": "PRIMARY_SKILL",
-				"val": 5,
-				"valueType": "BASE_NUMBER"
-			},
-			"swordOfJudgement_spellpower": {
-				"subtype": "spellpower",
-				"type": "PRIMARY_SKILL",
-				"val": 5,
-				"valueType": "BASE_NUMBER"
-			},
-			"swordOfJudgement_knowledge": {
-				"subtype": "knowledge",
-				"type": "PRIMARY_SKILL",
-				"val": 5,
-				"valueType": "BASE_NUMBER"
-			},
-			"helmOfHeavenlyEnlightenment_attack": {
-				"subtype": "attack",
-				"type": "PRIMARY_SKILL",
-				"val": 6,
-				"valueType": "BASE_NUMBER"
-			},
-			"helmOfHeavenlyEnlightenment_defence": {
-				"subtype": "defence",
-				"type": "PRIMARY_SKILL",
-				"val": 6,
-				"valueType": "BASE_NUMBER"
-			},
-			"helmOfHeavenlyEnlightenment_spellpower": {
-				"subtype": "spellpower",
-				"type": "PRIMARY_SKILL",
-				"val": 6,
-				"valueType": "BASE_NUMBER"
-			},
-			"helmOfHeavenlyEnlightenment_knowledge": {
-				"subtype": "knowledge",
-				"type": "PRIMARY_SKILL",
-				"val": 6,
-				"valueType": "BASE_NUMBER"
+			"deadMansBoots_necromancy" : {
+				"type" : "UNDEAD_RAISE_PERCENTAGE",
+				"val" : 15,
+				"valueType" : "ADDITIVE_VALUE"
 			}
 		}
 	},
-	"mithrilFusedPowerOfTheDragonFather": {
-		"type": [
+	"mithrilFusedAngelicAlliance" : {
+		"type" : [
 			"HERO"
 		],
-		"class": "SPECIAL",
-		"value": 42000,
-		"slot": "TORSO",
-		"text": {
-			"name": "Fused Power of the Dragon Father",
-			"description": "{Fused Power of the Dragon Father}\n\nArcane Foundry fee: 45 Mithril.\nSlot: Torso. Frees 8 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nGrants +16 to all primary skills, +1 Morale and +1 Luck, and immunity to level 1–4 spells for the hero's troops.",
-			"event": "The foundry's mithril flame seals the Power of the Dragon Father into a single artifact."
+		"class" : "SPECIAL",
+		"value" : 84000,
+		"slot" : "RIGHT_HAND",
+		"text" : {
+			"name" : "Fused Angelic Alliance",
+			"description" : "{Fused Angelic Alliance}\n\nArcane Foundry fee: 30 Mithril.\nSlot: Right hand. Frees 5 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nGrants +21 to all four primary skills, allows mixing good and neutral creatures without the usual alignment penalty, and casts Prayer at the start of combat for 10 rounds.",
+			"event" : "The foundry's mithril flame seals the Angelic Alliance into a single artifact."
 		},
-		"graphics": {
-			"image": "artifacts/mithrilFusion/mithrilFusedPowerOfTheDragonFather",
-			"scenarioBonus": "artifacts/mithrilFusion/mithrilFusedPowerOfTheDragonFatherLarge",
-			"map": "artifacts/zart156.def"
+		"graphics" : {
+			"image" : "artifacts/mithrilFusion/mithrilFusedAngelicAlliance",
+			"scenarioBonus" : "artifacts/mithrilFusion/mithrilFusedAngelicAllianceLarge",
+			"map" : "artifacts/zart156.def"
 		},
-		"bonuses": {
-			"powerOfTheDragonFather_immunity": {
-				"type": "LEVEL_SPELL_IMMUNITY",
-				"val": 4,
-				"valueType": "AT_LEAST"
+		"bonuses" : {
+			"angelicAlliance_alignmentMixGood" : {
+				"type" : "ALIGNMENT_MIX",
+				"subtype" : "alignmentGood",
+				"propagator" : "PLAYER",
+				"val" : 0,
+				"valueType" : "BASE_NUMBER"
 			},
-			"powerOfTheDragonFather_attack": {
-				"subtype": "attack",
-				"type": "PRIMARY_SKILL",
-				"val": 6,
-				"valueType": "BASE_NUMBER"
+			"angelicAlliance_alignmentMixNeutral" : {
+				"type" : "ALIGNMENT_MIX",
+				"subtype" : "alignmentNeutral",
+				"propagator" : "PLAYER",
+				"val" : 0,
+				"valueType" : "BASE_NUMBER"
 			},
-			"powerOfTheDragonFather_defence": {
-				"subtype": "defence",
-				"type": "PRIMARY_SKILL",
-				"val": 6,
-				"valueType": "BASE_NUMBER"
+			"angelicAlliance_prayer" : {
+				"subtype" : "prayer",
+				"type" : "OPENING_BATTLE_SPELL",
+				"val" : 10,
+				"valueType" : "BASE_NUMBER"
 			},
-			"powerOfTheDragonFather_spellpower": {
-				"subtype": "spellpower",
-				"type": "PRIMARY_SKILL",
-				"val": 6,
-				"valueType": "BASE_NUMBER"
+			"armorOfWonder_attack" : {
+				"subtype" : "attack",
+				"type" : "PRIMARY_SKILL",
+				"val" : 1,
+				"valueType" : "BASE_NUMBER"
 			},
-			"powerOfTheDragonFather_knowledge": {
-				"subtype": "knowledge",
-				"type": "PRIMARY_SKILL",
-				"val": 6,
-				"valueType": "BASE_NUMBER"
+			"armorOfWonder_defence" : {
+				"subtype" : "defence",
+				"type" : "PRIMARY_SKILL",
+				"val" : 1,
+				"valueType" : "BASE_NUMBER"
 			},
-			"redDragonFlameTongue_attack": {
-				"subtype": "attack",
-				"type": "PRIMARY_SKILL",
-				"val": 2,
-				"valueType": "BASE_NUMBER"
+			"armorOfWonder_spellpower" : {
+				"subtype" : "spellpower",
+				"type" : "PRIMARY_SKILL",
+				"val" : 1,
+				"valueType" : "BASE_NUMBER"
 			},
-			"redDragonFlameTongue_defence": {
-				"subtype": "defence",
-				"type": "PRIMARY_SKILL",
-				"val": 2,
-				"valueType": "BASE_NUMBER"
+			"armorOfWonder_knowledge" : {
+				"subtype" : "knowledge",
+				"type" : "PRIMARY_SKILL",
+				"val" : 1,
+				"valueType" : "BASE_NUMBER"
 			},
-			"dragonScaleShield_attack": {
-				"subtype": "attack",
-				"type": "PRIMARY_SKILL",
-				"val": 3,
-				"valueType": "BASE_NUMBER"
+			"sandalsOfTheSaint_attack" : {
+				"subtype" : "attack",
+				"type" : "PRIMARY_SKILL",
+				"val" : 2,
+				"valueType" : "BASE_NUMBER"
 			},
-			"dragonScaleShield_defence": {
-				"subtype": "defence",
-				"type": "PRIMARY_SKILL",
-				"val": 3,
-				"valueType": "BASE_NUMBER"
+			"sandalsOfTheSaint_defence" : {
+				"subtype" : "defence",
+				"type" : "PRIMARY_SKILL",
+				"val" : 2,
+				"valueType" : "BASE_NUMBER"
 			},
-			"dragonScaleArmor_attack": {
-				"subtype": "attack",
-				"type": "PRIMARY_SKILL",
-				"val": 4,
-				"valueType": "BASE_NUMBER"
+			"sandalsOfTheSaint_spellpower" : {
+				"subtype" : "spellpower",
+				"type" : "PRIMARY_SKILL",
+				"val" : 2,
+				"valueType" : "BASE_NUMBER"
 			},
-			"dragonScaleArmor_defence": {
-				"subtype": "defence",
-				"type": "PRIMARY_SKILL",
-				"val": 4,
-				"valueType": "BASE_NUMBER"
+			"sandalsOfTheSaint_knowledge" : {
+				"subtype" : "knowledge",
+				"type" : "PRIMARY_SKILL",
+				"val" : 2,
+				"valueType" : "BASE_NUMBER"
 			},
-			"dragonboneGreaves_spellpower": {
-				"subtype": "spellpower",
-				"type": "PRIMARY_SKILL",
-				"val": 1,
-				"valueType": "BASE_NUMBER"
+			"celestialNecklaceOfBliss_attack" : {
+				"subtype" : "attack",
+				"type" : "PRIMARY_SKILL",
+				"val" : 3,
+				"valueType" : "BASE_NUMBER"
 			},
-			"dragonboneGreaves_knowledge": {
-				"subtype": "knowledge",
-				"type": "PRIMARY_SKILL",
-				"val": 1,
-				"valueType": "BASE_NUMBER"
+			"celestialNecklaceOfBliss_defence" : {
+				"subtype" : "defence",
+				"type" : "PRIMARY_SKILL",
+				"val" : 3,
+				"valueType" : "BASE_NUMBER"
 			},
-			"dragonWingTabard_spellpower": {
-				"subtype": "spellpower",
-				"type": "PRIMARY_SKILL",
-				"val": 2,
-				"valueType": "BASE_NUMBER"
+			"celestialNecklaceOfBliss_spellpower" : {
+				"subtype" : "spellpower",
+				"type" : "PRIMARY_SKILL",
+				"val" : 3,
+				"valueType" : "BASE_NUMBER"
 			},
-			"dragonWingTabard_knowledge": {
-				"subtype": "knowledge",
-				"type": "PRIMARY_SKILL",
-				"val": 2,
-				"valueType": "BASE_NUMBER"
+			"celestialNecklaceOfBliss_knowledge" : {
+				"subtype" : "knowledge",
+				"type" : "PRIMARY_SKILL",
+				"val" : 3,
+				"valueType" : "BASE_NUMBER"
 			},
-			"necklaceOfDragonteeth_spellpower": {
-				"subtype": "spellpower",
-				"type": "PRIMARY_SKILL",
-				"val": 3,
-				"valueType": "BASE_NUMBER"
+			"lionsShieldOfCourage_attack" : {
+				"subtype" : "attack",
+				"type" : "PRIMARY_SKILL",
+				"val" : 4,
+				"valueType" : "BASE_NUMBER"
 			},
-			"necklaceOfDragonteeth_knowledge": {
-				"subtype": "knowledge",
-				"type": "PRIMARY_SKILL",
-				"val": 3,
-				"valueType": "BASE_NUMBER"
+			"lionsShieldOfCourage_defence" : {
+				"subtype" : "defence",
+				"type" : "PRIMARY_SKILL",
+				"val" : 4,
+				"valueType" : "BASE_NUMBER"
 			},
-			"crownOfDragontooth_spellpower": {
-				"subtype": "spellpower",
-				"type": "PRIMARY_SKILL",
-				"val": 4,
-				"valueType": "BASE_NUMBER"
+			"lionsShieldOfCourage_spellpower" : {
+				"subtype" : "spellpower",
+				"type" : "PRIMARY_SKILL",
+				"val" : 4,
+				"valueType" : "BASE_NUMBER"
 			},
-			"crownOfDragontooth_knowledge": {
-				"subtype": "knowledge",
-				"type": "PRIMARY_SKILL",
-				"val": 4,
-				"valueType": "BASE_NUMBER"
+			"lionsShieldOfCourage_knowledge" : {
+				"subtype" : "knowledge",
+				"type" : "PRIMARY_SKILL",
+				"val" : 4,
+				"valueType" : "BASE_NUMBER"
 			},
-			"stillEyeOfTheDragon_morale": {
-				"type": "MORALE",
-				"val": 1,
-				"valueType": "BASE_NUMBER"
+			"swordOfJudgement_attack" : {
+				"subtype" : "attack",
+				"type" : "PRIMARY_SKILL",
+				"val" : 5,
+				"valueType" : "BASE_NUMBER"
 			},
-			"stillEyeOfTheDragon_luck": {
-				"type": "LUCK",
-				"val": 1,
-				"valueType": "BASE_NUMBER"
+			"swordOfJudgement_defence" : {
+				"subtype" : "defence",
+				"type" : "PRIMARY_SKILL",
+				"val" : 5,
+				"valueType" : "BASE_NUMBER"
+			},
+			"swordOfJudgement_spellpower" : {
+				"subtype" : "spellpower",
+				"type" : "PRIMARY_SKILL",
+				"val" : 5,
+				"valueType" : "BASE_NUMBER"
+			},
+			"swordOfJudgement_knowledge" : {
+				"subtype" : "knowledge",
+				"type" : "PRIMARY_SKILL",
+				"val" : 5,
+				"valueType" : "BASE_NUMBER"
+			},
+			"helmOfHeavenlyEnlightenment_attack" : {
+				"subtype" : "attack",
+				"type" : "PRIMARY_SKILL",
+				"val" : 6,
+				"valueType" : "BASE_NUMBER"
+			},
+			"helmOfHeavenlyEnlightenment_defence" : {
+				"subtype" : "defence",
+				"type" : "PRIMARY_SKILL",
+				"val" : 6,
+				"valueType" : "BASE_NUMBER"
+			},
+			"helmOfHeavenlyEnlightenment_spellpower" : {
+				"subtype" : "spellpower",
+				"type" : "PRIMARY_SKILL",
+				"val" : 6,
+				"valueType" : "BASE_NUMBER"
+			},
+			"helmOfHeavenlyEnlightenment_knowledge" : {
+				"subtype" : "knowledge",
+				"type" : "PRIMARY_SKILL",
+				"val" : 6,
+				"valueType" : "BASE_NUMBER"
+			}
+		}
+	},
+	"mithrilFusedPowerOfTheDragonFather" : {
+		"type" : [
+			"HERO"
+		],
+		"class" : "SPECIAL",
+		"value" : 42000,
+		"slot" : "TORSO",
+		"text" : {
+			"name" : "Fused Power of the Dragon Father",
+			"description" : "{Fused Power of the Dragon Father}\n\nArcane Foundry fee: 45 Mithril.\nSlot: Torso. Frees 8 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nGrants +16 to all primary skills, +1 Morale and +1 Luck, and immunity to level 1–4 spells for the hero's troops.",
+			"event" : "The foundry's mithril flame seals the Power of the Dragon Father into a single artifact."
+		},
+		"graphics" : {
+			"image" : "artifacts/mithrilFusion/mithrilFusedPowerOfTheDragonFather",
+			"scenarioBonus" : "artifacts/mithrilFusion/mithrilFusedPowerOfTheDragonFatherLarge",
+			"map" : "artifacts/zart156.def"
+		},
+		"bonuses" : {
+			"powerOfTheDragonFather_immunity" : {
+				"type" : "LEVEL_SPELL_IMMUNITY",
+				"val" : 4,
+				"valueType" : "AT_LEAST"
+			},
+			"powerOfTheDragonFather_attack" : {
+				"subtype" : "attack",
+				"type" : "PRIMARY_SKILL",
+				"val" : 6,
+				"valueType" : "BASE_NUMBER"
+			},
+			"powerOfTheDragonFather_defence" : {
+				"subtype" : "defence",
+				"type" : "PRIMARY_SKILL",
+				"val" : 6,
+				"valueType" : "BASE_NUMBER"
+			},
+			"powerOfTheDragonFather_spellpower" : {
+				"subtype" : "spellpower",
+				"type" : "PRIMARY_SKILL",
+				"val" : 6,
+				"valueType" : "BASE_NUMBER"
+			},
+			"powerOfTheDragonFather_knowledge" : {
+				"subtype" : "knowledge",
+				"type" : "PRIMARY_SKILL",
+				"val" : 6,
+				"valueType" : "BASE_NUMBER"
+			},
+			"redDragonFlameTongue_attack" : {
+				"subtype" : "attack",
+				"type" : "PRIMARY_SKILL",
+				"val" : 2,
+				"valueType" : "BASE_NUMBER"
+			},
+			"redDragonFlameTongue_defence" : {
+				"subtype" : "defence",
+				"type" : "PRIMARY_SKILL",
+				"val" : 2,
+				"valueType" : "BASE_NUMBER"
+			},
+			"dragonScaleShield_attack" : {
+				"subtype" : "attack",
+				"type" : "PRIMARY_SKILL",
+				"val" : 3,
+				"valueType" : "BASE_NUMBER"
+			},
+			"dragonScaleShield_defence" : {
+				"subtype" : "defence",
+				"type" : "PRIMARY_SKILL",
+				"val" : 3,
+				"valueType" : "BASE_NUMBER"
+			},
+			"dragonScaleArmor_attack" : {
+				"subtype" : "attack",
+				"type" : "PRIMARY_SKILL",
+				"val" : 4,
+				"valueType" : "BASE_NUMBER"
+			},
+			"dragonScaleArmor_defence" : {
+				"subtype" : "defence",
+				"type" : "PRIMARY_SKILL",
+				"val" : 4,
+				"valueType" : "BASE_NUMBER"
+			},
+			"dragonboneGreaves_spellpower" : {
+				"subtype" : "spellpower",
+				"type" : "PRIMARY_SKILL",
+				"val" : 1,
+				"valueType" : "BASE_NUMBER"
+			},
+			"dragonboneGreaves_knowledge" : {
+				"subtype" : "knowledge",
+				"type" : "PRIMARY_SKILL",
+				"val" : 1,
+				"valueType" : "BASE_NUMBER"
+			},
+			"dragonWingTabard_spellpower" : {
+				"subtype" : "spellpower",
+				"type" : "PRIMARY_SKILL",
+				"val" : 2,
+				"valueType" : "BASE_NUMBER"
+			},
+			"dragonWingTabard_knowledge" : {
+				"subtype" : "knowledge",
+				"type" : "PRIMARY_SKILL",
+				"val" : 2,
+				"valueType" : "BASE_NUMBER"
+			},
+			"necklaceOfDragonteeth_spellpower" : {
+				"subtype" : "spellpower",
+				"type" : "PRIMARY_SKILL",
+				"val" : 3,
+				"valueType" : "BASE_NUMBER"
+			},
+			"necklaceOfDragonteeth_knowledge" : {
+				"subtype" : "knowledge",
+				"type" : "PRIMARY_SKILL",
+				"val" : 3,
+				"valueType" : "BASE_NUMBER"
+			},
+			"crownOfDragontooth_spellpower" : {
+				"subtype" : "spellpower",
+				"type" : "PRIMARY_SKILL",
+				"val" : 4,
+				"valueType" : "BASE_NUMBER"
+			},
+			"crownOfDragontooth_knowledge" : {
+				"subtype" : "knowledge",
+				"type" : "PRIMARY_SKILL",
+				"val" : 4,
+				"valueType" : "BASE_NUMBER"
+			},
+			"stillEyeOfTheDragon_morale" : {
+				"type" : "MORALE",
+				"val" : 1,
+				"valueType" : "BASE_NUMBER"
+			},
+			"stillEyeOfTheDragon_luck" : {
+				"type" : "LUCK",
+				"val" : 1,
+				"valueType" : "BASE_NUMBER"
 			}
 		},
-		"instanceBonuses": {
-			"quietEyeOfTheDragon_attack": {
-				"subtype": "attack",
-				"type": "PRIMARY_SKILL",
-				"val": 1,
-				"valueType": "BASE_NUMBER"
+		"instanceBonuses" : {
+			"quietEyeOfTheDragon_attack" : {
+				"subtype" : "attack",
+				"type" : "PRIMARY_SKILL",
+				"val" : 1,
+				"valueType" : "BASE_NUMBER"
 			},
-			"quietEyeOfTheDragon_defence": {
-				"subtype": "defence",
-				"type": "PRIMARY_SKILL",
-				"val": 1,
-				"valueType": "BASE_NUMBER"
+			"quietEyeOfTheDragon_defence" : {
+				"subtype" : "defence",
+				"type" : "PRIMARY_SKILL",
+				"val" : 1,
+				"valueType" : "BASE_NUMBER"
 			}
 		}
 	}

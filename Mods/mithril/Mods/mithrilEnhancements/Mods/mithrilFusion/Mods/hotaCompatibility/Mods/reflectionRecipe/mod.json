@@ -1,25 +1,25 @@
 {
-	"name": "Pendant of Reflection Fusion",
-	"description": "Optional recipe. Conflicts with HotA Banned Artifacts.",
-	"version": "0.0.2",
-	"author": "WoG Team & contributors; HotA Crew / VCMI Team (source mechanics)",
-	"modType": "Compatibility",
-	"licenseName": "Creative Commons Attribution-ShareAlike 4.0",
-	"licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
-	"keepDisabled": false,
-	"compatibility": {
-		"min": "1.8.0"
+	"name" : "Pendant of Reflection Fusion",
+	"description" : "Optional recipe. Conflicts with HotA Banned Artifacts.",
+	"version" : "0.0.2",
+	"author" : "WoG Team & contributors; HotA Crew / VCMI Team (source mechanics)",
+	"modType" : "Compatibility",
+	"licenseName" : "Creative Commons Attribution-ShareAlike 4.0",
+	"licenseURL" : "https://creativecommons.org/licenses/by-sa/4.0/",
+	"keepDisabled" : false,
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"depends": [
+	"depends" : [
 		"hota.artifacts"
 	],
-	"conflicts": [
+	"conflicts" : [
 		"hota.gamebalance.artifacts.bannedartifacts"
 	],
-	"softDepends": [
+	"softDepends" : [
 		"hota.gamebalance.artifacts.bannedartifacts"
 	],
-	"objects": [
+	"objects" : [
 		"config/recipes.json"
 	]
 }

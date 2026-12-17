@@ -1,68 +1,68 @@
 {
-	"wake-of-gods.mithril.mithrilenhancements.mithrilfusion:mithrilArcaneFoundry": {
-		"types": {
-			"mithrilArcaneFoundry": {
-				"rewards": {
-					"appendItems": [
+	"wake-of-gods.mithril.mithrilenhancements.mithrilfusion:mithrilArcaneFoundry" : {
+		"types" : {
+			"mithrilArcaneFoundry" : {
+				"rewards" : {
+					"appendItems" : [
 						{
-							"limiter": {
-								"artifacts": [
+							"limiter" : {
+								"artifacts" : [
 									"hota.artifacts:diplomatsCloak"
 								],
-								"resources": {
-									"mithril": 10
+								"resources" : {
+									"mithril" : 10
 								}
 							},
-							"takenArtifacts": [
+							"takenArtifacts" : [
 								"hota.artifacts:diplomatsCloak"
 							],
-							"resources": {
-								"mithril": -10
+							"resources" : {
+								"mithril" : -10
 							},
-							"artifacts": [
+							"artifacts" : [
 								"mithrilFusedDiplomatsCloak"
 							],
-							"message": "{Arcane Foundry}\n\nExchange: Diplomat's Cloak + 10 Mithril.\nReceive: Fused Diplomat's Cloak.\nSlot: Shoulders. Frees 2 equipment slots.\n\nPermanent fusion; cannot be disassembled."
+							"message" : "{Arcane Foundry}\n\nExchange: Diplomat's Cloak + 10 Mithril.\nReceive: Fused Diplomat's Cloak.\nSlot: Shoulders. Frees 2 equipment slots.\n\nPermanent fusion; cannot be disassembled."
 						},
 						{
-							"limiter": {
-								"artifacts": [
+							"limiter" : {
+								"artifacts" : [
 									"hota.artifacts:goldenGoose"
 								],
-								"resources": {
-									"mithril": 25
+								"resources" : {
+									"mithril" : 25
 								}
 							},
-							"takenArtifacts": [
+							"takenArtifacts" : [
 								"hota.artifacts:goldenGoose"
 							],
-							"resources": {
-								"mithril": -25
+							"resources" : {
+								"mithril" : -25
 							},
-							"artifacts": [
+							"artifacts" : [
 								"mithrilFusedGoldenGoose"
 							],
-							"message": "{Arcane Foundry}\n\nExchange: Golden Goose + 25 Mithril.\nReceive: Fused Golden Goose.\nSlot: Miscellaneous. Frees 2 equipment slots.\n\nPermanent fusion; cannot be disassembled."
+							"message" : "{Arcane Foundry}\n\nExchange: Golden Goose + 25 Mithril.\nReceive: Fused Golden Goose.\nSlot: Miscellaneous. Frees 2 equipment slots.\n\nPermanent fusion; cannot be disassembled."
 						},
 						{
-							"limiter": {
-								"artifacts": [
+							"limiter" : {
+								"artifacts" : [
 									"hota.artifacts:ironfistOfTheOgre"
 								],
-								"resources": {
-									"mithril": 20
+								"resources" : {
+									"mithril" : 20
 								}
 							},
-							"takenArtifacts": [
+							"takenArtifacts" : [
 								"hota.artifacts:ironfistOfTheOgre"
 							],
-							"resources": {
-								"mithril": -20
+							"resources" : {
+								"mithril" : -20
 							},
-							"artifacts": [
+							"artifacts" : [
 								"mithrilFusedIronfistOfTheOgre"
 							],
-							"message": "{Arcane Foundry}\n\nExchange: Ironfist of the Ogre + 20 Mithril.\nReceive: Fused Ironfist of the Ogre.\nSlot: Right hand. Frees 3 equipment slots.\n\nPermanent fusion; cannot be disassembled."
+							"message" : "{Arcane Foundry}\n\nExchange: Ironfist of the Ogre + 20 Mithril.\nReceive: Fused Ironfist of the Ogre.\nSlot: Right hand. Frees 3 equipment slots.\n\nPermanent fusion; cannot be disassembled."
 						}
 					]
 				}

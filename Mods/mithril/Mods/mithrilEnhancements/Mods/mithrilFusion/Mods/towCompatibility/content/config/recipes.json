@@ -1,48 +1,48 @@
 {
-	"wake-of-gods.mithril.mithrilenhancements.mithrilfusion:mithrilArcaneFoundry": {
-		"types": {
-			"mithrilArcaneFoundry": {
-				"rewards": {
-					"appendItems": [
+	"wake-of-gods.mithril.mithrilenhancements.mithrilfusion:mithrilArcaneFoundry" : {
+		"types" : {
+			"mithrilArcaneFoundry" : {
+				"rewards" : {
+					"appendItems" : [
 						{
-							"limiter": {
-								"artifacts": [
+							"limiter" : {
+								"artifacts" : [
 									"tides-of-war.artifacts:mdtBinoculars"
 								],
-								"resources": {
-									"mithril": 6
+								"resources" : {
+									"mithril" : 6
 								}
 							},
-							"takenArtifacts": [
+							"takenArtifacts" : [
 								"tides-of-war.artifacts:mdtBinoculars"
 							],
-							"resources": {
-								"mithril": -6
+							"resources" : {
+								"mithril" : -6
 							},
-							"artifacts": [
+							"artifacts" : [
 								"mithrilFusedBinoculars"
 							],
-							"message": "{Arcane Foundry}\n\nExchange: Binoculars + 6 Mithril.\nReceive: Fused Binoculars.\nSlot: Miscellaneous. Frees 2 equipment slots.\n\nPermanent fusion; cannot be disassembled."
+							"message" : "{Arcane Foundry}\n\nExchange: Binoculars + 6 Mithril.\nReceive: Fused Binoculars.\nSlot: Miscellaneous. Frees 2 equipment slots.\n\nPermanent fusion; cannot be disassembled."
 						},
 						{
-							"limiter": {
-								"artifacts": [
+							"limiter" : {
+								"artifacts" : [
 									"tides-of-war.artifacts:mdtThirdEye"
 								],
-								"resources": {
-									"mithril": 10
+								"resources" : {
+									"mithril" : 10
 								}
 							},
-							"takenArtifacts": [
+							"takenArtifacts" : [
 								"tides-of-war.artifacts:mdtThirdEye"
 							],
-							"resources": {
-								"mithril": -10
+							"resources" : {
+								"mithril" : -10
 							},
-							"artifacts": [
+							"artifacts" : [
 								"mithrilFusedThirdEye"
 							],
-							"message": "{Arcane Foundry}\n\nExchange: Third Eye + 10 Mithril.\nReceive: Fused Third Eye.\nSlot: Miscellaneous. Frees 2 equipment slots.\n\nPermanent fusion; cannot be disassembled."
+							"message" : "{Arcane Foundry}\n\nExchange: Third Eye + 10 Mithril.\nReceive: Fused Third Eye.\nSlot: Miscellaneous. Frees 2 equipment slots.\n\nPermanent fusion; cannot be disassembled."
 						}
 					]
 				}

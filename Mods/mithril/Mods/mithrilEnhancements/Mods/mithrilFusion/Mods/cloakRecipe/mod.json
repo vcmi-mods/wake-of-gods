@@ -1,23 +1,23 @@
 {
-	"name": "Cloak of the Undead King Fusion",
-	"description": "Optional recipe. Disabled when HotA Disallow Cloak of the Undead King is active. Map-specific bans still require map author review.",
-	"version": "0.0.2",
-	"author": "WoG Team & contributors; HotA Crew / VCMI Team (source mechanics)",
-	"modType": "Compatibility",
-	"licenseName": "Creative Commons Attribution-ShareAlike 4.0",
-	"licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
-	"keepDisabled": false,
-	"compatibility": {
-		"min": "1.8.0"
+	"name" : "Cloak of the Undead King Fusion",
+	"description" : "Optional recipe. Disabled when HotA Disallow Cloak of the Undead King is active. Map-specific bans still require map author review.",
+	"version" : "0.0.2",
+	"author" : "WoG Team & contributors; HotA Crew / VCMI Team (source mechanics)",
+	"modType" : "Compatibility",
+	"licenseName" : "Creative Commons Attribution-ShareAlike 4.0",
+	"licenseURL" : "https://creativecommons.org/licenses/by-sa/4.0/",
+	"keepDisabled" : false,
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"depends": [],
-	"conflicts": [
+	"depends" : [],
+	"conflicts" : [
 		"hota.gamebalance.artifacts.bannedcotuk"
 	],
-	"softDepends": [
+	"softDepends" : [
 		"hota.gamebalance.artifacts.bannedcotuk"
 	],
-	"objects": [
+	"objects" : [
 		"config/recipes.json"
 	]
 }

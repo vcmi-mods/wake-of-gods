@@ -1,28 +1,28 @@
 {
-	"wake-of-gods.mithril.mithrilenhancements.mithrilfusion:mithrilArcaneFoundry": {
-		"types": {
-			"mithrilArcaneFoundry": {
-				"rewards": {
-					"appendItems": [
+	"wake-of-gods.mithril.mithrilenhancements.mithrilfusion:mithrilArcaneFoundry" : {
+		"types" : {
+			"mithrilArcaneFoundry" : {
+				"rewards" : {
+					"appendItems" : [
 						{
-							"limiter": {
-								"artifacts": [
+							"limiter" : {
+								"artifacts" : [
 									"hota.artifacts:pendantOfReflection"
 								],
-								"resources": {
-									"mithril": 12
+								"resources" : {
+									"mithril" : 12
 								}
 							},
-							"takenArtifacts": [
+							"takenArtifacts" : [
 								"hota.artifacts:pendantOfReflection"
 							],
-							"resources": {
-								"mithril": -12
+							"resources" : {
+								"mithril" : -12
 							},
-							"artifacts": [
+							"artifacts" : [
 								"wake-of-gods.mithril.mithrilenhancements.mithrilfusion.hotacompatibility:mithrilFusedPendantOfReflection"
 							],
-							"message": "{Arcane Foundry}\n\nExchange: Pendant of Reflection + 12 Mithril.\nReceive: Fused Pendant of Reflection.\nSlot: Neck. Frees 2 equipment slots.\n\nPermanent fusion; cannot be disassembled."
+							"message" : "{Arcane Foundry}\n\nExchange: Pendant of Reflection + 12 Mithril.\nReceive: Fused Pendant of Reflection.\nSlot: Neck. Frees 2 equipment slots.\n\nPermanent fusion; cannot be disassembled."
 						}
 					]
 				}

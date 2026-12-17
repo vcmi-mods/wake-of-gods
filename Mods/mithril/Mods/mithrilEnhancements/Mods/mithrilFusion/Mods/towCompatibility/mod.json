@@ -1,22 +1,22 @@
 {
-	"author": "WoG Team & contributors; Tides of War Mod Design Team (source mechanics)",
-	"modType": "Compatibility",
-	"version": "0.0.2",
-	"keepDisabled": false,
-	"compatibility": {
-		"min": "1.8.0"
+	"author" : "WoG Team & contributors; Tides of War Mod Design Team (source mechanics)",
+	"modType" : "Compatibility",
+	"version" : "0.0.2",
+	"keepDisabled" : false,
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"licenseName": "Creative Commons Attribution-ShareAlike 4.0",
-	"licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
-	"name": "Tides of War Compatibility",
-	"description": "Adds two permanent fusion recipes for existing ToW combination artifacts.",
-	"depends": [
+	"licenseName" : "Creative Commons Attribution-ShareAlike 4.0",
+	"licenseURL" : "https://creativecommons.org/licenses/by-sa/4.0/",
+	"name" : "Tides of War Compatibility",
+	"description" : "Adds two permanent fusion recipes for existing ToW combination artifacts.",
+	"depends" : [
 		"tides-of-war.artifacts"
 	],
-	"artifacts": [
+	"artifacts" : [
 		"config/artifacts.json"
 	],
-	"objects": [
+	"objects" : [
 		"config/recipes.json"
 	]
 }

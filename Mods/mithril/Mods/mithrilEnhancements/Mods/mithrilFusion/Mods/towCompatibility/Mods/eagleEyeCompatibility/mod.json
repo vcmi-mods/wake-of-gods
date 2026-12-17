@@ -1,20 +1,20 @@
 {
-	"author": "WoG Team & contributors; Tides of War Mod Design Team (source mechanics)",
-	"modType": "Compatibility",
-	"version": "0.0.1",
-	"keepDisabled": false,
-	"compatibility": {
-		"min": "1.8.0"
+	"author" : "WoG Team & contributors; Tides of War Mod Design Team (source mechanics)",
+	"modType" : "Compatibility",
+	"version" : "0.0.1",
+	"keepDisabled" : false,
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"licenseName": "Creative Commons Attribution-ShareAlike 4.0",
-	"licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
-	"name": "HotA Eagle Eye Compatibility",
-	"description": "Preserves HotA Eagle Eye component modifications in fused Third Eye.",
-	"depends": [
+	"licenseName" : "Creative Commons Attribution-ShareAlike 4.0",
+	"licenseURL" : "https://creativecommons.org/licenses/by-sa/4.0/",
+	"name" : "HotA Eagle Eye Compatibility",
+	"description" : "Preserves HotA Eagle Eye component modifications in fused Third Eye.",
+	"depends" : [
 		"hota.gamebalance.skills.eagleeye",
 		"tides-of-war.artifacts"
 	],
-	"artifacts": [
+	"artifacts" : [
 		"config/artifacts.json"
 	]
 }

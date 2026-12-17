@@ -1,261 +1,261 @@
 {
-	"mithrilArcaneFoundry": {
-		"name": "Arcane Foundry",
-		"handler": "configurable",
-		"types": {
-			"mithrilArcaneFoundry": {
-				"name": "Arcane Foundry",
-				"blockedVisitable": false,
-				"visitMode": "unlimited",
-				"selectMode": "selectPlayer",
-				"canRefuse": true,
-				"description": "Permanent fusion of combination artifacts.",
-				"onEmptyMessage": "{Arcane Foundry}\n\nNo fusion is available for this hero. Bring a supported assembled combination artifact and enough Mithril. Loose components and already fused artifacts cannot be exchanged.",
-				"rewards": [
+	"mithrilArcaneFoundry" : {
+		"name" : "Arcane Foundry",
+		"handler" : "configurable",
+		"types" : {
+			"mithrilArcaneFoundry" : {
+				"name" : "Arcane Foundry",
+				"blockedVisitable" : false,
+				"visitMode" : "unlimited",
+				"selectMode" : "selectPlayer",
+				"canRefuse" : true,
+				"description" : "Permanent fusion of combination artifacts.",
+				"onEmptyMessage" : "{Arcane Foundry}\n\nNo fusion is available for this hero. Bring a supported assembled combination artifact and enough Mithril. Loose components and already fused artifacts cannot be exchanged.",
+				"rewards" : [
 					{
-						"limiter": {
-							"artifacts": [
+						"limiter" : {
+							"artifacts" : [
 								"core:wizardsWell"
 							],
-							"resources": {
-								"mithril": 5
+							"resources" : {
+								"mithril" : 5
 							}
 						},
-						"takenArtifacts": [
+						"takenArtifacts" : [
 							"core:wizardsWell"
 						],
-						"resources": {
-							"mithril": -5
+						"resources" : {
+							"mithril" : -5
 						},
-						"artifacts": [
+						"artifacts" : [
 							"mithrilFusedWizardsWell"
 						],
-						"message": "{Arcane Foundry}\n\nExchange: Wizard's Well + 5 Mithril.\nReceive: Fused Wizard's Well.\nSlot: Miscellaneous. Frees 2 equipment slots.\n\nPermanent fusion; cannot be disassembled."
+						"message" : "{Arcane Foundry}\n\nExchange: Wizard's Well + 5 Mithril.\nReceive: Fused Wizard's Well.\nSlot: Miscellaneous. Frees 2 equipment slots.\n\nPermanent fusion; cannot be disassembled."
 					},
 					{
-						"limiter": {
-							"artifacts": [
+						"limiter" : {
+							"artifacts" : [
 								"core:ringOfTheMagi"
 							],
-							"resources": {
-								"mithril": 5
+							"resources" : {
+								"mithril" : 5
 							}
 						},
-						"takenArtifacts": [
+						"takenArtifacts" : [
 							"core:ringOfTheMagi"
 						],
-						"resources": {
-							"mithril": -5
+						"resources" : {
+							"mithril" : -5
 						},
-						"artifacts": [
+						"artifacts" : [
 							"mithrilFusedRingOfTheMagi"
 						],
-						"message": "{Arcane Foundry}\n\nExchange: Ring of the Magi + 5 Mithril.\nReceive: Fused Ring of the Magi.\nSlot: Ring. Frees 2 equipment slots.\n\nPermanent fusion; cannot be disassembled."
+						"message" : "{Arcane Foundry}\n\nExchange: Ring of the Magi + 5 Mithril.\nReceive: Fused Ring of the Magi.\nSlot: Ring. Frees 2 equipment slots.\n\nPermanent fusion; cannot be disassembled."
 					},
 					{
-						"limiter": {
-							"artifacts": [
+						"limiter" : {
+							"artifacts" : [
 								"core:admiralsHat"
 							],
-							"resources": {
-								"mithril": 6
+							"resources" : {
+								"mithril" : 6
 							}
 						},
-						"takenArtifacts": [
+						"takenArtifacts" : [
 							"core:admiralsHat"
 						],
-						"resources": {
-							"mithril": -6
+						"resources" : {
+							"mithril" : -6
 						},
-						"artifacts": [
+						"artifacts" : [
 							"mithrilFusedAdmiralsHat"
 						],
-						"message": "{Arcane Foundry}\n\nExchange: Admiral's Hat + 6 Mithril.\nReceive: Fused Admiral's Hat.\nSlot: Head. Frees 1 equipment slot.\n\nPermanent fusion; cannot be disassembled."
+						"message" : "{Arcane Foundry}\n\nExchange: Admiral's Hat + 6 Mithril.\nReceive: Fused Admiral's Hat.\nSlot: Head. Frees 1 equipment slot.\n\nPermanent fusion; cannot be disassembled."
 					},
 					{
-						"limiter": {
-							"artifacts": [
+						"limiter" : {
+							"artifacts" : [
 								"core:cornucopia"
 							],
-							"resources": {
-								"mithril": 12
+							"resources" : {
+								"mithril" : 12
 							}
 						},
-						"takenArtifacts": [
+						"takenArtifacts" : [
 							"core:cornucopia"
 						],
-						"resources": {
-							"mithril": -12
+						"resources" : {
+							"mithril" : -12
 						},
-						"artifacts": [
+						"artifacts" : [
 							"mithrilFusedCornucopia"
 						],
-						"message": "{Arcane Foundry}\n\nExchange: Cornucopia + 12 Mithril.\nReceive: Fused Cornucopia.\nSlot: Miscellaneous. Frees 3 equipment slots.\n\nPermanent fusion; cannot be disassembled."
+						"message" : "{Arcane Foundry}\n\nExchange: Cornucopia + 12 Mithril.\nReceive: Fused Cornucopia.\nSlot: Miscellaneous. Frees 3 equipment slots.\n\nPermanent fusion; cannot be disassembled."
 					},
 					{
-						"limiter": {
-							"artifacts": [
+						"limiter" : {
+							"artifacts" : [
 								"core:elixirOfLife"
 							],
-							"resources": {
-								"mithril": 10
+							"resources" : {
+								"mithril" : 10
 							}
 						},
-						"takenArtifacts": [
+						"takenArtifacts" : [
 							"core:elixirOfLife"
 						],
-						"resources": {
-							"mithril": -10
+						"resources" : {
+							"mithril" : -10
 						},
-						"artifacts": [
+						"artifacts" : [
 							"mithrilFusedElixirOfLife"
 						],
-						"message": "{Arcane Foundry}\n\nExchange: Elixir of Life + 10 Mithril.\nReceive: Fused Elixir of Life.\nSlot: Miscellaneous. Frees 2 equipment slots.\n\nPermanent fusion; cannot be disassembled."
+						"message" : "{Arcane Foundry}\n\nExchange: Elixir of Life + 10 Mithril.\nReceive: Fused Elixir of Life.\nSlot: Miscellaneous. Frees 2 equipment slots.\n\nPermanent fusion; cannot be disassembled."
 					},
 					{
-						"limiter": {
-							"artifacts": [
+						"limiter" : {
+							"artifacts" : [
 								"core:bowOfTheSharpshooter"
 							],
-							"resources": {
-								"mithril": 10
+							"resources" : {
+								"mithril" : 10
 							}
 						},
-						"takenArtifacts": [
+						"takenArtifacts" : [
 							"core:bowOfTheSharpshooter"
 						],
-						"resources": {
-							"mithril": -10
+						"resources" : {
+							"mithril" : -10
 						},
-						"artifacts": [
+						"artifacts" : [
 							"mithrilFusedBowOfTheSharpshooter"
 						],
-						"message": "{Arcane Foundry}\n\nExchange: Bow of the Sharpshooter + 10 Mithril.\nReceive: Fused Bow of the Sharpshooter.\nSlot: Miscellaneous. Frees 2 equipment slots.\n\nPermanent fusion; cannot be disassembled."
+						"message" : "{Arcane Foundry}\n\nExchange: Bow of the Sharpshooter + 10 Mithril.\nReceive: Fused Bow of the Sharpshooter.\nSlot: Miscellaneous. Frees 2 equipment slots.\n\nPermanent fusion; cannot be disassembled."
 					},
 					{
-						"limiter": {
-							"artifacts": [
+						"limiter" : {
+							"artifacts" : [
 								"core:titansThunder"
 							],
-							"resources": {
-								"mithril": 15
+							"resources" : {
+								"mithril" : 15
 							}
 						},
-						"takenArtifacts": [
+						"takenArtifacts" : [
 							"core:titansThunder"
 						],
-						"resources": {
-							"mithril": -15
+						"resources" : {
+							"mithril" : -15
 						},
-						"artifacts": [
+						"artifacts" : [
 							"mithrilFusedTitansThunder"
 						],
-						"message": "{Arcane Foundry}\n\nExchange: Titan's Thunder + 15 Mithril.\nReceive: Fused Titan's Thunder.\nSlot: Right hand. Frees 3 equipment slots.\n\nPermanent fusion; cannot be disassembled."
+						"message" : "{Arcane Foundry}\n\nExchange: Titan's Thunder + 15 Mithril.\nReceive: Fused Titan's Thunder.\nSlot: Right hand. Frees 3 equipment slots.\n\nPermanent fusion; cannot be disassembled."
 					},
 					{
-						"limiter": {
-							"artifacts": [
+						"limiter" : {
+							"artifacts" : [
 								"core:statueOfLegion"
 							],
-							"resources": {
-								"mithril": 20
+							"resources" : {
+								"mithril" : 20
 							}
 						},
-						"takenArtifacts": [
+						"takenArtifacts" : [
 							"core:statueOfLegion"
 						],
-						"resources": {
-							"mithril": -20
+						"resources" : {
+							"mithril" : -20
 						},
-						"artifacts": [
+						"artifacts" : [
 							"mithrilFusedStatueOfLegion"
 						],
-						"message": "{Arcane Foundry}\n\nExchange: Statue of Legion + 20 Mithril.\nReceive: Fused Statue of Legion.\nSlot: Fifth miscellaneous slot. Frees 4 equipment slots.\n\nPermanent fusion; cannot be disassembled."
+						"message" : "{Arcane Foundry}\n\nExchange: Statue of Legion + 20 Mithril.\nReceive: Fused Statue of Legion.\nSlot: Fifth miscellaneous slot. Frees 4 equipment slots.\n\nPermanent fusion; cannot be disassembled."
 					},
 					{
-						"limiter": {
-							"artifacts": [
+						"limiter" : {
+							"artifacts" : [
 								"core:armorOfTheDamned"
 							],
-							"resources": {
-								"mithril": 15
+							"resources" : {
+								"mithril" : 15
 							}
 						},
-						"takenArtifacts": [
+						"takenArtifacts" : [
 							"core:armorOfTheDamned"
 						],
-						"resources": {
-							"mithril": -15
+						"resources" : {
+							"mithril" : -15
 						},
-						"artifacts": [
+						"artifacts" : [
 							"mithrilFusedArmorOfTheDamned"
 						],
-						"message": "{Arcane Foundry}\n\nExchange: Armor of the Damned + 15 Mithril.\nReceive: Fused Armor of the Damned.\nSlot: Torso. Frees 3 equipment slots.\n\nPermanent fusion; cannot be disassembled."
+						"message" : "{Arcane Foundry}\n\nExchange: Armor of the Damned + 15 Mithril.\nReceive: Fused Armor of the Damned.\nSlot: Torso. Frees 3 equipment slots.\n\nPermanent fusion; cannot be disassembled."
 					},
 					{
-						"limiter": {
-							"artifacts": [
+						"limiter" : {
+							"artifacts" : [
 								"core:angelicAlliance"
 							],
-							"resources": {
-								"mithril": 30
+							"resources" : {
+								"mithril" : 30
 							}
 						},
-						"takenArtifacts": [
+						"takenArtifacts" : [
 							"core:angelicAlliance"
 						],
-						"resources": {
-							"mithril": -30
+						"resources" : {
+							"mithril" : -30
 						},
-						"artifacts": [
+						"artifacts" : [
 							"mithrilFusedAngelicAlliance"
 						],
-						"message": "{Arcane Foundry}\n\nExchange: Angelic Alliance + 30 Mithril.\nReceive: Fused Angelic Alliance.\nSlot: Right hand. Frees 5 equipment slots.\n\nPermanent fusion; cannot be disassembled."
+						"message" : "{Arcane Foundry}\n\nExchange: Angelic Alliance + 30 Mithril.\nReceive: Fused Angelic Alliance.\nSlot: Right hand. Frees 5 equipment slots.\n\nPermanent fusion; cannot be disassembled."
 					},
 					{
-						"limiter": {
-							"artifacts": [
+						"limiter" : {
+							"artifacts" : [
 								"core:powerOfTheDragonFather"
 							],
-							"resources": {
-								"mithril": 45
+							"resources" : {
+								"mithril" : 45
 							}
 						},
-						"takenArtifacts": [
+						"takenArtifacts" : [
 							"core:powerOfTheDragonFather"
 						],
-						"resources": {
-							"mithril": -45
+						"resources" : {
+							"mithril" : -45
 						},
-						"artifacts": [
+						"artifacts" : [
 							"mithrilFusedPowerOfTheDragonFather"
 						],
-						"message": "{Arcane Foundry}\n\nExchange: Power of the Dragon Father + 45 Mithril.\nReceive: Fused Power of the Dragon Father.\nSlot: Torso. Frees 8 equipment slots.\n\nPermanent fusion; cannot be disassembled."
+						"message" : "{Arcane Foundry}\n\nExchange: Power of the Dragon Father + 45 Mithril.\nReceive: Fused Power of the Dragon Father.\nSlot: Torso. Frees 8 equipment slots.\n\nPermanent fusion; cannot be disassembled."
 					}
 				],
-				"templates": {
-					"mithrilFoundry": {
-						"animation": "mapObjects/mithrilArcaneFoundry.def",
-						"mask": [
+				"templates" : {
+					"mithrilFoundry" : {
+						"animation" : "mapObjects/mithrilArcaneFoundry.def",
+						"mask" : [
 							"VVVV",
 							"VVVV",
 							"VVVV",
 							"VVAB"
 						],
-						"visitableFrom": [
+						"visitableFrom" : [
 							"---",
 							"++-",
 							"+++"
 						]
 					}
 				},
-				"onSelectMessage": "{Arcane Foundry}\n\nChoose one fused artifact. Right-click its icon to see the Mithril fee, equipment slot and powers. Confirm to exchange the original permanently, or cancel to leave without paying.",
-				"rmg": {
-					"value": 1500,
-					"rarity": 100,
-					"zoneLimit": 1,
-					"standalone": true,
-					"mapLimit": 2
+				"onSelectMessage" : "{Arcane Foundry}\n\nChoose one fused artifact. Right-click its icon to see the Mithril fee, equipment slot and powers. Confirm to exchange the original permanently, or cancel to leave without paying.",
+				"rmg" : {
+					"value" : 1500,
+					"rarity" : 100,
+					"zoneLimit" : 1,
+					"standalone" : true,
+					"mapLimit" : 2
 				}
 			}
 		}

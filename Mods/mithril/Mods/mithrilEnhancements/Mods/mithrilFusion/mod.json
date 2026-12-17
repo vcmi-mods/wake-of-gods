@@ -1,23 +1,23 @@
 {
-	"name": "Mithril Fusion",
-	"description": "Permanently fuse assembled combination artifacts for Mithril. Retain their powers in a single equipment slot. Optional random-map placement.",
-	"version": "0.0.15",
-	"author": "WoG Team & contributors",
-	"modType": "Mechanics",
-	"keepDisabled": true,
-	"compatibility": {
-		"min": "1.8.0"
+	"name" : "Mithril Fusion",
+	"description" : "Permanently fuse assembled combination artifacts for Mithril. Retain their powers in a single equipment slot. Optional random-map placement.",
+	"version" : "0.0.15",
+	"author" : "WoG Team & contributors",
+	"modType" : "Mechanics",
+	"keepDisabled" : true,
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"depends": [
+	"depends" : [
 		"wake-of-gods.stackartifacts"
 	],
-	"conflicts": [
+	"conflicts" : [
 		"fused-artifacts"
 	],
-	"objects": [
+	"objects" : [
 		"config/mithrilFusion/foundry.json"
 	],
-	"artifacts": [
+	"artifacts" : [
 		"config/mithrilFusion/fusedArtifacts.json",
 		"config/mithrilFusion/originalMarkers.json"
 	]

@@ -1,53 +1,53 @@
 {
-	"mithrilSanctuary": {
-		"name": "Mithril Sanctuary",
-		"handler": "configurable",
-		"types": {
-			"mithrilSanctuary": {
-				"name": "Mithril Sanctuary",
-				"blockedVisitable": false,
-				"visitMode": "hero",
-				"selectMode": "selectFirst",
-				"canRefuse": true,
-				"description": "Next battle: Blind and Forgetfulness immunity.",
-				"onEmptyMessage": "You do not have enough Mithril for this service.",
-				"onVisitedMessage": "This hero has already received protection at this sanctuary.",
-				"rewards": [
+	"mithrilSanctuary" : {
+		"name" : "Mithril Sanctuary",
+		"handler" : "configurable",
+		"types" : {
+			"mithrilSanctuary" : {
+				"name" : "Mithril Sanctuary",
+				"blockedVisitable" : false,
+				"visitMode" : "hero",
+				"selectMode" : "selectFirst",
+				"canRefuse" : true,
+				"description" : "Next battle: Blind and Forgetfulness immunity.",
+				"onEmptyMessage" : "You do not have enough Mithril for this service.",
+				"onVisitedMessage" : "This hero has already received protection at this sanctuary.",
+				"rewards" : [
 					{
-						"limiter": {
-							"resources": {
-								"mithril": 1
+						"limiter" : {
+							"resources" : {
+								"mithril" : 1
 							}
 						},
-						"resources": {
-							"mithril": -1
+						"resources" : {
+							"mithril" : -1
 						},
-						"message": "{Mithril Sanctuary}\n\nFor 1 Mithril, the sanctuary offers your army protection from Blind and Forgetfulness for your next battle. Each hero may purchase this service here once. Accept?",
-						"bonuses": [
+						"message" : "{Mithril Sanctuary}\n\nFor 1 Mithril, the sanctuary offers your army protection from Blind and Forgetfulness for your next battle. Each hero may purchase this service here once. Accept?",
+						"bonuses" : [
 							{
-								"type": "SPELL_IMMUNITY",
-								"subtype": "core:blind",
-								"duration": "ONE_BATTLE",
-								"description": "Mithril Sanctuary: protection from Blind"
+								"type" : "SPELL_IMMUNITY",
+								"subtype" : "core:blind",
+								"duration" : "ONE_BATTLE",
+								"description" : "Mithril Sanctuary: protection from Blind"
 							},
 							{
-								"type": "SPELL_IMMUNITY",
-								"subtype": "core:forgetfulness",
-								"duration": "ONE_BATTLE",
-								"description": "Mithril Sanctuary: protection from Forgetfulness"
+								"type" : "SPELL_IMMUNITY",
+								"subtype" : "core:forgetfulness",
+								"duration" : "ONE_BATTLE",
+								"description" : "Mithril Sanctuary: protection from Forgetfulness"
 							}
 						]
 					}
 				],
-				"templates": {
-					"TPTempl1": {
-						"animation": "mapObjects/TPTempl1.def",
-						"mask": [
+				"templates" : {
+					"TPTempl1" : {
+						"animation" : "mapObjects/TPTempl1.def",
+						"mask" : [
 							"VVVV",
 							"VVBB",
 							"VVBA"
 						],
-						"visitableFrom": [
+						"visitableFrom" : [
 							"---",
 							"---",
 							"-++"

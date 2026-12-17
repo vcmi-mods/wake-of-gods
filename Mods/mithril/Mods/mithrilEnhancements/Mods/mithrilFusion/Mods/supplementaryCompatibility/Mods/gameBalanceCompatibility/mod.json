@@ -1,19 +1,19 @@
 {
-	"author": "WoG Team & contributors; Ben YAN / VCMI community (source mechanics)",
-	"modType": "Compatibility",
-	"licenseName": "Creative Commons Attribution-ShareAlike 4.0",
-	"licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
-	"version": "0.0.1",
-	"keepDisabled": false,
-	"compatibility": {
-		"min": "1.8.0"
+	"author" : "WoG Team & contributors; Ben YAN / VCMI community (source mechanics)",
+	"modType" : "Compatibility",
+	"licenseName" : "Creative Commons Attribution-ShareAlike 4.0",
+	"licenseURL" : "https://creativecommons.org/licenses/by-sa/4.0/",
+	"version" : "0.0.1",
+	"keepDisabled" : false,
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"name": "Community Expansion Game Balance Compatibility",
-	"description": "Preserves the Bloodlust specialty scaling of the original Fang when its Game Balance compatibility module is active.",
-	"depends": [
+	"name" : "Community Expansion Game Balance Compatibility",
+	"description" : "Preserves the Bloodlust specialty scaling of the original Fang when its Game Balance compatibility module is active.",
+	"depends" : [
 		"hota.supplementary.gamebalancecompatibility"
 	],
-	"artifacts": [
+	"artifacts" : [
 		"config/artifacts.json"
 	]
 }

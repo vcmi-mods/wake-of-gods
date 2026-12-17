@@ -1,245 +1,245 @@
 {
-	"mithrilFusedDiplomatsCloak": {
-		"type": [
+	"mithrilFusedDiplomatsCloak" : {
+		"type" : [
 			"HERO"
 		],
-		"slot": "SHOULDERS",
-		"class": "SPECIAL",
-		"value": 15000,
-		"graphics": {
-			"image": "artifacts/mithrilFusion/mithrilFusedDiplomatsCloak",
-			"map": "hota/artifactsMap/AVA0142",
-			"scenarioBonus": "artifacts/mithrilFusion/mithrilFusedDiplomatsCloakLarge"
+		"slot" : "SHOULDERS",
+		"class" : "SPECIAL",
+		"value" : 15000,
+		"graphics" : {
+			"image" : "artifacts/mithrilFusion/mithrilFusedDiplomatsCloak",
+			"map" : "hota/artifactsMap/AVA0142",
+			"scenarioBonus" : "artifacts/mithrilFusion/mithrilFusedDiplomatsCloakLarge"
 		},
-		"text": {
-			"name": "Fused Diplomat's Cloak",
-			"description": "{Fused Diplomat's Cloak}\n\nArcane Foundry fee: 10 Mithril.\nSlot: Shoulders. Frees 2 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nReduces surrender cost by 30%, triples effective army strength for diplomacy, and preserves the original special retreat and surrender rules.",
-			"event": "The foundry's mithril flame seals the Diplomat's Cloak into a single artifact."
+		"text" : {
+			"name" : "Fused Diplomat's Cloak",
+			"description" : "{Fused Diplomat's Cloak}\n\nArcane Foundry fee: 10 Mithril.\nSlot: Shoulders. Frees 2 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nReduces surrender cost by 30%, triples effective army strength for diplomacy, and preserves the original special retreat and surrender rules.",
+			"event" : "The foundry's mithril flame seals the Diplomat's Cloak into a single artifact."
 		},
-		"bonuses": {
-			"diplomatsCloak_canFlee": {
-				"type": "BATTLE_CAN_FLEE",
-				"val": 50
+		"bonuses" : {
+			"diplomatsCloak_canFlee" : {
+				"type" : "BATTLE_CAN_FLEE",
+				"val" : 50
 			},
-			"diplomatsCloak_canSurrender": {
-				"type": "BATTLE_CAN_SURRENDER",
-				"val": 50
+			"diplomatsCloak_canSurrender" : {
+				"type" : "BATTLE_CAN_SURRENDER",
+				"val" : 50
 			},
-			"diplomatsCloak_diplomacy": {
-				"type": "DIPLOMACY_ARMY_STRENGTH_MULTIPLIER",
-				"val": 300
+			"diplomatsCloak_diplomacy" : {
+				"type" : "DIPLOMACY_ARMY_STRENGTH_MULTIPLIER",
+				"val" : 300
 			},
-			"statesmansMedal_diplomacy": {
-				"type": "SURRENDER_DISCOUNT",
-				"val": 10,
-				"valueType": "BASE_NUMBER"
+			"statesmansMedal_diplomacy" : {
+				"type" : "SURRENDER_DISCOUNT",
+				"val" : 10,
+				"valueType" : "BASE_NUMBER"
 			},
-			"diplomatsRing_diplomacy": {
-				"type": "SURRENDER_DISCOUNT",
-				"val": 10,
-				"valueType": "BASE_NUMBER"
+			"diplomatsRing_diplomacy" : {
+				"type" : "SURRENDER_DISCOUNT",
+				"val" : 10,
+				"valueType" : "BASE_NUMBER"
 			},
-			"ambassadorsSash_diplomacy": {
-				"type": "SURRENDER_DISCOUNT",
-				"val": 10,
-				"valueType": "BASE_NUMBER"
+			"ambassadorsSash_diplomacy" : {
+				"type" : "SURRENDER_DISCOUNT",
+				"val" : 10,
+				"valueType" : "BASE_NUMBER"
 			}
 		}
 	},
-	"mithrilFusedGoldenGoose": {
-		"type": [
+	"mithrilFusedGoldenGoose" : {
+		"type" : [
 			"HERO"
 		],
-		"slot": "MISC",
-		"class": "SPECIAL",
-		"value": 22500,
-		"graphics": {
-			"image": "artifacts/mithrilFusion/mithrilFusedGoldenGoose",
-			"map": "hota/artifactsMap/AVA0160",
-			"scenarioBonus": "artifacts/mithrilFusion/mithrilFusedGoldenGooseLarge"
+		"slot" : "MISC",
+		"class" : "SPECIAL",
+		"value" : 22500,
+		"graphics" : {
+			"image" : "artifacts/mithrilFusion/mithrilFusedGoldenGoose",
+			"map" : "hota/artifactsMap/AVA0160",
+			"scenarioBonus" : "artifacts/mithrilFusion/mithrilFusedGoldenGooseLarge"
 		},
-		"text": {
-			"name": "Fused Golden Goose",
-			"description": "{Fused Golden Goose}\n\nArcane Foundry fee: 25 Mithril.\nSlot: Miscellaneous. Frees 2 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nProduces 7000 gold per day.",
-			"event": "The foundry's mithril flame seals the Golden Goose into a single artifact."
+		"text" : {
+			"name" : "Fused Golden Goose",
+			"description" : "{Fused Golden Goose}\n\nArcane Foundry fee: 25 Mithril.\nSlot: Miscellaneous. Frees 2 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nProduces 7000 gold per day.",
+			"event" : "The foundry's mithril flame seals the Golden Goose into a single artifact."
 		},
-		"bonuses": {
-			"goldenGoose_gold": {
-				"type": "GENERATE_RESOURCE",
-				"val": 4750,
-				"subtype": "gold",
-				"valueType": "BASE_NUMBER",
-				"stacking": "mithrilFusion.goldenGoose_gold",
-				"limiters": [
+		"bonuses" : {
+			"goldenGoose_gold" : {
+				"type" : "GENERATE_RESOURCE",
+				"val" : 4750,
+				"subtype" : "gold",
+				"valueType" : "BASE_NUMBER",
+				"stacking" : "mithrilFusion.goldenGoose_gold",
+				"limiters" : [
 					"noneOf",
 					{
-						"type": "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType": "GENERATE_RESOURCE",
-						"bonusSubtype": "gold",
-						"bonusSourceType": "ARTIFACT",
-						"bonusSourceID": "hota.artifacts:goldenGoose"
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "GENERATE_RESOURCE",
+						"bonusSubtype" : "gold",
+						"bonusSourceType" : "ARTIFACT",
+						"bonusSourceID" : "hota.artifacts:goldenGoose"
 					}
 				]
 			}
 		},
-		"instanceBonuses": {
-			"endlessPurseOfGold_gold": {
-				"subtype": "gold",
-				"type": "GENERATE_RESOURCE",
-				"val": 500,
-				"valueType": "BASE_NUMBER",
-				"stacking": "mithrilFusion.endlessPurseOfGold_gold",
-				"limiters": [
+		"instanceBonuses" : {
+			"endlessPurseOfGold_gold" : {
+				"subtype" : "gold",
+				"type" : "GENERATE_RESOURCE",
+				"val" : 500,
+				"valueType" : "BASE_NUMBER",
+				"stacking" : "mithrilFusion.endlessPurseOfGold_gold",
+				"limiters" : [
 					"noneOf",
 					{
-						"type": "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType": "GENERATE_RESOURCE",
-						"bonusSubtype": "gold",
-						"bonusSourceType": "ARTIFACT",
-						"bonusSourceID": "hota.artifacts:goldenGoose"
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "GENERATE_RESOURCE",
+						"bonusSubtype" : "gold",
+						"bonusSourceType" : "ARTIFACT",
+						"bonusSourceID" : "hota.artifacts:goldenGoose"
 					}
 				]
 			},
-			"endlessBagOfGold_gold": {
-				"subtype": "gold",
-				"type": "GENERATE_RESOURCE",
-				"val": 750,
-				"valueType": "BASE_NUMBER",
-				"stacking": "mithrilFusion.endlessBagOfGold_gold",
-				"limiters": [
+			"endlessBagOfGold_gold" : {
+				"subtype" : "gold",
+				"type" : "GENERATE_RESOURCE",
+				"val" : 750,
+				"valueType" : "BASE_NUMBER",
+				"stacking" : "mithrilFusion.endlessBagOfGold_gold",
+				"limiters" : [
 					"noneOf",
 					{
-						"type": "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType": "GENERATE_RESOURCE",
-						"bonusSubtype": "gold",
-						"bonusSourceType": "ARTIFACT",
-						"bonusSourceID": "hota.artifacts:goldenGoose"
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "GENERATE_RESOURCE",
+						"bonusSubtype" : "gold",
+						"bonusSourceType" : "ARTIFACT",
+						"bonusSourceID" : "hota.artifacts:goldenGoose"
 					}
 				]
 			},
-			"endlessSackOfGold_gold": {
-				"subtype": "gold",
-				"type": "GENERATE_RESOURCE",
-				"val": 1000,
-				"valueType": "BASE_NUMBER",
-				"stacking": "mithrilFusion.endlessSackOfGold_gold",
-				"limiters": [
+			"endlessSackOfGold_gold" : {
+				"subtype" : "gold",
+				"type" : "GENERATE_RESOURCE",
+				"val" : 1000,
+				"valueType" : "BASE_NUMBER",
+				"stacking" : "mithrilFusion.endlessSackOfGold_gold",
+				"limiters" : [
 					"noneOf",
 					{
-						"type": "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType": "GENERATE_RESOURCE",
-						"bonusSubtype": "gold",
-						"bonusSourceType": "ARTIFACT",
-						"bonusSourceID": "hota.artifacts:goldenGoose"
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "GENERATE_RESOURCE",
+						"bonusSubtype" : "gold",
+						"bonusSourceType" : "ARTIFACT",
+						"bonusSourceID" : "hota.artifacts:goldenGoose"
 					}
 				]
-			}
-		}
-	},
-	"mithrilFusedIronfistOfTheOgre": {
-		"type": [
-			"HERO"
-		],
-		"slot": "RIGHT_HAND",
-		"class": "SPECIAL",
-		"value": 20000,
-		"graphics": {
-			"image": "artifacts/mithrilFusion/mithrilFusedIronfistOfTheOgre",
-			"map": "hota/artifactsMap/AVA0144",
-			"scenarioBonus": "artifacts/mithrilFusion/mithrilFusedIronfistOfTheOgreLarge"
-		},
-		"text": {
-			"name": "Fused Ironfist of the Ogre",
-			"description": "{Fused Ironfist of the Ogre}\n\nArcane Foundry fee: 20 Mithril.\nSlot: Right hand. Frees 3 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nGrants +5 Attack, +5 Defense, +4 Spell Power and +4 Knowledge. Casts Haste, Bloodlust, Fire Shield and Counterstrike at the start of battle for 50 rounds.",
-			"event": "The foundry's mithril flame seals the Ironfist of the Ogre into a single artifact."
-		},
-		"bonuses": {
-			"ironfistOfTheOgre_spell1": {
-				"type": "OPENING_BATTLE_SPELL",
-				"val": 50,
-				"subtype": "haste",
-				"valueType": "BASE_NUMBER"
-			},
-			"ironfistOfTheOgre_spell2": {
-				"type": "OPENING_BATTLE_SPELL",
-				"val": 50,
-				"subtype": "bloodlust",
-				"valueType": "BASE_NUMBER"
-			},
-			"ironfistOfTheOgre_spell3": {
-				"type": "OPENING_BATTLE_SPELL",
-				"val": 50,
-				"subtype": "fireShield"
-			},
-			"ironfistOfTheOgre_spell4": {
-				"type": "OPENING_BATTLE_SPELL",
-				"val": 50,
-				"subtype": "counterstrike",
-				"valueType": "BASE_NUMBER"
-			},
-			"ogresClubOfHavoc_attack": {
-				"subtype": "attack",
-				"type": "PRIMARY_SKILL",
-				"val": 5,
-				"valueType": "BASE_NUMBER"
-			},
-			"targOfTheRampagingOgre_defence": {
-				"subtype": "defence",
-				"type": "PRIMARY_SKILL",
-				"val": 5,
-				"valueType": "BASE_NUMBER"
-			},
-			"tunicOfTheCyclopsKing_spellpower": {
-				"subtype": "spellpower",
-				"type": "PRIMARY_SKILL",
-				"val": 4,
-				"valueType": "BASE_NUMBER"
-			},
-			"crownOfTheSupremeMagi_knowledge": {
-				"subtype": "knowledge",
-				"type": "PRIMARY_SKILL",
-				"val": 4,
-				"valueType": "BASE_NUMBER"
 			}
 		}
 	},
-	"mithrilFusedPendantOfReflection": {
-		"type": [
+	"mithrilFusedIronfistOfTheOgre" : {
+		"type" : [
 			"HERO"
 		],
-		"slot": "NECK",
-		"class": "SPECIAL",
-		"value": 12000,
-		"graphics": {
-			"image": "artifacts/mithrilFusion/mithrilFusedPendantOfReflection",
-			"map": "hota/artifactsMap/AVA0143",
-			"scenarioBonus": "artifacts/mithrilFusion/mithrilFusedPendantOfReflectionLarge"
+		"slot" : "RIGHT_HAND",
+		"class" : "SPECIAL",
+		"value" : 20000,
+		"graphics" : {
+			"image" : "artifacts/mithrilFusion/mithrilFusedIronfistOfTheOgre",
+			"map" : "hota/artifactsMap/AVA0144",
+			"scenarioBonus" : "artifacts/mithrilFusion/mithrilFusedIronfistOfTheOgreLarge"
 		},
-		"text": {
-			"name": "Fused Pendant of Reflection",
-			"description": "{Fused Pendant of Reflection}\n\nArcane Foundry fee: 12 Mithril.\nSlot: Neck. Frees 2 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nGrants 50% magic resistance to the hero's troops.",
-			"event": "The foundry's mithril flame seals the Pendant of Reflection into a single artifact."
+		"text" : {
+			"name" : "Fused Ironfist of the Ogre",
+			"description" : "{Fused Ironfist of the Ogre}\n\nArcane Foundry fee: 20 Mithril.\nSlot: Right hand. Frees 3 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nGrants +5 Attack, +5 Defense, +4 Spell Power and +4 Knowledge. Casts Haste, Bloodlust, Fire Shield and Counterstrike at the start of battle for 50 rounds.",
+			"event" : "The foundry's mithril flame seals the Ironfist of the Ogre into a single artifact."
 		},
-		"bonuses": {
-			"pendantOfReflection_magicResistance": {
-				"type": "MAGIC_RESISTANCE",
-				"val": 20,
-				"valueType": "BASE_NUMBER"
+		"bonuses" : {
+			"ironfistOfTheOgre_spell1" : {
+				"type" : "OPENING_BATTLE_SPELL",
+				"val" : 50,
+				"subtype" : "haste",
+				"valueType" : "BASE_NUMBER"
 			},
-			"garnitureOfInterference_resistance": {
-				"type": "MAGIC_RESISTANCE",
-				"val": 5,
-				"valueType": "BASE_NUMBER"
+			"ironfistOfTheOgre_spell2" : {
+				"type" : "OPENING_BATTLE_SPELL",
+				"val" : 50,
+				"subtype" : "bloodlust",
+				"valueType" : "BASE_NUMBER"
 			},
-			"surcoatOfCounterpoise_resistance": {
-				"type": "MAGIC_RESISTANCE",
-				"val": 10,
-				"valueType": "BASE_NUMBER"
+			"ironfistOfTheOgre_spell3" : {
+				"type" : "OPENING_BATTLE_SPELL",
+				"val" : 50,
+				"subtype" : "fireShield"
 			},
-			"bootsOfPolarity_resistance": {
-				"type": "MAGIC_RESISTANCE",
-				"val": 15,
-				"valueType": "BASE_NUMBER"
+			"ironfistOfTheOgre_spell4" : {
+				"type" : "OPENING_BATTLE_SPELL",
+				"val" : 50,
+				"subtype" : "counterstrike",
+				"valueType" : "BASE_NUMBER"
+			},
+			"ogresClubOfHavoc_attack" : {
+				"subtype" : "attack",
+				"type" : "PRIMARY_SKILL",
+				"val" : 5,
+				"valueType" : "BASE_NUMBER"
+			},
+			"targOfTheRampagingOgre_defence" : {
+				"subtype" : "defence",
+				"type" : "PRIMARY_SKILL",
+				"val" : 5,
+				"valueType" : "BASE_NUMBER"
+			},
+			"tunicOfTheCyclopsKing_spellpower" : {
+				"subtype" : "spellpower",
+				"type" : "PRIMARY_SKILL",
+				"val" : 4,
+				"valueType" : "BASE_NUMBER"
+			},
+			"crownOfTheSupremeMagi_knowledge" : {
+				"subtype" : "knowledge",
+				"type" : "PRIMARY_SKILL",
+				"val" : 4,
+				"valueType" : "BASE_NUMBER"
+			}
+		}
+	},
+	"mithrilFusedPendantOfReflection" : {
+		"type" : [
+			"HERO"
+		],
+		"slot" : "NECK",
+		"class" : "SPECIAL",
+		"value" : 12000,
+		"graphics" : {
+			"image" : "artifacts/mithrilFusion/mithrilFusedPendantOfReflection",
+			"map" : "hota/artifactsMap/AVA0143",
+			"scenarioBonus" : "artifacts/mithrilFusion/mithrilFusedPendantOfReflectionLarge"
+		},
+		"text" : {
+			"name" : "Fused Pendant of Reflection",
+			"description" : "{Fused Pendant of Reflection}\n\nArcane Foundry fee: 12 Mithril.\nSlot: Neck. Frees 2 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nGrants 50% magic resistance to the hero's troops.",
+			"event" : "The foundry's mithril flame seals the Pendant of Reflection into a single artifact."
+		},
+		"bonuses" : {
+			"pendantOfReflection_magicResistance" : {
+				"type" : "MAGIC_RESISTANCE",
+				"val" : 20,
+				"valueType" : "BASE_NUMBER"
+			},
+			"garnitureOfInterference_resistance" : {
+				"type" : "MAGIC_RESISTANCE",
+				"val" : 5,
+				"valueType" : "BASE_NUMBER"
+			},
+			"surcoatOfCounterpoise_resistance" : {
+				"type" : "MAGIC_RESISTANCE",
+				"val" : 10,
+				"valueType" : "BASE_NUMBER"
+			},
+			"bootsOfPolarity_resistance" : {
+				"type" : "MAGIC_RESISTANCE",
+				"val" : 15,
+				"valueType" : "BASE_NUMBER"
 			}
 		}
 	}
