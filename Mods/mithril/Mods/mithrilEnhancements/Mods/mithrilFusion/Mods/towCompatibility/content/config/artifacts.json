@@ -1,0 +1,251 @@
+{
+	"mithrilFusedBinoculars": {
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "SPECIAL",
+		"value": 6500,
+		"bonuses": {
+			"mdtBinoculars_vision1": {
+				"type": "VISIONS",
+				"subtype": "visionsMonsters",
+				"val": 3,
+				"valueType": "AT_LEAST",
+				"propagator": "HERO",
+				"limiters": [
+					"noneOf",
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "SIGHT_RADIUS",
+						"bonusSourceType": "ARTIFACT",
+						"bonusSourceID": "tides-of-war.artifacts:mdtBinoculars"
+					}
+				],
+				"stacking": "mithrilFusion.mdtBinoculars_vision1"
+			},
+			"mdtBinoculars_vision2": {
+				"type": "VISIONS",
+				"subtype": "visionsHeroes",
+				"val": 3,
+				"valueType": "AT_LEAST",
+				"propagator": "HERO",
+				"limiters": [
+					"noneOf",
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "SIGHT_RADIUS",
+						"bonusSourceType": "ARTIFACT",
+						"bonusSourceID": "tides-of-war.artifacts:mdtBinoculars"
+					}
+				],
+				"stacking": "mithrilFusion.mdtBinoculars_vision2"
+			},
+			"mdtBinoculars_vision3": {
+				"type": "VISIONS",
+				"subtype": "visionsTowns",
+				"val": 3,
+				"valueType": "AT_LEAST",
+				"propagator": "HERO",
+				"limiters": [
+					"noneOf",
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "SIGHT_RADIUS",
+						"bonusSourceType": "ARTIFACT",
+						"bonusSourceID": "tides-of-war.artifacts:mdtBinoculars"
+					}
+				],
+				"stacking": "mithrilFusion.mdtBinoculars_vision3"
+			},
+			"mdtBinoculars_sightRadius": {
+				"type": "SIGHT_RADIUS",
+				"val": 4,
+				"valueType": "ADDITIVE_VALUE",
+				"limiters": [
+					"noneOf",
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "SIGHT_RADIUS",
+						"bonusSourceType": "ARTIFACT",
+						"bonusSourceID": "tides-of-war.artifacts:mdtBinoculars"
+					}
+				],
+				"stacking": "mithrilFusion.mdtBinoculars_sightRadius"
+			},
+			"spyglass_morale": {
+				"type": "SIGHT_RADIUS",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"limiters": [
+					"noneOf",
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "SIGHT_RADIUS",
+						"bonusSourceType": "ARTIFACT",
+						"bonusSourceID": "tides-of-war.artifacts:mdtBinoculars"
+					}
+				],
+				"stacking": "mithrilFusion.spyglass_morale"
+			},
+			"speculum_morale": {
+				"type": "SIGHT_RADIUS",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"limiters": [
+					"noneOf",
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "SIGHT_RADIUS",
+						"bonusSourceType": "ARTIFACT",
+						"bonusSourceID": "tides-of-war.artifacts:mdtBinoculars"
+					}
+				],
+				"stacking": "mithrilFusion.speculum_morale"
+			},
+			"pendantOfSecondSight_immunity": {
+				"subtype": "blind",
+				"type": "SPELL_IMMUNITY",
+				"addInfo": 1,
+				"limiters": [
+					"noneOf",
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "SIGHT_RADIUS",
+						"bonusSourceType": "ARTIFACT",
+						"bonusSourceID": "tides-of-war.artifacts:mdtBinoculars"
+					}
+				],
+				"stacking": "mithrilFusion.pendantOfSecondSight_immunity"
+			}
+		},
+		"graphics": {
+			"image": "artifacts/mithrilFusion/mithrilFusedBinoculars",
+			"scenarioBonus": "artifacts/mithrilFusion/mithrilFusedBinocularsLarge",
+			"map": "artifacts/map/binoculars"
+		},
+		"text": {
+			"name": "Fused Binoculars",
+			"description": "{Fused Binoculars}\n\nArcane Foundry fee: 6 Mithril.\nSlot: Miscellaneous. Frees 2 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nAdds +6 sight radius, grants Visions for monsters, heroes and towns, and protects troops from Blind.",
+			"event": "The foundry's mithril flame seals the Binoculars into a single artifact."
+		}
+	},
+	"mithrilFusedThirdEye": {
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "SPECIAL",
+		"value": 6500,
+		"bonuses": {
+			"mdtThirdEye_casts": {
+				"type": "CASTS",
+				"propagator": "BATTLE_WIDE",
+				"propagationUpdater": "BONUS_OWNER_UPDATER",
+				"limiters": [
+					"allOf",
+					[
+						"OPPOSITE_SIDE"
+					],
+					[
+						"noneOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "CASTS",
+							"bonusSourceType": "ARTIFACT",
+							"bonusSourceID": "tides-of-war.artifacts:mdtThirdEye"
+						}
+					]
+				],
+				"val": -1,
+				"valueType": "ADDITIVE_VALUE",
+				"stacking": "mithrilFusion.mdtThirdEye_casts"
+			},
+			"mdtThirdEye_spellChance": {
+				"type": "LEARN_BATTLE_SPELL_CHANCE",
+				"val": 90,
+				"valueType": "ADDITIVE_VALUE",
+				"limiters": [
+					"noneOf",
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "LEARN_BATTLE_SPELL_LEVEL_LIMIT",
+						"bonusSourceType": "ARTIFACT",
+						"bonusSourceID": "tides-of-war.artifacts:mdtThirdEye"
+					}
+				],
+				"stacking": "mithrilFusion.mdtThirdEye_spellChance"
+			},
+			"mdtThirdEye_spellLimit": {
+				"type": "LEARN_BATTLE_SPELL_LEVEL_LIMIT",
+				"val": 5,
+				"valueType": "ADDITIVE_VALUE",
+				"limiters": [
+					"noneOf",
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "LEARN_BATTLE_SPELL_LEVEL_LIMIT",
+						"bonusSourceType": "ARTIFACT",
+						"bonusSourceID": "tides-of-war.artifacts:mdtThirdEye"
+					}
+				],
+				"stacking": "mithrilFusion.mdtThirdEye_spellLimit"
+			},
+			"birdOfPerception_eagleEye": {
+				"type": "LEARN_BATTLE_SPELL_CHANCE",
+				"val": 5,
+				"valueType": "ADDITIVE_VALUE",
+				"limiters": [
+					"noneOf",
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "LEARN_BATTLE_SPELL_LEVEL_LIMIT",
+						"bonusSourceType": "ARTIFACT",
+						"bonusSourceID": "tides-of-war.artifacts:mdtThirdEye"
+					}
+				],
+				"stacking": "mithrilFusion.birdOfPerception_eagleEye"
+			},
+			"stoicWatchman_eagleEye": {
+				"type": "LEARN_BATTLE_SPELL_CHANCE",
+				"val": 10,
+				"valueType": "ADDITIVE_VALUE",
+				"limiters": [
+					"noneOf",
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "LEARN_BATTLE_SPELL_LEVEL_LIMIT",
+						"bonusSourceType": "ARTIFACT",
+						"bonusSourceID": "tides-of-war.artifacts:mdtThirdEye"
+					}
+				],
+				"stacking": "mithrilFusion.stoicWatchman_eagleEye"
+			},
+			"emblemOfCognizance_eagleEye": {
+				"type": "LEARN_BATTLE_SPELL_CHANCE",
+				"val": 15,
+				"valueType": "ADDITIVE_VALUE",
+				"limiters": [
+					"noneOf",
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "LEARN_BATTLE_SPELL_LEVEL_LIMIT",
+						"bonusSourceType": "ARTIFACT",
+						"bonusSourceID": "tides-of-war.artifacts:mdtThirdEye"
+					}
+				],
+				"stacking": "mithrilFusion.emblemOfCognizance_eagleEye"
+			}
+		},
+		"graphics": {
+			"image": "artifacts/mithrilFusion/mithrilFusedThirdEye",
+			"scenarioBonus": "artifacts/mithrilFusion/mithrilFusedThirdEyeLarge",
+			"map": "artifacts/map/thirdEye"
+		},
+		"text": {
+			"name": "Fused Third Eye",
+			"description": "{Fused Third Eye}\n\nArcane Foundry fee: 10 Mithril.\nSlot: Miscellaneous. Frees 2 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nReduces enemy creatures' available spell casts by 1. Allows learning level-5 spells and retains the original Eagle Eye bonuses of the set and its components. Compatible HotA Eagle Eye changes the component bonuses to pre-battle learning.",
+			"event": "The foundry's mithril flame seals the Third Eye into a single artifact."
+		}
+	}
+}

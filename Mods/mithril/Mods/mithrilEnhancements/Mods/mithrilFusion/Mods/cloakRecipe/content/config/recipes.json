@@ -1,0 +1,32 @@
+{
+	"wake-of-gods.mithril.mithrilenhancements.mithrilfusion:mithrilArcaneFoundry": {
+		"types": {
+			"mithrilArcaneFoundry": {
+				"rewards": {
+					"appendItems": [
+						{
+							"limiter": {
+								"artifacts": [
+									"core:cloakOfTheUndeadKing"
+								],
+								"resources": {
+									"mithril": 20
+								}
+							},
+							"takenArtifacts": [
+								"core:cloakOfTheUndeadKing"
+							],
+							"resources": {
+								"mithril": -20
+							},
+							"artifacts": [
+								"wake-of-gods.mithril.mithrilenhancements.mithrilfusion:mithrilFusedCloakOfTheUndeadKing"
+							],
+							"message": "{Arcane Foundry}\n\nExchange: Cloak of the Undead King + 20 Mithril.\nReceive: Fused Cloak of the Undead King.\nSlot: Shoulders. Frees 2 equipment slots.\n\nPermanent fusion; cannot be disassembled."
+						}
+					]
+				}
+			}
+		}
+	}
+}

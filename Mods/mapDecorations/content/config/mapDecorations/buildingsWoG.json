@@ -710,7 +710,7 @@
 			"zobj041" : {
 				"templates" : {
 					"zobj041" : {
-						"animation" : "objects/zobj041.def",
+						"animation" : "mapObjects/zobj041.def",
 						"mask" : [
 							"VVVVV",
 							"VVVVV",
@@ -880,7 +880,7 @@
 			"zlwork1" : {
 				"templates" : {
 					"zlwork1" : {
-						"animation" : "objects/zlwork1.def",
+						"animation" : "mapObjects/zlwork1.def",
 						"mask" : [
 							"VVVV",
 							"VBAB"
@@ -926,7 +926,7 @@
 				"templates" : {
 					"TPTempl1" : {
 						//no such graphic in map editor, but in .pac file
-						"animation" : "objects/TPTempl1.def",
+						"animation" : "mapObjects/TPTempl1.def",
 						"mask" : [
 							"VVVV",
 							"VVBB",

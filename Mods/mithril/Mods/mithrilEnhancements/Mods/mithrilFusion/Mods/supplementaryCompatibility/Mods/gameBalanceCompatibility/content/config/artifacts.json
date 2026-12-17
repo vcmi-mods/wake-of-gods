@@ -1,0 +1,17 @@
+{
+	"wake-of-gods.mithril.mithrilenhancements.mithrilfusion.supplementarycompatibility:mithrilFusedGreatWoeOfTheCrawlers": {
+		"bonuses": {
+			"fangOfTheLastScream_spell": {
+				"addInfo": [
+					10,
+					10,
+					8,
+					8,
+					6,
+					6,
+					4
+				]
+			}
+		}
+	}
+}
