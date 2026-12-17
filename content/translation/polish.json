@@ -8961,5 +8961,8 @@
 	"wake-of-gods.stackexperience.battleLog.summon.plural": "%s przyzywają %d jednostek: %s, na początku drugiej rundy!",
 	"wake-of-gods.stackexperience.battleLog.summon.repeat.plural": "%s przyzywają %d jednostek: %s!",
 	"wake-of-gods.stackexperience.battleLog.summon.repeat.singular": "%s przyzywa %d jednostek: %s!",
-	"wake-of-gods.stackexperience.battleLog.summon.singular": "%s przyzywa %d jednostek: %s, na początku drugiej rundy!"
+	"wake-of-gods.stackexperience.battleLog.summon.singular": "%s przyzywa %d jednostek: %s, na początku drugiej rundy!",
+	"mapObject.wake-of-gods.mapobjects.artificer.artificer.artificer.notVisitedTooltip" : "{(niezmęczony)}",
+	"mapObject.wake-of-gods.mapobjects.artificer.artificer.artificer.notVisitedText" : "{(niezmęczony)}",
+	"mapObject.wake-of-gods.mapobjects.artificer.artificer.artificer.visitedTooltip" : "{(bardzo zmęczony)}"
 }

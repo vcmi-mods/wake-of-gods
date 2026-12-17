@@ -11091,5 +11091,6 @@
 	"mod.mithril.mithrilenhancements.mithrilfusion.towcompatibility.eagleeyecompatibility.name" : "HotA Eagle Eye Compatibility",
 	"mod.mithril.mithrilenhancements.mithrilfusion.towcompatibility.eagleeyecompatibility.description" : "Preserves HotA Eagle Eye component modifications in fused Third Eye.",
 	"mod.mithril.mithrilenhancements.mithrilfusion.wogcompatibility.name" : "WoG Artifacts Compatibility",
-	"mod.mithril.mithrilenhancements.mithrilfusion.wogcompatibility.description" : "Adds two permanent fusion recipes for existing WoG combination artifacts."
+	"mod.mithril.mithrilenhancements.mithrilfusion.wogcompatibility.description" : "Adds two permanent fusion recipes for existing WoG combination artifacts.",
+	"mapObject.wake-of-gods.mapobjects.artificer.artificer.artificer.notVisitedTooltip" : "{(not tired)}"
 }
