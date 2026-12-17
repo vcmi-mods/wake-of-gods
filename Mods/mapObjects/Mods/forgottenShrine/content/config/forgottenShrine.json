@@ -381,7 +381,8 @@
 				],
 				"onVisitedMessage" : "{Forgotten Shrine}\n\nYou already have the blessing of an ancient spirit upon your army. A prayer at the altar right now will not result in anything... beneficial.",
 				"onEmptyMessage" : "{Forgotten Shrine}\n\nThe prayer requires a good amount of spiritual and physical power. You will need rest before praying.\n\nYou must have more than 200 movement points left.",
-				"notVisitedTooltip" : "(Not visited)",
+				// FIXME: Restore after VCMI fixes notVisitedText/notVisitedTooltip localization mismatch.
+				// "notVisitedTooltip" : "(Not visited)",
 				"visitedTooltip" : "(Visited)"
 			}
 		}

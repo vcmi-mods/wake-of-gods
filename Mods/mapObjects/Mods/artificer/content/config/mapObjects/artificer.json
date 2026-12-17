@@ -1841,7 +1841,8 @@
 					"days" : 1,
 					"visitors" : true
 				},
-				"notVisitedTooltip" : "{(not tired)}",
+				// FIXME: Restore after VCMI fixes notVisitedText/notVisitedTooltip localization mismatch.
+				// "notVisitedTooltip" : "{(not tired)}",
 				"visitedTooltip" : "{(very tired)}",
 				"onEmpty" : [
 					{
