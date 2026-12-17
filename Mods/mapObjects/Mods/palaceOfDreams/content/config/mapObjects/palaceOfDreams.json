@@ -8741,7 +8741,8 @@
 						"message" : "Sorry, but you have less than 100 gold. Please return when you're feeling richer."
 					}
 				],
-				"notVisitedTooltip" : "Ready to play",
+				// FIXME: Restore after VCMI fixes notVisitedText/notVisitedTooltip localization mismatch.
+				// "notVisitedTooltip" : "Ready to play",
 				"visitedTooltip" : "Already played today"
 			}
 		}

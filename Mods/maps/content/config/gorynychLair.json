@@ -25,7 +25,8 @@
 				},
 				"onGuardedMessage" : "This is Gorynych's Lair. Do you wish to enter?",
 				"onVisitedMessage" : "Gorynych's Lair.",
-				"notVisitedTooltip" : "(Do not enter)",
+				// FIXME: Restore after VCMI fixes notVisitedText/notVisitedTooltip localization mismatch.
+				// "notVisitedTooltip" : "(Do not enter)",
 				"visitedTooltip" : "(Enter)",
 				"guardsLayout" : "default",
 				"visitMode" : "once",
