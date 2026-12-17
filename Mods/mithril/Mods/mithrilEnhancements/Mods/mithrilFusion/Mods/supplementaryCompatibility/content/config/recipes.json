@@ -1,0 +1,32 @@
+{
+	"wake-of-gods.mithril.mithrilenhancements.mithrilfusion:mithrilArcaneFoundry": {
+		"types": {
+			"mithrilArcaneFoundry": {
+				"rewards": {
+					"appendItems": [
+						{
+							"limiter": {
+								"artifacts": [
+									"hota.supplementary:greatWoeOfTheCrawlers"
+								],
+								"resources": {
+									"mithril": 18
+								}
+							},
+							"takenArtifacts": [
+								"hota.supplementary:greatWoeOfTheCrawlers"
+							],
+							"resources": {
+								"mithril": -18
+							},
+							"artifacts": [
+								"mithrilFusedGreatWoeOfTheCrawlers"
+							],
+							"message": "{Arcane Foundry}\n\nExchange: Great Woe of the Crawlers + 18 Mithril.\nReceive: Fused Great Woe of the Crawlers.\nSlot: Right hand. Frees 2 equipment slots.\n\nPermanent fusion; cannot be disassembled."
+						}
+					]
+				}
+			}
+		}
+	}
+}

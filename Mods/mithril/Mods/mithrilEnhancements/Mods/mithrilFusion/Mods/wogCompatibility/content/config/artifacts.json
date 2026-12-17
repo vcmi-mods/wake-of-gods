@@ -1,0 +1,227 @@
+{
+	"mithrilFusedBarbarianLordsAxeOfFerocity": {
+		"type": [
+			"HERO"
+		],
+		"slot": "RIGHT_HAND",
+		"class": "SPECIAL",
+		"value": 16000,
+		"bonuses": {
+			"barbarianLordsAxeOfFerocity_plusAttack": {
+				"type": "ADDITIONAL_ATTACK",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"limiters": [
+					"noneOf",
+					"SHOOTER_ONLY"
+				]
+			},
+			"ogresClubOfHavoc_attack": {
+				"subtype": "attack",
+				"type": "PRIMARY_SKILL",
+				"val": 5,
+				"valueType": "BASE_NUMBER"
+			},
+			"targOfTheRampagingOgre_defence": {
+				"subtype": "defence",
+				"type": "PRIMARY_SKILL",
+				"val": 5,
+				"valueType": "BASE_NUMBER"
+			},
+			"crownOfTheSupremeMagi_knowledge": {
+				"subtype": "knowledge",
+				"type": "PRIMARY_SKILL",
+				"val": 4,
+				"valueType": "BASE_NUMBER"
+			},
+			"tunicOfTheCyclopsKing_spellpower": {
+				"subtype": "spellpower",
+				"type": "PRIMARY_SKILL",
+				"val": 4,
+				"valueType": "BASE_NUMBER"
+			}
+		},
+		"graphics": {
+			"image": "artifacts/mithrilFusion/mithrilFusedBarbarianLordsAxeOfFerocity",
+			"scenarioBonus": "artifacts/mithrilFusion/mithrilFusedBarbarianLordsAxeOfFerocityLarge",
+			"map": "artifacts/zart158.def"
+		},
+		"text": {
+			"name": "Fused Barbarian Lord's Axe of Ferocity",
+			"description": "{Fused Barbarian Lord's Axe of Ferocity}\n\nArcane Foundry fee: 25 Mithril.\nSlot: Right hand. Frees 3 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nGrants +5 Attack, +5 Defense, +4 Spell Power and +4 Knowledge. Non-shooting creatures gain one additional attack.",
+			"event": "The foundry's mithril flame seals the Barbarian Lord's Axe of Ferocity into a single artifact."
+		}
+	},
+	"mithrilFusedBucklerOfBeelzebub": {
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "SPECIAL",
+		"value": 45000,
+		"bonuses": {
+			"bucklerOfBeelzebub_spellKnowledge": {
+				"type": "SPELL",
+				"subtype": "dimensionDoor",
+				"val": 0,
+				"stacking": "mithrilFusion.bucklerOfBeelzebub_spellKnowledge",
+				"limiters": [
+					"noneOf",
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "SPELL",
+						"bonusSubtype": "dimensionDoor",
+						"bonusSourceType": "ARTIFACT",
+						"bonusSourceID": "wake-of-gods.artifacts:bucklerOfBeelzebub"
+					}
+				]
+			},
+			"bucklerOfBeelzebub_attack": {
+				"type": "PRIMARY_SKILL",
+				"subtype": "attack",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"stacking": "mithrilFusion.bucklerOfBeelzebub_attack",
+				"limiters": [
+					"noneOf",
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "PRIMARY_SKILL",
+						"bonusSubtype": "attack",
+						"bonusSourceType": "ARTIFACT",
+						"bonusSourceID": "wake-of-gods.artifacts:bucklerOfBeelzebub"
+					}
+				]
+			},
+			"bucklerOfBeelzebub_defense": {
+				"type": "PRIMARY_SKILL",
+				"subtype": "defence",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"stacking": "mithrilFusion.bucklerOfBeelzebub_defense",
+				"limiters": [
+					"noneOf",
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "PRIMARY_SKILL",
+						"bonusSubtype": "defence",
+						"bonusSourceType": "ARTIFACT",
+						"bonusSourceID": "wake-of-gods.artifacts:bucklerOfBeelzebub"
+					}
+				]
+			},
+			"bucklerOfBeelzebub_spellPower": {
+				"type": "PRIMARY_SKILL",
+				"subtype": "spellpower",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"stacking": "mithrilFusion.bucklerOfBeelzebub_spellPower",
+				"limiters": [
+					"noneOf",
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "PRIMARY_SKILL",
+						"bonusSubtype": "spellpower",
+						"bonusSourceType": "ARTIFACT",
+						"bonusSourceID": "wake-of-gods.artifacts:bucklerOfBeelzebub"
+					}
+				]
+			},
+			"bucklerOfBeelzebub_knowledge": {
+				"type": "PRIMARY_SKILL",
+				"subtype": "knowledge",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"stacking": "mithrilFusion.bucklerOfBeelzebub_knowledge",
+				"limiters": [
+					"noneOf",
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "PRIMARY_SKILL",
+						"bonusSubtype": "knowledge",
+						"bonusSourceType": "ARTIFACT",
+						"bonusSourceID": "wake-of-gods.artifacts:bucklerOfBeelzebub"
+					}
+				]
+			},
+			"breastplateOfBrimstone_spellpower": {
+				"subtype": "spellpower",
+				"type": "PRIMARY_SKILL",
+				"val": 5,
+				"valueType": "BASE_NUMBER",
+				"stacking": "mithrilFusion.breastplateOfBrimstone_spellpower",
+				"limiters": [
+					"noneOf",
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "PRIMARY_SKILL",
+						"bonusSubtype": "spellpower",
+						"bonusSourceType": "ARTIFACT",
+						"bonusSourceID": "wake-of-gods.artifacts:bucklerOfBeelzebub"
+					}
+				]
+			},
+			"shieldOfTheDamned_defence": {
+				"subtype": "defence",
+				"type": "PRIMARY_SKILL",
+				"val": 6,
+				"valueType": "BASE_NUMBER",
+				"stacking": "mithrilFusion.shieldOfTheDamned_defence",
+				"limiters": [
+					"noneOf",
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "PRIMARY_SKILL",
+						"bonusSubtype": "defence",
+						"bonusSourceType": "ARTIFACT",
+						"bonusSourceID": "wake-of-gods.artifacts:bucklerOfBeelzebub"
+					}
+				]
+			},
+			"swordOfHellfire_attack": {
+				"subtype": "attack",
+				"type": "PRIMARY_SKILL",
+				"val": 6,
+				"valueType": "BASE_NUMBER",
+				"stacking": "mithrilFusion.swordOfHellfire_attack",
+				"limiters": [
+					"noneOf",
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "PRIMARY_SKILL",
+						"bonusSubtype": "attack",
+						"bonusSourceType": "ARTIFACT",
+						"bonusSourceID": "wake-of-gods.artifacts:bucklerOfBeelzebub"
+					}
+				]
+			},
+			"hellstormHelmet_knowledge": {
+				"subtype": "knowledge",
+				"type": "PRIMARY_SKILL",
+				"val": 5,
+				"valueType": "BASE_NUMBER",
+				"stacking": "mithrilFusion.hellstormHelmet_knowledge",
+				"limiters": [
+					"noneOf",
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "PRIMARY_SKILL",
+						"bonusSubtype": "knowledge",
+						"bonusSourceType": "ARTIFACT",
+						"bonusSourceID": "wake-of-gods.artifacts:bucklerOfBeelzebub"
+					}
+				]
+			}
+		},
+		"graphics": {
+			"image": "artifacts/mithrilFusion/mithrilFusedBucklerOfBeelzebub",
+			"scenarioBonus": "artifacts/mithrilFusion/mithrilFusedBucklerOfBeelzebubLarge",
+			"map": "artifacts/bucklerOfBeelzebub"
+		},
+		"text": {
+			"name": "Fused Buckler of Beelzebub",
+			"description": "{Fused Buckler of Beelzebub}\n\nArcane Foundry fee: 22 Mithril.\nSlot: Miscellaneous. Frees 4 equipment slots.\nPermanent fusion; cannot be disassembled.\n\nGrants +8 Attack, +8 Defense, +7 Spell Power and +7 Knowledge, and grants Dimension Door. Does not prevent retaliation.",
+			"event": "The foundry's mithril flame seals the Buckler of Beelzebub into a single artifact."
+		}
+	}
+}

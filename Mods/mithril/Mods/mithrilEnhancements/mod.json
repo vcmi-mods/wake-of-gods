@@ -1,0 +1,37 @@
+{
+	"name": "Mithril Enhancements",
+	"description": "Spend Mithril on creature-stack insignia, next-battle magical protection and a permanent kingdom Luck bonus. Optional Mithril Fusion adds the Arcane Foundry.",
+	"version": "0.0.24",
+	"author": "WoG Team & contributors",
+	"modType": "Mechanics",
+	"keepDisabled": true,
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"depends": [
+		"wake-of-gods.mithril",
+		"wake-of-gods.mapDecorations",
+		"wake-of-gods.stackartifacts"
+	],
+	"settings": {
+		"modules": {
+			"stackExperience": true
+		}
+	},
+	"objects": [
+		"config/mithrilEnhancements/charterHall.json",
+		"config/mithrilEnhancements/sanctuary.json",
+		"config/mithrilEnhancements/runeforge.json"
+	],
+	"artifacts": [
+		"config/mithrilEnhancements/insignia.json"
+	],
+	"changelog": {
+		"0.0.24": [
+			"Added the Mithril Forge with 14 creature-stack insignia, Mithril Sanctuary and Charter Hall.",
+			"Added optional Mithril Fusion with up to 21 recipes and compatibility modules for HotA, WoG Artifacts and Tides of War.",
+			"Limited random-map generation of the Forge and Foundry to two of each per map and one per zone.",
+			"Preserved Counterstrike bonus semantics for fused Ironfist of the Ogre."
+		]
+	}
+}

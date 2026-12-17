@@ -1,0 +1,358 @@
+{
+	"mithrilInsigniaLanceguard": {
+		"type": [
+			"CREATURE"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 20000,
+		"graphics": {
+			"image": "artifacts/mithrilInsigniaLanceguard",
+			"scenarioBonus": "artifacts/mithrilInsigniaLanceguardLarge",
+			"map": "artifacts/zart156.def"
+		},
+		"text": {
+			"name": "Lanceguard Insignia",
+			"description": "{Insignia of Lanceguard}\r\n\r\nForge price: 5 Mithril.\r\n\r\nGrants immunity to the Jousting ability.\r\n\r\nPermanent equipment. Only affects the equipped stack.",
+			"event": "You receive the Insignia of Lanceguard."
+		},
+		"bonuses": {
+			"effect": {
+				"type": "CHARGE_IMMUNITY"
+			}
+		}
+	},
+	"mithrilInsigniaPurity": {
+		"type": [
+			"CREATURE"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 24000,
+		"graphics": {
+			"image": "artifacts/mithrilInsigniaPurity",
+			"scenarioBonus": "artifacts/mithrilInsigniaPurityLarge",
+			"map": "artifacts/zart156.def"
+		},
+		"text": {
+			"name": "Purity Insignia",
+			"description": "{Insignia of Purity}\r\n\r\nForge price: 6 Mithril.\r\n\r\nGrants immunity to Curse and Forgetfulness.\r\n\r\nPermanent equipment. Only affects the equipped stack.",
+			"event": "You receive the Insignia of Purity."
+		},
+		"bonuses": {
+			"curse": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "core:curse"
+			},
+			"forgetfulness": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "core:forgetfulness"
+			}
+		}
+	},
+	"mithrilInsigniaGrounding": {
+		"type": [
+			"CREATURE"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 24000,
+		"graphics": {
+			"image": "artifacts/mithrilInsigniaGrounding",
+			"scenarioBonus": "artifacts/mithrilInsigniaGroundingLarge",
+			"map": "artifacts/zart156.def"
+		},
+		"text": {
+			"name": "Grounding Insignia",
+			"description": "{Insignia of Grounding}\r\n\r\nForge price: 6 Mithril.\r\n\r\nGrants immunity to Binding.\r\n\r\nPermanent equipment. Only affects the equipped stack.",
+			"event": "You receive the Insignia of Grounding."
+		},
+		"bonuses": {
+			"bind": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "core:bind"
+			}
+		}
+	},
+	"mithrilInsigniaFreedom": {
+		"type": [
+			"CREATURE"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 32000,
+		"graphics": {
+			"image": "artifacts/mithrilInsigniaFreedom",
+			"scenarioBonus": "artifacts/mithrilInsigniaFreedomLarge",
+			"map": "artifacts/zart156.def"
+		},
+		"text": {
+			"name": "Freedom Insignia",
+			"description": "{Insignia of Freedom}\r\n\r\nForge price: 8 Mithril.\r\n\r\nGrants immunity to Slow.\r\n\r\nPermanent equipment. Only affects the equipped stack.",
+			"event": "You receive the Insignia of Freedom."
+		},
+		"bonuses": {
+			"slow": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "core:slow"
+			}
+		}
+	},
+	"mithrilInsigniaCourage": {
+		"type": [
+			"CREATURE"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 32000,
+		"graphics": {
+			"image": "artifacts/mithrilInsigniaCourage",
+			"scenarioBonus": "artifacts/mithrilInsigniaCourageLarge",
+			"map": "artifacts/zart156.def"
+		},
+		"text": {
+			"name": "Courage Insignia",
+			"description": "{Insignia of Courage}\r\n\r\nForge price: 8 Mithril.\r\n\r\nPrevents the bearer from freezing in fear.\r\n\r\nPermanent equipment. Only affects the equipped stack.",
+			"event": "You receive the Insignia of Courage."
+		},
+		"bonuses": {
+			"effect": {
+				"type": "FEARFUL",
+				"val": 0,
+				"valueType": "AT_MOST"
+			}
+		}
+	},
+	"mithrilInsigniaFortitude": {
+		"type": [
+			"CREATURE"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 32000,
+		"graphics": {
+			"image": "artifacts/mithrilInsigniaFortitude",
+			"scenarioBonus": "artifacts/mithrilInsigniaFortitudeLarge",
+			"map": "artifacts/zart156.def"
+		},
+		"text": {
+			"name": "Fortitude Insignia",
+			"description": "{Insignia of Fortitude}\r\n\r\nForge price: 8 Mithril.\r\n\r\nGrants immunity to Aging.\r\n\r\nPermanent equipment. Only affects the equipped stack.",
+			"event": "You receive the Insignia of Fortitude."
+		},
+		"bonuses": {
+			"age": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "core:age"
+			}
+		}
+	},
+	"mithrilInsigniaDefiance": {
+		"type": [
+			"CREATURE"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 32000,
+		"graphics": {
+			"image": "artifacts/mithrilInsigniaDefiance",
+			"scenarioBonus": "artifacts/mithrilInsigniaDefianceLarge",
+			"map": "artifacts/zart156.def"
+		},
+		"text": {
+			"name": "Defiance Insignia",
+			"description": "{Insignia of Defiance}\r\n\r\nForge price: 8 Mithril.\r\n\r\nGrants immunity to Weakness and Disrupting Ray.\r\n\r\nPermanent equipment. Only affects the equipped stack.",
+			"event": "You receive the Insignia of Defiance."
+		},
+		"bonuses": {
+			"weakness": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "core:weakness"
+			},
+			"disruptingRay": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "core:disruptingRay"
+			}
+		}
+	},
+	"mithrilInsigniaAntidote": {
+		"type": [
+			"CREATURE"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 36000,
+		"graphics": {
+			"image": "artifacts/mithrilInsigniaAntidote",
+			"scenarioBonus": "artifacts/mithrilInsigniaAntidoteLarge",
+			"map": "artifacts/zart156.def"
+		},
+		"text": {
+			"name": "Antidote Insignia",
+			"description": "{Insignia of Antidote}\r\n\r\nForge price: 9 Mithril.\r\n\r\nGrants immunity to Poison and Disease.\r\n\r\nPermanent equipment. Only affects the equipped stack.",
+			"event": "You receive the Insignia of Antidote."
+		},
+		"bonuses": {
+			"poison": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "core:poison"
+			},
+			"disease": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "core:disease"
+			}
+		}
+	},
+	"mithrilInsigniaVigilance": {
+		"type": [
+			"CREATURE"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 40000,
+		"graphics": {
+			"image": "artifacts/mithrilInsigniaVigilance",
+			"scenarioBonus": "artifacts/mithrilInsigniaVigilanceLarge",
+			"map": "artifacts/zart156.def"
+		},
+		"text": {
+			"name": "Vigilance Insignia",
+			"description": "{Insignia of Vigilance}\r\n\r\nForge price: 10 Mithril.\r\n\r\nGrants immunity to Blind.\r\n\r\nPermanent equipment. Only affects the equipped stack.",
+			"event": "You receive the Insignia of Vigilance."
+		},
+		"bonuses": {
+			"blind": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "core:blind"
+			}
+		}
+	},
+	"mithrilInsigniaEmbers": {
+		"type": [
+			"CREATURE"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 40000,
+		"graphics": {
+			"image": "artifacts/mithrilInsigniaEmbers",
+			"scenarioBonus": "artifacts/mithrilInsigniaEmbersLarge",
+			"map": "artifacts/zart156.def"
+		},
+		"text": {
+			"name": "Embers Insignia",
+			"description": "{Insignia of Embers}\r\n\r\nForge price: 10 Mithril.\r\n\r\nReflects 15% of reflectable incoming melee damage as fire damage. The amount is capped by the bearer's pre-attack health before spell damage modifiers. Fire-immune attackers and non-contact area attacks are unaffected.\r\n\r\nPermanent equipment. Only affects the equipped stack.",
+			"event": "You receive the Insignia of Embers."
+		},
+		"bonuses": {
+			"effect": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "fireShield",
+				"val": 15,
+				"stacking": "fireShield"
+			}
+		}
+	},
+	"mithrilInsigniaSiegebreaker": {
+		"type": [
+			"CREATURE"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 40000,
+		"graphics": {
+			"image": "artifacts/mithrilInsigniaSiegebreaker",
+			"scenarioBonus": "artifacts/mithrilInsigniaSiegebreakerLarge",
+			"map": "artifacts/zart156.def"
+		},
+		"text": {
+			"name": "Siegebreaker Insignia",
+			"description": "{Insignia of Siegebreaker}\r\n\r\nForge price: 10 Mithril.\r\n\r\nRemoves the wall penalty for ranged attacks. Does not remove the distance penalty.\r\n\r\nPermanent equipment. Only affects the equipped stack.",
+			"event": "You receive the Insignia of Siegebreaker."
+		},
+		"bonuses": {
+			"effect": {
+				"type": "NO_WALL_PENALTY"
+			}
+		}
+	},
+	"mithrilInsigniaStoneward": {
+		"type": [
+			"CREATURE"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 48000,
+		"graphics": {
+			"image": "artifacts/mithrilInsigniaStoneward",
+			"scenarioBonus": "artifacts/mithrilInsigniaStonewardLarge",
+			"map": "artifacts/zart156.def"
+		},
+		"text": {
+			"name": "Stoneward Insignia",
+			"description": "{Insignia of Stoneward}\r\n\r\nForge price: 12 Mithril.\r\n\r\nGrants immunity to Petrification and Paralyze.\r\n\r\nPermanent equipment. Only affects the equipped stack.",
+			"event": "You receive the Insignia of Stoneward."
+		},
+		"bonuses": {
+			"stoneGaze": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "core:stoneGaze"
+			},
+			"paralyze": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "core:paralyze"
+			}
+		}
+	},
+	"mithrilInsigniaPrecision": {
+		"type": [
+			"CREATURE"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 60000,
+		"graphics": {
+			"image": "artifacts/mithrilInsigniaPrecision",
+			"scenarioBonus": "artifacts/mithrilInsigniaPrecisionLarge",
+			"map": "artifacts/zart156.def"
+		},
+		"text": {
+			"name": "Precision Insignia",
+			"description": "{Insignia of Precision}\r\n\r\nForge price: 15 Mithril.\r\n\r\nRemoves the distance penalty for ranged attacks. Does not remove the wall penalty.\r\n\r\nPermanent equipment. Only affects the equipped stack.",
+			"event": "You receive the Insignia of Precision."
+		},
+		"bonuses": {
+			"effect": {
+				"type": "NO_DISTANCE_PENALTY"
+			}
+		}
+	},
+	"mithrilInsigniaResolve": {
+		"type": [
+			"CREATURE"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 100000,
+		"graphics": {
+			"image": "artifacts/mithrilInsigniaResolve",
+			"scenarioBonus": "artifacts/mithrilInsigniaResolveLarge",
+			"map": "artifacts/zart156.def"
+		},
+		"text": {
+			"name": "Resolve Insignia",
+			"description": "{Insignia of Resolve}\r\n\r\nForge price: 25 Mithril.\r\n\r\nGrants immunity to Berserk and Hypnotize.\r\n\r\nPermanent equipment. Only affects the equipped stack.",
+			"event": "You receive the Insignia of Resolve."
+		},
+		"bonuses": {
+			"berserk": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "core:berserk"
+			},
+			"hypnotize": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "core:hypnotize"
+			}
+		}
+	}
+}

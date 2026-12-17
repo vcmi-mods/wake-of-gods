@@ -1,0 +1,22 @@
+{
+	"author": "WoG Team & contributors; Ben YAN / VCMI community (source mechanics)",
+	"modType": "Compatibility",
+	"licenseName": "Creative Commons Attribution-ShareAlike 4.0",
+	"licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+	"version": "0.0.3",
+	"keepDisabled": false,
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"name": "HotA Community Expansion Compatibility",
+	"description": "Adds the Great Woe of the Crawlers fusion recipe. Anduran is already fused and is left unchanged.",
+	"depends": [
+		"hota.supplementary"
+	],
+	"artifacts": [
+		"config/artifacts.json"
+	],
+	"objects": [
+		"config/recipes.json"
+	]
+}
