@@ -9,8 +9,7 @@
 		"vcmi",
 		"wake-of-gods.mapsupport",
 		"wake-of-gods.mapsupport.commanderssupport",
-		"wake-of-gods.commanders",
-		"wake-of-gods.commanders.NewStonesGraphic"
+		"wake-of-gods.commanders"
 	],
 	"chinese" : {
 		"name" : "指挥官补丁",
