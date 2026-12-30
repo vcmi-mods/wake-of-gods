@@ -72,5 +72,10 @@
 	],
 	"factions" : [
 		"config/dragoniaExperiment.json"
-	]
+	],
+	"belarusian" : {
+		"translations" : [
+			"translation/belarusian.json"
+		]
+	}
 }

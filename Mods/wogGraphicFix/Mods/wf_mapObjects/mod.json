@@ -140,5 +140,10 @@
 		],
 		"name" : "Chỉnh sửa đối tượng bản đồ",
 		"description" : "Đồ họa mới cho các đối tượng trên bản đồ SoD/WoG."
+	},
+	"belarusian" : {
+		"translations" : [
+			"translation/belarusian.json"
+		]
 	}
 }
