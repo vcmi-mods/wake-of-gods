@@ -1,48 +1,47 @@
-In the Wake of Gods (WoG) is one of the most ambitious and feature-rich
-expansions for Heroes of Might and Magic III.
+In the Wake of Gods (WoG) — адзін з самых амбіцыйных і багатых на магчымасці
+дадаткаў для Heroes of Might and Magic III.
 
-## Expanded Mechanics
+## Пашыраныя механікі
 
-WoG significantly enhances the original gameplay by introducing new progression
-systems, powerful artifacts, and additional strategic layers. The expansion
-focuses on increasing army development depth and creating more dynamic combat
-possibilities.
+WoG значна ўзбагачае арыгінальны гульнявы працэс, уводзячы новыя сістэмы
+развіцця, магутныя артэфакты і дадатковыя стратэгічныя пласты. Дадатак скіраваны
+на паглыбленне развіцця арміі і стварэнне больш дынамічных баявых магчымасцей.
 
-## Commanders
+## Камандзіры
 
-Each hero can recruit a unique **Commander** — a special unit that gains
-experience, levels up, and becomes stronger over time.
+Кожны герой можа наняць унікальнага **Камандзіра** — адмысловую баявую адзінку,
+якая назапашвае досвед, павышае ўзроўні і з часам становіцца мацнейшай.
 
-Commanders can equip their own artifacts, improving Attack, Defense, Magic
-Power, survivability, and unlocking special combat abilities. With dedicated
-equipment such as swords, shields, rings, and magical relics, Commanders grow
-into powerful battlefield units.
+Камандзіры могуць насіць уласныя артэфакты, што паляпшаюць Атаку, Абарону, Сілу
+магіі, выжывальнасць і адкрываюць адмысловыя баявыя здольнасці. Са спецыяльным
+рыштункам — мячамі, шчытамі, пярсцёнкамі і магічнымі рэліквіямі — Камандзіры
+ператвараюцца ў магутных ваяроў на полі бою.
 
-## Stack Experience & Stack Artifacts
+## Досвед атрадаў і артэфакты атрадаў
 
-Wake of Gods introduces **stack experience**, allowing creature stacks to gain
-experience from battles and improve their statistics over time.
+Wake of Gods уводзіць **досвед атрадаў**, які дазваляе атрадам істот набываць
+досвед у бітвах і з часам паляпшаць свае характарыстыкі.
 
-Stacks can also equip special **stack artifacts**, such as Warlord’s Banners,
-which enhance Attack, Defense, Damage, Health, Speed, retaliation count, or
-reduce incoming damage. This system adds long-term progression and customization
-to army management.
+Атрады таксама могуць карыстацца адмысловымі **артэфактамі атрадаў**, такімі як
+Сцягі Палкаводца, якія павышаюць Атаку, Абарону, Пашкоджанні, Здароўе, Хуткасць,
+колькасць контратак або памяншаюць атрыманую шкоду. Гэтая сістэма дадае
+доўгатэрміновае развіццё і гібкасць у кіраванні арміяй.
 
-## New Artifacts
+## Новыя артэфакты
 
-WoG adds a large collection of new artifacts, including:
+WoG дадае вялікую калекцыю новых артэфактаў, у тым ліку:
 
-- Hero-scaling artifacts that grow stronger with hero level
-- Commander-exclusive equipment that develops through victories
-- Multiple types of Warlord’s Banners for creature stacks
-- Artifacts that enhance spell duration, movement, mana regeneration, and other
-  core attributes
+- Артэфакты, моц якіх расце разам з узроўнем героя
+- Рыштунак выключна для Камандзіраў, які развіваецца дзякуючы перамогам
+- Некалькі тыпаў Сцягоў Палкаводца для атрадаў істот
+- Артэфакты, якія павялічваюць працягласць заклёнаў, запас ходу, аднаўленне маны
+  і іншыя ключавыя параметры
 
-## New Map Objects
+## Новыя аб’екты карты
 
-The adventure map features many new interactive objects, including:
+На карце прыгод з’явілася мноства новых інтэрактыўных аб’ектаў, сярод якіх:
 
-- **Arcane Tower** – redistribute primary skills
-- **Alms House** – assist weaker heroes
-- **Magic Mushrooms** – temporary expert magic
-- **Junk Merchant** – trade unwanted artifacts
+- **Таемная вежа** – пераразмеркаванне асноўных навыкаў
+- **Дом міласэрнасці** – дапамога слабейшым героям
+- **Чароўныя грыбы** – часовая экспертная магія
+- **Гандляр старызной** – абмен непатрэбных артэфактаў
